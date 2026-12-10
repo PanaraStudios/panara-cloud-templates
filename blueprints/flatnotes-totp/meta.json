@@ -1,8 +1,8 @@
 {
   "id": "flatnotes-totp",
   "name": "Flatnotes (TOTP)",
-  "version": "latest",
-  "description": "Flatnotes with TOTP authentication enabled (username + password + one-time passcode).",
+  "version": "5.5.5",
+  "description": "Flatnotes with sign-in by username, password and one-time code (TOTP).",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/dullage/flatnotes",
@@ -10,11 +10,7 @@
     "docs": "https://github.com/dullage/flatnotes"
   },
   "tags": [
-    "notes",
     "productivity",
-    "markdown",
-    "self-hosted",
-    "totp",
-    "2fa"
+    "notes"
   ]
 }

@@ -129,7 +129,7 @@ services:
       - imap
 
   redis:
-    image: redis:alpine
+    image: redis:8
     restart: unless-stopped
     volumes:
       - mailu-redis:/data

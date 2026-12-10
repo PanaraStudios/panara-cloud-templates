@@ -1,8 +1,8 @@
 {
   "id": "go2rtc",
   "name": "go2rtc",
-  "version": "latest",
-  "description": "Ultimate camera streaming application with support for dozens formats and protocols.",
+  "version": "1.10.0",
+  "description": "go2rtc is a camera streaming server that converts between RTSP, WebRTC, HomeKit and many other formats and protocols.",
   "logo": "go2rtc.png",
   "links": {
     "github": "https://github.com/AlexxIT/go2rtc",
@@ -10,9 +10,7 @@
     "docs": "https://go2rtc.org/"
   },
   "tags": [
-    "streaming",
-    "webrtc",
-    "video",
-    "home-assistant"
+    "home-automation",
+    "video"
   ]
 }

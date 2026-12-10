@@ -25,7 +25,7 @@ services:
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
 
   op-kv:
-    image: redis:7.2.5-alpine
+    image: redis:7.4.12-alpine
     restart: always
     volumes:
       - op-kv-data:/data
@@ -37,7 +37,7 @@ services:
       retries: 5
 
   op-ch:
-    image: clickhouse/clickhouse-server:25.10.2.65
+    image: clickhouse/clickhouse-server:25.12.11.4
     restart: always
     volumes:
       - op-ch-data:/var/lib/clickhouse
@@ -54,7 +54,7 @@ services:
       retries: 5
 
   op-api:
-    image: lindesvard/openpanel-api:2.2.1
+    image: lindesvard/openpanel-api:2.3.0
     restart: always
     command: >
       sh -c "
@@ -97,7 +97,7 @@ services:
         condition: service_healthy
 
   op-dashboard:
-    image: lindesvard/openpanel-dashboard:2.2.1
+    image: lindesvard/openpanel-dashboard:2.3.0
     restart: always
     depends_on:
       op-api:
@@ -111,7 +111,7 @@ services:
       retries: 5
 
   op-worker:
-    image: lindesvard/openpanel-worker:2.2.1
+    image: lindesvard/openpanel-worker:2.3.0
     restart: always
     depends_on:
       op-api:

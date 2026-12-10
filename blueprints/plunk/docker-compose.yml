@@ -43,7 +43,7 @@ services:
       retries: 5
 
   minio:
-    image: pgsty/minio:RELEASE.2026-06-18T00-00-00Z
+    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
     restart: unless-stopped
     command: server /data --console-address ":9001"
     environment:
@@ -65,7 +65,7 @@ services:
   # ============================================
 
   plunk:
-    image: ghcr.io/useplunk/plunk:latest
+    image: ghcr.io/useplunk/plunk:0.19.0
     restart: unless-stopped
     environment:
       # Service mode - runs all services in one container

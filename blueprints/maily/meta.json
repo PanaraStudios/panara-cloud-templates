@@ -2,7 +2,7 @@
   "id": "maily",
   "name": "Maily",
   "version": "0.9.1",
-  "description": "Temporary email REST API gateway with multi-provider rotation, real-time SSE streaming, and persistent storage.",
+  "description": "Maily is a REST gateway for temporary email addresses, with rotation across providers and real-time streaming.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/stormsia/maily",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "email",
-    "api",
-    "gateway",
-    "temporary-email"
+    "api"
   ]
 }

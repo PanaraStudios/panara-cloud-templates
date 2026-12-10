@@ -2,7 +2,7 @@
   "id": "ponos",
   "name": "Ponos",
   "version": "0.2.0",
-  "description": "A harness around Claude Code that runs your tasks — code or not — from Notion or its own board: a ticket comes back as a pull request on GitHub, a text, an action carried out or a post, and nothing ships until you say yes. Web console, Telegram and Slack.",
+  "description": "Ponos runs tasks from Notion or its own board with Claude Code and returns the result, such as a pull request or a post, for your approval.",
   "logo": "ponos.svg",
   "links": {
     "github": "https://github.com/hermez-agency/ponos",
@@ -11,11 +11,6 @@
   },
   "tags": [
     "ai",
-    "ai-agent",
-    "automation",
-    "claude",
-    "developer-tools",
-    "notion",
-    "github"
+    "agents"
   ]
 }

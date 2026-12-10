@@ -1,6 +1,6 @@
 services:
   anse-demo:
-    image: ddiu8081/anse:latest
+    image: ddiu8081/anse:v1.1.11
     restart: always
     expose:
       - 3000

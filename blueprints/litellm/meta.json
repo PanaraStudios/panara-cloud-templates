@@ -2,7 +2,7 @@
   "id": "litellm",
   "name": "LiteLLM",
   "version": "main-stable",
-  "description": "LiteLLM is a lightweight OpenAI API-compatible proxy for managing multiple LLM providers with a single endpoint.",
+  "description": "LiteLLM is an OpenAI-compatible proxy that puts many LLM providers behind one endpoint, with keys, budgets and usage tracking.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/BerriAI/litellm",
@@ -11,9 +11,6 @@
   },
   "tags": [
     "ai",
-    "proxy",
-    "llm",
-    "openai-compatible",
-    "monitoring"
+    "llm"
   ]
 }

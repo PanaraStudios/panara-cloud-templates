@@ -1,8 +1,8 @@
 {
   "id": "pocket-id",
   "name": "Pocket ID",
-  "version": "2.14.0",
-  "description": "Pocket ID is a simple OpenID Connect and OAuth 2.0 provider that lets users authenticate to applications with passkeys.",
+  "version": "2.19.3",
+  "description": "Pocket ID is a simple OpenID Connect provider that signs users in with passkeys.",
   "logo": "pocket-id.svg",
   "links": {
     "github": "https://github.com/pocket-id/pocket-id",
@@ -10,13 +10,7 @@
     "docs": "https://pocket-id.org/docs/"
   },
   "tags": [
-    "authentication",
-    "identity",
-    "sso",
-    "oidc",
-    "oauth2",
-    "passkeys",
     "security",
-    "self-hosted"
+    "authentication"
   ]
 }

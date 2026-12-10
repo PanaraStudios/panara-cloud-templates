@@ -1,8 +1,8 @@
 {
   "id": "zitadel",
-  "name": "Zitadel",
+  "name": "ZITADEL",
   "version": "4.16.0",
-  "description": "Open-source identity and access management platform with multi-tenancy, OpenID Connect, SAML, and OAuth 2.0 support.",
+  "description": "ZITADEL is an identity and access management platform with multi-tenancy, OpenID Connect, SAML and OAuth 2.0.",
   "logo": "zitadel.png",
   "links": {
     "github": "https://github.com/zitadel/zitadel",
@@ -10,14 +10,7 @@
     "docs": "https://zitadel.com/docs/"
   },
   "tags": [
-    "identity",
-    "authentication",
-    "authorization",
-    "iam",
     "security",
-    "oauth",
-    "openid-connect",
-    "saml",
-    "multi-tenant"
+    "authentication"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "roundcube",
   "name": "Roundcube",
-  "version": "1.6.9",
-  "description": "Free and open source webmail software for the masses, written in PHP.",
+  "version": "1.7.7",
+  "description": "Roundcube is a browser-based IMAP webmail client.",
   "logo": "roundcube.svg",
   "links": {
     "github": "https://github.com/roundcube/roundcubemail",
@@ -10,8 +10,6 @@
     "docs": "https://roundcube.net/about/"
   },
   "tags": [
-    "self-hosted",
-    "email",
-    "webmail"
+    "email"
   ]
 }

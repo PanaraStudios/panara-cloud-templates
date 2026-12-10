@@ -1,8 +1,8 @@
 {
   "id": "docuseal",
-  "name": "Docuseal",
-  "version": "latest",
-  "description": "Docuseal is a self-hosted document management system.",
+  "name": "DocuSeal",
+  "version": "3.4.2",
+  "description": "DocuSeal is a document signing platform for creating fillable PDF forms and collecting signatures.",
   "logo": "docuseal.png",
   "links": {
     "github": "https://github.com/docusealco/docuseal",
@@ -10,6 +10,6 @@
     "docs": "https://www.docuseal.com/"
   },
   "tags": [
-    "document-signing"
+    "business"
   ]
 }

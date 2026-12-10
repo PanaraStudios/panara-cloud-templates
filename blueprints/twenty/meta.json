@@ -1,8 +1,8 @@
 {
   "id": "twenty",
-  "name": "Twenty CRM",
+  "name": "Twenty",
   "version": "latest",
-  "description": "Twenty is a modern CRM and an open-source alternative to Salesforce. Self-host it on your own server with Panara Cloud, which deploys Twenty as a Docker Compose service in a few clicks.",
+  "description": "Twenty is a CRM for managing companies, people and opportunities, with a customisable data model and API.",
   "logo": "twenty.svg",
   "links": {
     "github": "https://github.com/twentyhq/twenty",
@@ -10,9 +10,8 @@
     "docs": "https://docs.twenty.com"
   },
   "tags": [
-    "crm",
-    "sales",
-    "business"
+    "business",
+    "crm"
   ],
   "seoTitle": "Self-Host Twenty CRM in minutes",
   "seoDescription": "Modern CRM, an alternative to Salesforce. Self-host Twenty CRM on Panara Cloud in minutes – no manual setup needed."

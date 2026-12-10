@@ -1,8 +1,8 @@
 {
   "id": "odoo_19",
-  "name": "Odoo",
+  "name": "Odoo 19",
   "version": "19.0",
-  "description": "Odoo is a suite of business management apps, including ERP, CRM, and accounting. Self-host it on your own server with Panara Cloud, which deploys Odoo as a Docker Compose service in a few clicks.",
+  "description": "Odoo is a suite of business apps for ERP, CRM, accounting, inventory, sales and more (version 19).",
   "logo": "odoo.png",
   "links": {
     "github": "https://github.com/odoo/odoo",
@@ -10,7 +10,9 @@
     "docs": "https://www.odoo.com/documentation/"
   },
   "tags": [
-    "erp"
+    "business",
+    "erp",
+    "crm"
   ],
   "seoTitle": "Odoo Docker Compose Setup",
   "seoDescription": "Business management software and ERP. Deploy Odoo with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

@@ -1,8 +1,8 @@
 {
   "id": "montara-mail",
   "name": "Montara Mail",
-  "version": "v1.8.0",
-  "description": "AI mail client for teams: connect Gmail, Outlook, Yahoo, iCloud, Lark, Zoho or any IMAP mailbox and get inbox triage, summaries and suggested replies, with send/reply/forward built in.",
+  "version": "v1.10.0",
+  "description": "Montara Mail is an AI-assisted mail client for teams that connects Gmail, Outlook and other IMAP mailboxes, with triage, summaries and suggested replies.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/montara-project/montara-mail-agent",
@@ -10,8 +10,6 @@
     "docs": "https://docs.montaramail.web.id"
   },
   "tags": [
-    "email",
-    "ai",
-    "webmail"
+    "email"
   ]
 }

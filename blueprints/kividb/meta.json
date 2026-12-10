@@ -1,8 +1,8 @@
 {
   "id": "kividb",
   "name": "KiviDB",
-  "version": "1.2.0",
-  "description": "KiviDB is a Redis-compatible in-memory database written in Rust, with full-text and vector search (FT.*) built in.",
+  "version": "1.2.2",
+  "description": "KiviDB is a Redis-compatible in-memory database written in Rust, with built-in full-text and vector search.",
   "logo": "kividb.png",
   "links": {
     "github": "https://github.com/kividbio/kividb",
@@ -10,10 +10,6 @@
     "docs": "https://kividb.io/docs"
   },
   "tags": [
-    "database",
-    "cache",
-    "redis",
-    "in-memory",
-    "vector-database"
+    "database"
   ]
 }

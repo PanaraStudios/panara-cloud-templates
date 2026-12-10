@@ -1,8 +1,8 @@
 {
   "id": "unifi",
-  "name": "Unifi Network",
+  "name": "UniFi Network Application",
   "version": "11.6.6",
-  "description": "Unifi Network is an open-source enterprise network management platform for wireless networks.",
+  "description": "The UniFi Network Application manages Ubiquiti UniFi access points, switches and gateways.",
   "logo": "unifi.webp",
   "links": {
     "github": "https://github.com/ubiquiti",
@@ -10,7 +10,6 @@
     "docs": "https://help.ui.com/hc/en-us/articles/360012282453-Self-Hosting-a-UniFi-Network-Server"
   },
   "tags": [
-    "self-hosted",
     "networking"
   ]
 }

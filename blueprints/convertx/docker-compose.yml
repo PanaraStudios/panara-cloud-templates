@@ -1,6 +1,6 @@
 services:
   convertx:
-    image: ghcr.io/c4illin/convertx
+    image: ghcr.io/c4illin/convertx:v0.20.0
     restart: unless-stopped
     expose:
       - 3000

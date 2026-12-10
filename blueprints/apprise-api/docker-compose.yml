@@ -1,6 +1,6 @@
 services:
   apprise-api:
-    image: linuxserver/apprise-api:latest
+    image: linuxserver/apprise-api:2.4.0
     restart: unless-stopped
     expose:
       - 8000

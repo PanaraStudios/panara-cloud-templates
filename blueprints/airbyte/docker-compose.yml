@@ -12,7 +12,7 @@
 # password defined in the AIRBYTE_ADMIN_PASSWORD environment variable.
 #
 # To connect internal databases, ensure that they are on the same network as
-# the k3s container. This is available in Panara Cloud's UI starting from v0.30.0.
+# the k3s container (set the service's networks in Panara Cloud).
 
 name: airbyte
 

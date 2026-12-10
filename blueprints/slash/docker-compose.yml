@@ -1,6 +1,6 @@
 services:
   slash-app:
-    image: yourselfhosted/slash:latest
+    image: yourselfhosted/slash:0.5.3
 
     volumes:
       - slash-app-data:/var/opt/slash

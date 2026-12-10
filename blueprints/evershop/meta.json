@@ -1,8 +1,8 @@
 {
   "id": "evershop",
-  "name": "Evershop",
-  "version": "latest",
-  "description": "Your All-in-One open source ecommerce solution.",
+  "name": "EverShop",
+  "version": "2.4.0",
+  "description": "EverShop is an e-commerce platform for running an online shop, built with Node.js and React.",
   "logo": "evershop.svg",
   "links": {
     "github": "https://github.com/evershopcommerce/evershop",
@@ -10,7 +10,7 @@
     "docs": "https://evershop.io/docs/development/getting-started/introduction"
   },
   "tags": [
-    "e-commerce",
-    "shopping"
+    "business",
+    "e-commerce"
   ]
 }

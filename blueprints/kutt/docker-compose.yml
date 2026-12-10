@@ -1,6 +1,6 @@
 services:
   kutt:
-    image: kutt/kutt:main
+    image: kutt/kutt:v3.2.6
     volumes:
       - kutt_db_data:/var/lib/kutt
       - ../files/kutt/custom:/kutt/custom

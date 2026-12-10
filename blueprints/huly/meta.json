@@ -2,7 +2,7 @@
   "id": "huly",
   "name": "Huly",
   "version": "0.6.377",
-  "description": "Huly is an all-in-one project management platform and an alternative to Linear and Jira. Self-host it on your own server with Panara Cloud, which deploys Huly as a Docker Compose service in a few clicks.",
+  "description": "Huly is a project management platform with issue tracking, chat, documents and planning.",
   "logo": "huly.svg",
   "links": {
     "github": "https://github.com/hcengineering/huly-selfhost",
@@ -10,9 +10,9 @@
     "docs": "https://docs.huly.io/"
   },
   "tags": [
-    "project-management",
-    "community",
-    "discussion"
+    "productivity",
+    "tasks",
+    "chat"
   ],
   "seoTitle": "Self-Host Huly in minutes",
   "seoDescription": "All-in-one project management, an alternative to Linear and Jira. Self-host Huly on Panara Cloud in minutes – no manual setup needed."

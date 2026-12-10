@@ -2,7 +2,7 @@
   "id": "scrutiny",
   "name": "Scrutiny",
   "version": "v0.8.3-omnibus",
-  "description": "Hard Drive S.M.A.R.T Monitoring, Historical Trends & Real World Failure Thresholds",
+  "description": "Scrutiny monitors hard drive S.M.A.R.T. data, with historical trends and real-world failure thresholds.",
   "logo": "scrutiny.png",
   "links": {
     "github": "https://github.com/AnalogJ/scrutiny/",
@@ -11,6 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "nas"
+    "metrics"
   ]
 }

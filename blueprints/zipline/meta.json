@@ -2,7 +2,7 @@
   "id": "zipline",
   "name": "Zipline",
   "version": "v3.7.9",
-  "description": "A ShareX/file upload server that is easy to use, packed with features, and with an easy setup!",
+  "description": "Zipline is a file and screenshot upload server that works with ShareX and similar tools, with a URL shortener.",
   "logo": "zipline.png",
   "links": {
     "github": "https://github.com/diced/zipline",
@@ -10,7 +10,7 @@
     "docs": "https://zipline.diced.sh/docs/"
   },
   "tags": [
-    "media-system",
-    "storage"
+    "file-storage",
+    "file-sharing"
   ]
 }

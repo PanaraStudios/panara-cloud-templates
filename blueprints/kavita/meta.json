@@ -1,8 +1,8 @@
 {
   "id": "kavita",
   "name": "Kavita",
-  "version": "latest",
-  "description": "Kavita is a digital library server for comics, manga, and ebooks. Self-host it on your own server with Panara Cloud, which deploys Kavita as a Docker Compose service in a few clicks.",
+  "version": "0.9.1",
+  "description": "Kavita is a reading server for comics, manga and e-books.",
   "logo": "kavita.svg",
   "links": {
     "github": "https://github.com/Kareadita/Kavita",
@@ -11,9 +11,7 @@
   },
   "tags": [
     "media",
-    "ebooks",
-    "comics",
-    "library"
+    "books"
   ],
   "seoTitle": "Kavita Docker Compose Setup",
   "seoDescription": "Digital library server for comics and ebooks. Deploy Kavita with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

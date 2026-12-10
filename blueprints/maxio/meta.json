@@ -1,8 +1,8 @@
 {
   "id": "maxio",
   "name": "MaxIO",
-  "version": "0.2.1",
-  "description": "MaxIO is a lightweight, single-binary S3-compatible object storage server written in Rust",
+  "version": "0.4.2",
+  "description": "MaxIO is a lightweight, single-binary S3-compatible object storage server written in Rust.",
   "logo": "maxio.svg",
   "links": {
     "github": "https://github.com/coollabsio/maxio",
@@ -10,8 +10,7 @@
     "docs": "https://github.com/coollabsio/maxio/blob/main/README.md"
   },
   "tags": [
-    "s3",
-    "storage",
+    "file-storage",
     "object-storage"
   ]
 }

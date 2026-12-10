@@ -2,7 +2,7 @@
   "id": "wikijs",
   "name": "Wiki.js",
   "version": "2.5",
-  "description": "The most powerful and extensible open source Wiki software.",
+  "description": "Wiki.js is a wiki with a Markdown and visual editor, search and Git sync.",
   "logo": "wikijs.svg",
   "links": {
     "github": "https://github.com/requarks/wiki",
@@ -10,8 +10,6 @@
     "docs": "https://docs.requarks.io/"
   },
   "tags": [
-    "knowledge-base",
-    "self-hosted",
     "documentation"
   ]
 }

@@ -2,13 +2,15 @@
   "id": "cachkey",
   "name": "Cachkey",
   "version": "0.2.0",
-  "description": "Cachkey is an open-source, self-hosted manager for secrets and environment variables: encrypted values, per-environment access for your team, a CLI and a read-only API for servers and CI.",
+  "description": "Cachkey is a manager for secrets and environment variables, with per-environment team access, a CLI and a read-only API.",
   "logo": "cachkey.svg",
   "links": {
     "github": "https://github.com/Joyboy-dy/cachkey",
     "website": "https://github.com/Joyboy-dy/cachkey",
     "docs": "https://github.com/Joyboy-dy/cachkey/tree/main/docs"
   },
-  "tags": ["security", "secrets", "self-hosted"],
+  "tags": [
+    "security"
+  ],
   "license": "AGPL-3.0"
 }

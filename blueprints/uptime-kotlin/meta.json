@@ -2,7 +2,7 @@
   "id": "uptime-kotlin",
   "name": "Uptime Kotlin",
   "version": "1.5.0",
-  "description": "Uptime Kotlin is an open-source monitoring tool that tracks the uptime of your websites and services. Self-host it on your own server with Panara Cloud, which deploys Uptime Kotlin as a Docker Compose service in a few clicks.",
+  "description": "Uptime Kotlin is a monitoring tool that checks the uptime of your websites and services, with status pages.",
   "logo": "uptime-kotlin.png",
   "links": {
     "github": "https://github.com/TheoMeunier/uptime-kotlin",
@@ -10,7 +10,8 @@
     "docs": "https://uptime-kotlin.com/docs"
   },
   "tags": [
-    "monitoring"
+    "monitoring",
+    "uptime"
   ],
   "seoTitle": "Uptime Kotlin Docker Compose Setup",
   "seoDescription": "Uptime and website monitoring tool. Deploy Uptime Kotlin with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

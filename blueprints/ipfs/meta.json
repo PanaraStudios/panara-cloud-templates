@@ -1,8 +1,8 @@
 {
   "id": "ipfs",
-  "name": "IPFS (Kubo)",
-  "version": "latest",
-  "description": "IPFS (Kubo) is a decentralized peer-to-peer file sharing and storage network node. Host your own IPFS gateway and API.",
+  "name": "IPFS Kubo",
+  "version": "0.43.2",
+  "description": "Kubo is the reference IPFS node: it stores and shares files over the peer-to-peer IPFS network and serves a gateway and API.",
   "logo": "ipfs.svg",
   "links": {
     "github": "https://github.com/ipfs/kubo",
@@ -10,9 +10,6 @@
     "docs": "https://docs.ipfs.tech/"
   },
   "tags": [
-    "storage",
-    "decentralized",
-    "p2p",
-    "self-hosted"
+    "file-storage"
   ]
 }

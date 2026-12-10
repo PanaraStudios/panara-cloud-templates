@@ -1,13 +1,17 @@
 {
   "id": "openlivery",
   "name": "OpenLivery",
-  "version": "v0.4.0",
-  "description": "MIT-licensed WhatsApp AI agents for agencies, with separate client workspaces and branded portals in one self-hosted installation",
+  "version": "2.11.9",
+  "description": "OpenLivery runs WhatsApp AI agents for agencies, with separate client workspaces and branded portals.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/sarrazola/openlivery",
     "website": "https://www.openlivery.com",
     "docs": "https://github.com/sarrazola/openlivery/blob/main/docs/en/self-hosting.md"
   },
-  "tags": ["ai", "chat", "customer-support"]
+  "tags": [
+    "ai",
+    "whatsapp",
+    "agents"
+  ]
 }

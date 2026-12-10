@@ -1,8 +1,8 @@
 {
   "id": "capso",
-  "name": "Cap.so",
+  "name": "Cap",
   "version": "latest",
-  "description": "Cap.so is a platform for web and desktop applications with MySQL and S3 storage. It provides a complete development environment with database and file storage capabilities.",
+  "description": "Cap is a screen recording and sharing tool; this template runs its web app with MySQL and S3 storage.",
   "links": {
     "github": "https://github.com/CapSoftware/Cap",
     "website": "https://cap.so/",
@@ -10,10 +10,7 @@
   },
   "logo": "capso.png",
   "tags": [
-    "web",
-    "s3",
-    "mysql",
-    "development",
-    "self-hosted"
+    "media",
+    "video"
   ]
 }

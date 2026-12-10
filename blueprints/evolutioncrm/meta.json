@@ -1,8 +1,8 @@
 {
   "id": "evolutioncrm",
-  "name": "Evolution CRM",
-  "version": "latest",
-  "description": "Evo CRM Community is the open-source edition of the Evo CRM platform — a complete suite for AI-assisted customer support. It brings together authentication, CRM, AI agents, agent processing, bot pipelines and a modern frontend into a unified, self-hostable stack.",
+  "name": "Evo CRM",
+  "version": "1.2.0",
+  "description": "Evo CRM Community is a CRM for AI-assisted customer support, with authentication, AI agents, bot pipelines and a web front end.",
   "logo": "evolutionapi.png",
   "links": {
     "github": "https://github.com/evolution-foundation/evo-crm-community",
@@ -10,11 +10,8 @@
     "website": "https://evolutionfoundation.com.br"
   },
   "tags": [
+    "business",
     "crm",
-    "ai",
-    "agent",
-    "processing",
-    "bot",
-    "pipeline"
+    "support"
   ]
 }

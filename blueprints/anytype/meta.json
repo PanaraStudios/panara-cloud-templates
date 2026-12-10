@@ -2,7 +2,7 @@
   "id": "anytype",
   "name": "Anytype",
   "version": "latest",
-  "description": "Anytype is a private, offline-first app for notes and personal knowledge. Self-host it on your own server with Panara Cloud, which deploys Anytype as a Docker Compose service in a few clicks.",
+  "description": "Anytype is a local-first, encrypted app for notes and personal knowledge; this template runs a self-hosted sync network for it.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/grishy/any-sync-bundle",
@@ -10,9 +10,8 @@
     "website": "https://anytype.io/"
   },
   "tags": [
-    "note-taking",
-    "local-first",
-    "peer-to-peer"
+    "productivity",
+    "notes"
   ],
   "seoTitle": "Self-Host Anytype with Panara Cloud",
   "seoDescription": "Private, offline-first personal knowledge base. Self-host Anytype on Panara Cloud – view your client config afterward with a quick command inside the container."

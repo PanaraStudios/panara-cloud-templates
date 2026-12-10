@@ -2,7 +2,7 @@
   "id": "librechat",
   "name": "LibreChat",
   "version": "latest",
-  "description": "LibreChat is the ultimate open-source app for all your AI conversations, fully customizable and compatible with any AI provider (Openai, Ollama, Google etc.) \u00e2\u20ac\u201d all in one sleek interface.",
+  "description": "LibreChat is an AI chat app that works with many providers, such as OpenAI, Anthropic, Google and Ollama, in one interface.",
   "logo": "librechat.png",
   "links": {
     "github": "https://github.com/danny-avila/librechat",
@@ -11,10 +11,6 @@
   },
   "tags": [
     "ai",
-    "chatbot",
-    "llm",
-    "mit-license",
-    "byok",
-    "generative-ai"
+    "chatbot"
   ]
 }

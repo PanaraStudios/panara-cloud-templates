@@ -2,7 +2,7 @@
   "id": "open-fiesta",
   "name": "Open Fiesta",
   "version": "latest",
-  "description": "Open Fiesta is an open-source AI chat and inference UI, supporting multiple backends such as OpenRouter, Gemini, and Ollama.",
+  "description": "Open Fiesta is an AI chat UI for comparing several models side by side through OpenRouter, Gemini, Ollama and other backends.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/jaainil/open-fiesta",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "ai",
-    "chatbot",
-    "inference",
-    "frontend"
+    "chatbot"
   ]
 }

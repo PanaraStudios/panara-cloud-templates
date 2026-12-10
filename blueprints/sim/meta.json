@@ -2,7 +2,7 @@
   "id": "sim",
   "name": "Sim",
   "version": "latest",
-  "description": "Open-source visual workflow builder for building and deploying AI agent workflows.",
+  "description": "Sim is a visual builder for AI agent workflows.",
   "logo": "sim.svg",
   "links": {
     "github": "https://github.com/simstudioai/sim",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "ai",
-    "automation",
-    "workflow"
+    "agents"
   ]
 }

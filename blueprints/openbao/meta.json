@@ -1,8 +1,8 @@
 {
   "id": "openbao",
   "name": "OpenBao",
-  "version": "2.7.2",
-  "description": "OpenBao is an open-source, community-driven fork of HashiCorp Vault under the Linux Foundation for managing secrets, encryption keys and certificates. This template runs a single node with persistent Raft storage and the web UI. After deploy, open the UI to initialize OpenBao, store the unseal keys and root token safely, then unseal it (unseal again after every restart).",
+  "version": "2.7.3",
+  "description": "OpenBao is a fork of HashiCorp Vault for managing secrets, encryption keys and certificates; this template runs a single node with Raft storage.",
   "logo": "openbao.svg",
   "links": {
     "github": "https://github.com/openbao/openbao",
@@ -10,10 +10,7 @@
     "docs": "https://openbao.org/docs/"
   },
   "tags": [
-    "security",
-    "secrets",
-    "devops",
-    "infrastructure"
+    "security"
   ],
   "seoTitle": "OpenBao Docker Compose Setup",
   "seoDescription": "Open-source secrets manager forked from Vault. Deploy OpenBao with Docker Compose on Panara Cloud – persistent Raft storage, web UI, manual init and unseal.",

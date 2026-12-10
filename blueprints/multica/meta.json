@@ -2,7 +2,7 @@
   "id": "multica",
   "name": "Multica",
   "version": "latest",
-  "description": "Multica is an open-source managed agents platform for teams. Assign tasks to AI coding agents (Claude Code, Codex, OpenClaw and more) that execute autonomously, report progress, and build reusable skills over time.",
+  "description": "Multica is a platform for assigning tasks to AI coding agents that work autonomously, report progress and build reusable skills.",
   "logo": "multica.svg",
   "links": {
     "github": "https://github.com/multica-ai/multica",
@@ -11,11 +11,6 @@
   },
   "tags": [
     "ai",
-    "agents",
-    "automation",
-    "self-hosted",
-    "claude-code",
-    "codex",
-    "developer-tools"
+    "agents"
   ]
 }

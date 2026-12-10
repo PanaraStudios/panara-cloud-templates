@@ -2,7 +2,7 @@
   "id": "marketing-dashboard",
   "name": "Marketing Dashboard",
   "version": "latest",
-  "description": "Self-hosted marketing operations dashboard for product-led growth, checkout analytics, paid media, SEO signals, and Stripe readiness.",
+  "description": "A marketing operations dashboard for product-led growth, checkout analytics, paid media, SEO signals and Stripe readiness.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/abel-yelin/marketing-dashboard",
@@ -11,9 +11,6 @@
   },
   "tags": [
     "analytics",
-    "marketing",
-    "self-hosted",
-    "postgresql",
-    "nextjs"
+    "marketing"
   ]
 }

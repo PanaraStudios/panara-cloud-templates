@@ -1,6 +1,6 @@
 services:
   couchdb:
-    image: couchdb:latest
+    image: couchdb:3.5.3
     expose:
       - '5984'
     volumes:

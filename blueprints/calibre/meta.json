@@ -1,8 +1,8 @@
 {
   "id": "calibre",
   "name": "Calibre",
-  "version": "7.26.0",
-  "description": "Calibre is a comprehensive e-book management tool designed to organize, convert, and read your e-book collection. It supports most of the major e-book formats and is compatible with various e-book reader devices.",
+  "version": "9.20.0",
+  "description": "Calibre is an e-book manager for organising, converting and reading e-books; this image runs its desktop app in the browser.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/kovidgoyal/calibre",
@@ -10,7 +10,7 @@
     "docs": "https://manual.calibre-ebook.com/"
   },
   "tags": [
-    "documents",
-    "e-commerce"
+    "media",
+    "books"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "odoo_17",
-  "name": "Odoo",
+  "name": "Odoo 17",
   "version": "17.0",
-  "description": "Odoo is a free and open source business management software that helps you manage your company's operations.",
+  "description": "Odoo is a suite of business apps for ERP, CRM, accounting, inventory, sales and more (version 17).",
   "logo": "odoo.png",
   "links": {
     "github": "https://github.com/odoo/odoo",
@@ -10,6 +10,8 @@
     "docs": "https://www.odoo.com/documentation/"
   },
   "tags": [
-    "erp"
+    "business",
+    "erp",
+    "crm"
   ]
 }

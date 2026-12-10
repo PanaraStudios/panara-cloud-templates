@@ -1,8 +1,8 @@
 {
   "id": "omni-tools",
-  "name": "Omni-Tools",
-  "version": "latest",
-  "description": "Omni-Tools is a collection of useful tools in a single self-hosted web application.",
+  "name": "OmniTools",
+  "version": "0.7.0",
+  "description": "OmniTools is a collection of web utilities for images, video, PDFs, text and data that run in the browser.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/iib0011/omni-tools",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/iib0011/omni-tools"
   },
   "tags": [
-    "tools",
-    "utilities",
-    "collection",
-    "self-hosted"
+    "utilities"
   ]
 }

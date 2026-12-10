@@ -2,7 +2,7 @@
   "id": "uptime-kuma",
   "name": "Uptime Kuma",
   "version": "2.5.8",
-  "description": "Uptime Kuma is an open-source monitoring tool that tracks the uptime of your websites and services. Self-host it on your own server with Panara Cloud, which deploys Uptime Kuma as a Docker Compose service in a few clicks.",
+  "description": "Uptime Kuma is a monitoring tool that checks the uptime of websites and services, with notifications and status pages.",
   "logo": "uptime-kuma.png",
   "links": {
     "github": "https://github.com/louislam/uptime-kuma",
@@ -10,7 +10,8 @@
     "docs": "https://github.com/louislam/uptime-kuma/wiki"
   },
   "tags": [
-    "monitoring"
+    "monitoring",
+    "uptime"
   ],
   "seoTitle": "Uptime Kuma Docker Compose Setup",
   "seoDescription": "Uptime and website monitoring tool. Deploy Uptime Kuma with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

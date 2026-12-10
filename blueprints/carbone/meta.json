@@ -1,8 +1,8 @@
 {
   "id": "carbone",
   "name": "Carbone",
-  "version": "4.25.5",
-  "description": "Carbone is a high-performance, self-hosted document generation engine. It allows you to generate reports, invoices, and documents in various formats (e.g., PDF, DOCX, XLSX) using JSON data and template-based rendering.",
+  "version": "full-5.19.1",
+  "description": "Carbone is a report and document generator that fills DOCX, XLSX or ODT templates with JSON data and outputs PDF and other formats.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/carboneio/carbone",
@@ -10,9 +10,7 @@
     "docs": "https://carbone.io/documentation/design/overview/getting-started.html"
   },
   "tags": [
-    "document-generation",
-    "automation",
-    "reporting",
-    "productivity"
+    "developer-tools",
+    "api"
   ]
 }

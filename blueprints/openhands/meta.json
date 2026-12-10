@@ -2,7 +2,7 @@
   "id": "openhands",
   "name": "OpenHands",
   "version": "0.1.1",
-  "description": "OpenHands is an open-source platform for running and managing AI agents.",
+  "description": "OpenHands is a platform for AI software development agents that write code, run commands and browse the web.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/all-hands-ai/OpenHands",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "ai",
-    "agents",
-    "llm",
-    "openai"
+    "agents"
   ]
 }

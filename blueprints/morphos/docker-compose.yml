@@ -1,6 +1,6 @@
 services:
   morphos-server:
-    image: ghcr.io/danvergara/morphos-server:latest
+    image: ghcr.io/danvergara/morphos-server:0.6.0
     restart: unless-stopped
     expose:
       - 8080

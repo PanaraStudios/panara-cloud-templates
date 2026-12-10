@@ -1,8 +1,8 @@
 {
   "id": "puppetflow-postgres",
-  "name": "Puppetflow with Postgres",
+  "name": "Puppetflow with PostgreSQL",
   "version": "v2026.11.7",
-  "description": "A self-hosted browser automation platform for building, running, and monitoring JavaScript workflows powered by Puppeteer and PostgreSQL.",
+  "description": "Puppetflow is a browser automation platform for building, running and monitoring JavaScript workflows with Puppeteer; this template stores data in PostgreSQL.",
   "logo": "puppetflow.png",
   "links": {
     "github": "https://github.com/puppetflow/puppetflow",
@@ -10,9 +10,6 @@
     "docs": "https://docs.puppetflow.com/"
   },
   "tags": [
-    "automation",
-    "browser",
-    "workflow",
-    "postgres"
+    "automation"
   ]
 }

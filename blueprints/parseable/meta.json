@@ -1,8 +1,8 @@
 {
   "id": "parseable",
   "name": "Parseable",
-  "version": "v1.6.5",
-  "description": "Fast observability and log analytics platform on object storage",
+  "version": "v2.8.0",
+  "description": "Parseable is a log analytics and observability platform that stores data on object storage.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/parseablehq/parseable",
@@ -10,9 +10,7 @@
     "docs": "https://www.parseable.com/docs"
   },
   "tags": [
-    "observability",
-    "logging",
-    "analytics",
-    "monitoring"
+    "monitoring",
+    "logs"
   ]
 }

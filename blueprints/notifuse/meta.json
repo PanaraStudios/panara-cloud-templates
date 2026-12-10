@@ -1,8 +1,8 @@
 {
   "id": "notifuse",
   "name": "Notifuse",
-  "version": "latest",
-  "description": "Open-source newsletter and notification platform that empowers teams to create, send, and track communications at scale.",
+  "version": "45.1",
+  "description": "Notifuse is an email platform for newsletters and transactional messages, with templates, campaigns and tracking.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/notifuse/notifuse",
@@ -10,9 +10,7 @@
     "docs": "https://docs.notifuse.com/"
   },
   "tags": [
-    "newsletter",
     "email",
-    "communication",
-    "notifications"
+    "newsletter"
   ]
 }

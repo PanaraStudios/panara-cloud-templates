@@ -1,7 +1,7 @@
 
 services:
   owncast:
-    image: owncast/owncast:latest
+    image: owncast/owncast:0.3.0
     restart: unless-stopped
     volumes:
       - owncast-data:/app/data

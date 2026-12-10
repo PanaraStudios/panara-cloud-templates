@@ -1,8 +1,8 @@
 {
   "id": "openpanel",
   "name": "OpenPanel",
-  "version": "2.2.1",
-  "description": "An open-source web and product analytics platform that combines the power of Mixpanel with the ease of Plausible and one of the best Google Analytics replacements.",
+  "version": "2.3.0",
+  "description": "OpenPanel is a web and product analytics platform with events, funnels and retention.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/Openpanel-dev/openpanel",

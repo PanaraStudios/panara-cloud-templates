@@ -1,8 +1,8 @@
 {
   "id": "paperclip",
   "name": "Paperclip",
-  "version": "latest",
-  "description": "Paperclip is an open-source control plane for managing teams of AI agents, goals, budgets, tickets, and recurring work.",
+  "version": "2026.1207.0",
+  "description": "Paperclip is a control plane for teams of AI agents, with goals, budgets, tickets and recurring work.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/paperclipai/paperclip",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "ai",
-    "agents",
-    "automation",
-    "self-hosted"
+    "agents"
   ]
 }

@@ -1,6 +1,6 @@
 services:
   komari:
-    image: ghcr.io/komari-monitor/komari:latest
+    image: ghcr.io/komari-monitor/komari:1.6.2
     restart: unless-stopped
     volumes:
       - komari-data:/app/data

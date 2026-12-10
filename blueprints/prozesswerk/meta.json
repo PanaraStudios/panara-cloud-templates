@@ -2,12 +2,14 @@
   "id": "prozesswerk",
   "name": "Prozesswerk",
   "version": "1.0.0",
-  "description": "Describe business processes in plain language and get editable BPMN 2.0 diagrams. Self-hosted and model-agnostic — works with any OpenAI-compatible LLM.",
+  "description": "Prozesswerk turns plain-language descriptions of business processes into editable BPMN 2.0 diagrams, using any OpenAI-compatible LLM.",
   "logo": "prozesswerk.svg",
   "links": {
     "github": "https://github.com/guidoesser/prozesswerk",
     "website": "",
     "docs": "https://github.com/guidoesser/prozesswerk#readme"
   },
-  "tags": ["bpmn", "ai", "automation", "self-hosted"]
+  "tags": [
+    "ai"
+  ]
 }

@@ -2,7 +2,7 @@
   "id": "lodestone",
   "name": "Lodestone",
   "version": "0.5.1",
-  "description": "A free, open source server hosting tool for Minecraft and other multiplayers games.",
+  "description": "Lodestone is a server hosting tool for Minecraft and other multiplayer games.",
   "logo": "lodestone.png",
   "links": {
     "github": "https://github.com/Lodestone-Team/lodestone",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/Lodestone-Team/lodestone/wiki"
   },
   "tags": [
-    "minecraft",
-    "hosting",
-    "server"
+    "gaming"
   ]
 }

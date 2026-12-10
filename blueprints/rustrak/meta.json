@@ -1,8 +1,8 @@
 {
   "id": "rustrak",
   "name": "Rustrak",
-  "version": "latest",
-  "description": "Self-hosted error tracking compatible with Sentry SDKs. Server only, written in Rust: 32 MB of memory at idle, with SQLite storage. No external database required.",
+  "version": "0.38.1",
+  "description": "Rustrak is a lightweight error tracker compatible with the Sentry SDKs; this template runs only the server, with SQLite.",
   "logo": "rustrak.svg",
   "links": {
     "github": "https://github.com/rustrak/rustrak",
@@ -10,10 +10,6 @@
     "docs": "https://rustrak.github.io/rustrak/getting-started/overview"
   },
   "tags": [
-    "monitoring",
-    "error-tracking",
-    "sentry",
-    "rust",
-    "observability"
+    "monitoring"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "cup",
   "name": "Cup",
   "version": "latest",
-  "description": "Cup is a self-hosted Docker container management UI.",
+  "description": "Cup checks your Docker containers for image updates and shows them in a web UI.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/sergi0g/cup",
@@ -10,10 +10,6 @@
     "docs": "https://cup.sergi0g.dev/docs"
   },
   "tags": [
-    "docker",
-    "container",
-    "management",
-    "ui",
-    "self-hosted"
+    "infrastructure"
   ]
 }

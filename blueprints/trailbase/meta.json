@@ -2,7 +2,7 @@
   "id": "trailbase",
   "name": "TrailBase",
   "version": "latest",
-  "description": "TrailBase is a blazingly fast, open-source application server with type-safe APIs, built-in WebAssembly runtime, realtime, auth, and admin UI built on Rust, SQLite & Wasmtime.",
+  "description": "TrailBase is an application server built on Rust, SQLite and Wasmtime, with type-safe APIs, real-time updates, authentication and an admin UI.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/trailbaseio/trailbase",
@@ -10,8 +10,7 @@
     "docs": "https://trailbase.io/getting-started/install"
   },
   "tags": [
-    "backend",
-    "database",
-    "api"
+    "developer-tools",
+    "backend"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "homelable",
   "name": "Homelable",
-  "version": "3.6.0",
-  "description": "Self-hosted homelab infrastructure visualisation, documentation, network scanning and live monitoring.",
+  "version": "3.8.0",
+  "description": "Homelable maps and documents your homelab: it scans your network, draws your infrastructure and shows live status.",
   "logo": "homelable.svg",
   "links": {
     "github": "https://github.com/Pouzor/homelable",
@@ -10,10 +10,6 @@
     "docs": "https://github.com/Pouzor/homelable/blob/main/INSTALLATION.md"
   },
   "tags": [
-    "homelab",
-    "network",
-    "monitoring",
-    "documentation",
-    "self-hosted"
+    "infrastructure"
   ]
 }

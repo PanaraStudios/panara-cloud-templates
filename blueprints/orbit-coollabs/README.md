@@ -1,6 +1,6 @@
-# Orbit by Coolify
+# Orbit (coollabs)
 
-A self-hosted workspace for teams: tasks, docs, and chat in one app on your own server. AI clients connect over MCP and get the full context of your workspace without your data leaving your server. Orbit is built by the team behind Coolify and is a single Rust binary with the web app embedded; data lives in SQLite on local volumes.
+A self-hosted workspace for teams: tasks, docs, and chat in one app on your own server. AI clients connect over MCP and get the full context of your workspace without your data leaving your server. Orbit is built by coollabs and is a single Rust binary with the web app embedded; data lives in SQLite on local volumes.
 
 This template deploys the latest stable release (**0.3.0**). It does **not** include Orbit's inbound mail server: that feature exists only in pre-release builds and is not part of any stable release yet (0.3.0 rejects the `ORBIT_MAIL_*` settings as unknown). Once upstream ships it in a release, a mail variant of this template can follow. Outbound email (invitations, password resets) works in this template by saving your own SMTP server under **Admin → Settings → Email** after setup.
 

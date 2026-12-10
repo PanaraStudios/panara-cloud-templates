@@ -1,8 +1,8 @@
 {
   "id": "rustrak-full",
-  "name": "Rustrak (Full Stack)",
-  "version": "latest",
-  "description": "Self-hosted error tracking compatible with Sentry SDKs. Full stack: Rust server, web dashboard and PostgreSQL.",
+  "name": "Rustrak (full stack)",
+  "version": "0.38.1",
+  "description": "Rustrak is a lightweight error tracker compatible with the Sentry SDKs; this template runs the server, the web dashboard and PostgreSQL.",
   "logo": "rustrak.svg",
   "links": {
     "github": "https://github.com/rustrak/rustrak",
@@ -10,11 +10,6 @@
     "docs": "https://rustrak.github.io/rustrak/getting-started/overview"
   },
   "tags": [
-    "monitoring",
-    "error-tracking",
-    "sentry",
-    "rust",
-    "observability",
-    "postgresql"
+    "monitoring"
   ]
 }

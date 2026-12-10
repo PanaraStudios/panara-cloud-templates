@@ -1,8 +1,8 @@
 {
   "id": "windows",
-  "name": "Windows (dockerized)",
+  "name": "Windows (Docker)",
   "version": "4.00",
-  "description": "Windows inside a Docker container.",
+  "description": "Runs Windows in a virtual machine inside a Docker container, with a web viewer.",
   "logo": "windows.png",
   "links": {
     "github": "https://github.com/dockur/windows",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/dockur/windows?tab=readme-ov-file#how-do-i-use-it"
   },
   "tags": [
-    "self-hosted",
-    "open-source",
-    "os"
+    "utilities"
   ]
 }

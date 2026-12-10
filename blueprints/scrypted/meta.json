@@ -1,8 +1,8 @@
 {
   "id": "scrypted",
   "name": "Scrypted",
-  "version": "latest",
-  "description": "Scrypted is a home automation platform that integrates with various smart home devices and provides NVR capabilities for video surveillance.",
+  "version": "0.4.6",
+  "description": "Scrypted is a home automation platform for cameras, with an NVR and integrations with HomeKit, Google Home and Alexa.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/koush/scrypted",
@@ -10,9 +10,6 @@
     "docs": "https://docs.scrypted.app/"
   },
   "tags": [
-    "home-automation",
-    "nvr",
-    "smart-home",
-    "surveillance"
+    "home-automation"
   ]
 }

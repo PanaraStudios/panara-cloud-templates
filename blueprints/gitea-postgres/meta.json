@@ -2,7 +2,7 @@
   "id": "gitea-postgres",
   "name": "Gitea (PostgreSQL)",
   "version": "1.27.3",
-  "description": "Gitea is a lightweight Git service for hosting code repositories. Self-host it on your own server with Panara Cloud, which deploys Gitea as a Docker Compose service in a few clicks.",
+  "description": "Gitea is a lightweight Git service for hosting repositories, with issues, pull requests and packages; this template uses PostgreSQL.",
   "logo": "gitea.png",
   "links": {
     "github": "https://github.com/go-gitea/gitea",
@@ -10,11 +10,8 @@
     "docs": "https://docs.gitea.com/"
   },
   "tags": [
-    "git",
-    "scm",
-    "postgres",
     "developer-tools",
-    "self-hosted"
+    "git"
   ],
   "seoTitle": "Gitea Docker Compose Setup",
   "seoDescription": "Lightweight self-hosted Git service. Deploy Gitea with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

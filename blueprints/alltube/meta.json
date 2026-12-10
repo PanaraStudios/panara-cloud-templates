@@ -1,8 +1,8 @@
 {
   "id": "alltube",
   "name": "AllTube",
-  "version": "latest",
-  "description": "AllTube Download is an application designed to facilitate the downloading of videos from YouTube and other video sites. It provides an HTML GUI for youtube-dl with video conversion capabilities and JSON API support.",
+  "version": "3.1.1",
+  "description": "AllTube is a web interface for youtube-dl that downloads and converts videos from YouTube and other sites.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/Rudloff/alltube",
@@ -12,6 +12,6 @@
   "tags": [
     "media",
     "video",
-    "downloader"
+    "downloaders"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "limesurvey",
   "name": "LimeSurvey",
   "version": "6.17.2+260507",
-  "description": "LimeSurvey is an open-source research platform for building and running online surveys. Self-host it on your own server with Panara Cloud, which deploys LimeSurvey as a Docker Compose service in a few clicks.",
+  "description": "LimeSurvey is a platform for building and running online surveys.",
   "logo": "limesurvey.svg",
   "links": {
     "github": "https://github.com/LimeSurvey/LimeSurvey",
@@ -10,9 +10,7 @@
     "docs": "https://www.limesurvey.org/manual/"
   },
   "tags": [
-    "forms",
-    "questionnaire",
-    "survey"
+    "business"
   ],
   "seoTitle": "LimeSurvey Docker Compose Setup",
   "seoDescription": "Platform for building online surveys. Deploy LimeSurvey with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

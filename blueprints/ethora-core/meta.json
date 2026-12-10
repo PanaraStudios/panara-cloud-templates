@@ -2,7 +2,7 @@
   "id": "ethora-core",
   "name": "Ethora Core",
   "version": "2610",
-  "description": "Self-hosted chat and messaging server: API, web chat and admin panel, XMPP server (ejabberd) and file storage, with SDKs for web, iOS, Android and React Native.",
+  "description": "Ethora Core is a chat and messaging server with an API, web chat, admin panel, XMPP server and file storage, plus SDKs for web and mobile.",
   "logo": "ethora.svg",
   "links": {
     "github": "https://github.com/dappros/ethora-install",
@@ -10,7 +10,7 @@
     "docs": "https://github.com/dappros/ethora-install/tree/main/deploy/compose"
   },
   "tags": [
-    "chat",
-    "self-hosted"
+    "communication",
+    "chat"
   ]
 }

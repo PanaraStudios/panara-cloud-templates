@@ -1,8 +1,8 @@
 {
   "id": "paperless-ngx",
   "name": "Paperless-ngx",
-  "version": "2.20.15",
-  "description": "Paperless-ngx is a document management system that turns scanned paperwork into a searchable archive. Self-host it on your own server with Panara Cloud, which deploys Paperless-ngx as a Docker Compose service in a few clicks.",
+  "version": "3.5.1",
+  "description": "Paperless-ngx is a document management system that turns scanned paperwork into a searchable archive.",
   "logo": "paperless-ngx.svg",
   "links": {
     "github": "https://github.com/paperless-ngx/paperless-ngx",
@@ -10,10 +10,7 @@
     "docs": "https://docs.paperless-ngx.com/"
   },
   "tags": [
-    "documents",
-    "ocr",
-    "productivity",
-    "self-hosted"
+    "productivity"
   ],
   "seoTitle": "Paperless-ngx Docker Compose Setup",
   "seoDescription": "Document scanning and archiving system. Deploy Paperless-ngx with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

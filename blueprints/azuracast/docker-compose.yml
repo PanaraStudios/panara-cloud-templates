@@ -1,6 +1,6 @@
 services:
   azuracast:
-    image: ghcr.io/azuracast/azuracast:latest
+    image: ghcr.io/azuracast/azuracast:0.24.1
     restart: unless-stopped
     expose:
       - 80
@@ -21,7 +21,7 @@ services:
       - mariadb
 
   mariadb:
-    image: mariadb:11.4
+    image: mariadb:11.8
     restart: unless-stopped
     volumes:
       - mariadb-data:/var/lib/mysql

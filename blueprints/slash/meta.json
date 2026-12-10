@@ -1,8 +1,8 @@
 {
   "id": "slash",
   "name": "Slash",
-  "version": "latest",
-  "description": "Slash is a modern, self-hosted bookmarking service and link shortener that helps you organize and share your favorite links.",
+  "version": "0.5.3",
+  "description": "Slash is a bookmark manager and link shortener for sharing links under short names.",
   "logo": "slash.png",
   "links": {
     "github": "https://github.com/yourselfhosted/slash",
@@ -10,8 +10,7 @@
     "docs": "https://github.com/yourselfhosted/slash/wiki"
   },
   "tags": [
-    "bookmarks",
-    "link-shortener",
-    "self-hosted"
+    "productivity",
+    "bookmarks"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "enshrouded",
   "name": "Enshrouded",
-  "version": "1.0.0",
-  "description": "Enshrouded steam dedicated server.",
+  "version": "1.8.1",
+  "description": "A dedicated server for the game Enshrouded.",
   "logo": "enshrouded.png",
   "links": {
     "github": "https://github.com/mornedhels/enshrouded-server",

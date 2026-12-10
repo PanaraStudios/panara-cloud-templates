@@ -1,8 +1,8 @@
 {
   "id": "2fauth",
   "name": "2FAuth",
-  "version": "9.0.1",
-  "description": "2FAuth is a self-hosted web app for managing two-factor authentication tokens: organize all your 2FA accounts, generate codes in the browser, and sign in with passkeys or WebAuthn.",
+  "version": "9.1.0",
+  "description": "2FAuth is a web app for managing two-factor authentication accounts and generating their one-time codes, with passkey and WebAuthn sign-in.",
   "logo": "2fauth.svg",
   "links": {
     "docs": "https://docs.2fauth.app",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "security",
-    "2fa",
     "authentication"
   ]
 }

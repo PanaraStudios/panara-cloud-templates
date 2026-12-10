@@ -1,6 +1,6 @@
 services:
   clickhouse:
-    image: clickhouse/clickhouse-server:latest
+    image: clickhouse/clickhouse-server:26.11.14
     restart: unless-stopped
     environment:
       - CLICKHOUSE_USER=${CLICKHOUSE_USER}

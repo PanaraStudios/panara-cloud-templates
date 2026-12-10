@@ -1,8 +1,8 @@
 {
   "id": "chirpstack",
   "name": "ChirpStack",
-  "version": "4",
-  "description": "Open-source LoRaWAN Network Server for IoT applications. Complete stack with gateway bridges, REST API, and web interface for managing LoRaWAN devices and gateways.",
+  "version": "4.20.2",
+  "description": "ChirpStack is a LoRaWAN network server for IoT, with gateway bridges, a REST API and a web interface.",
   "logo": "chirpstack.png",
   "links": {
     "github": "https://github.com/chirpstack/chirpstack",
@@ -10,10 +10,6 @@
     "docs": "https://www.chirpstack.io/docs/"
   },
   "tags": [
-    "iot",
-    "lorawan",
-    "network-server",
-    "gateway",
-    "monitoring"
+    "home-automation"
   ]
 }

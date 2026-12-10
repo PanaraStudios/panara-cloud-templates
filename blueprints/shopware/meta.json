@@ -2,7 +2,7 @@
   "id": "shopware",
   "name": "Shopware",
   "version": "6.7.8.2",
-  "description": "One-click Shopware 6 blueprint with bundled MySQL, Redis, bootstrap, init, worker, and scheduler services.",
+  "description": "Shopware 6 is an e-commerce platform; this template includes MySQL, Redis and the worker and scheduler services.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/shopware/shopware",
@@ -10,10 +10,7 @@
     "docs": "https://developer.shopware.com/"
   },
   "tags": [
-    "e-commerce",
-    "shop",
-    "php",
-    "mysql",
-    "redis"
+    "business",
+    "e-commerce"
   ]
 }

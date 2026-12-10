@@ -2,7 +2,7 @@
   "id": "opendots",
   "name": "OpenDots",
   "version": "0.1.0-625452e",
-  "description": "OpenDots is an open-source template from CopilotKit for always-on AI coworkers: specialist Dots with their own computer, a document workspace with Spaces and pages, chat, calls and Slack, built with CopilotKit and AG-UI.",
+  "description": "OpenDots is a CopilotKit template for always-on AI coworkers with their own computer, a document workspace, chat, calls and Slack.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/CopilotKit/OpenDots",
@@ -11,11 +11,6 @@
   },
   "tags": [
     "ai",
-    "agents",
-    "assistant",
-    "copilotkit",
-    "chat",
-    "productivity",
-    "self-hosted"
+    "agents"
   ]
 }

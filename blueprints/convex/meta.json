@@ -2,12 +2,15 @@
   "id": "convex",
   "name": "Convex",
   "version": "72ce13c",
-  "description": "Convex is an open-source reactive database designed to make life easy for web app developers.",
+  "description": "Convex is a reactive backend with a document database, server functions and real-time sync for web apps.",
   "logo": "convex.svg",
   "links": {
     "github": "https://github.com/convex/convex-backend",
     "website": "https://www.convex.dev/",
     "docs": "https://www.convex.dev/docs"
   },
-  "tags": ["backend", "database", "api"]
+  "tags": [
+    "developer-tools",
+    "backend"
+  ]
 }

@@ -2,7 +2,7 @@
   "id": "windmill",
   "name": "Windmill",
   "version": "latest",
-  "description": "A developer platform to build production-grade workflows and internal apps. Open-source alternative to Airplane, Retool, and GitHub Actions.",
+  "description": "Windmill is a developer platform for building scripts, workflows and internal apps.",
   "logo": "windmill.svg",
   "links": {
     "github": "https://github.com/windmill-labs/windmill",
@@ -10,8 +10,7 @@
     "docs": "https://docs.windmill.dev/"
   },
   "tags": [
-    "workflow",
     "automation",
-    "development"
+    "low-code"
   ]
 }

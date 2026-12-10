@@ -1,8 +1,8 @@
 {
   "id": "uptimekit",
-  "name": "Uptimekit",
+  "name": "UptimeKit",
   "version": "5.2.1",
-  "description": "The modern open-source status page and monitoring solution.",
+  "description": "UptimeKit is an uptime monitoring tool with status pages and distributed checks.",
   "logo": "uptimekit.svg",
   "links": {
     "github": "https://github.com/uptimekit/uptimekit",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "uptime",
-    "status-page",
-    "distributed"
+    "uptime"
   ]
 }

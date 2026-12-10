@@ -1,8 +1,8 @@
 {
   "id": "tooljet",
-  "name": "Tooljet",
+  "name": "ToolJet",
   "version": "ee-lts-latest",
-  "description": "Tooljet is an open-source low-code platform that allows you to build internal tools quickly and efficiently. It provides a user-friendly interface for creating applications without extensive coding knowledge.",
+  "description": "ToolJet is a low-code platform for building internal tools and business apps.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/ToolJet/ToolJet",
@@ -10,8 +10,7 @@
     "docs": "https://docs.tooljet.ai/"
   },
   "tags": [
-    "file-sync",
-    "file-sharing",
-    "self-hosted"
+    "developer-tools",
+    "low-code"
   ]
 }

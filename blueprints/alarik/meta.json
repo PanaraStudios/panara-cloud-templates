@@ -1,7 +1,7 @@
 {
   "id": "alarik",
   "name": "Alarik",
-  "description": "Alarik is a high-performance, S3-compatible object storage.",
+  "description": "Alarik is an S3-compatible object storage server with a web console.",
   "logo": "alarik.png",
   "version": "latest",
   "links": {
@@ -10,8 +10,7 @@
     "docs": "https://alarik.io/docs"
   },
   "tags": [
-    "storage",
-    "s3",
+    "file-storage",
     "object-storage"
   ]
 }

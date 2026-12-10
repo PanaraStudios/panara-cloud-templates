@@ -1,8 +1,8 @@
 {
   "id": "bigcapital",
-  "name": "BigCapital",
+  "name": "Bigcapital",
   "version": "latest",
-  "description": "BigCapital is a great open source alternative to QuickBooks. A comprehensive accounting and financial management system for businesses.",
+  "description": "Bigcapital is accounting and inventory software for small businesses, with invoicing and financial reports.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/bigcapitalhq/bigcapital",
@@ -10,11 +10,7 @@
     "docs": "https://github.com/bigcapitalhq/bigcapital"
   },
   "tags": [
-    "accounting",
     "finance",
-    "bookkeeping",
-    "quickbooks",
-    "erp",
-    "business"
+    "accounting"
   ]
 }

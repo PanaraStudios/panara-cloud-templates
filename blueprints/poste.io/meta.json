@@ -2,22 +2,15 @@
   "id": "poste.io",
   "name": "Poste.io",
   "version": "latest",
-  "description": "Complete mail server solution with SMTP, IMAP, POP3, antispam, antivirus, web administration and webmail client.",
+  "description": "Poste.io is a mail server with SMTP, IMAP, POP3, spam and virus filtering, web administration and webmail.",
   "logo": "poste.io.svg",
   "links": {
-    "github": "https://bitbucket.org/analogic/mailserver",
+    "github": "https://hub.docker.com/r/analogic/poste.io",
     "website": "https://poste.io/",
     "docs": "https://poste.io/doc/",
     "docker": "https://hub.docker.com/r/analogic/poste.io"
   },
   "tags": [
-    "email",
-    "mail-server",
-    "smtp",
-    "imap",
-    "pop3",
-    "antispam",
-    "antivirus",
-    "webmail"
+    "email"
   ]
 }

@@ -1,6 +1,6 @@
 services:
   openclaw:
-    image: "coollabsio/openclaw:2026.2.6"
+    image: "coollabsio/openclaw:2026.12.5"
     environment:
       - AUTH_USERNAME=${AUTH_USERNAME}
       - AUTH_PASSWORD=${AUTH_PASSWORD}
@@ -65,7 +65,7 @@ services:
 
 
   browser:
-    image: "coollabsio/openclaw-browser:latest"
+    image: "coollabsio/openclaw-browser:0.3.0"
     environment:
       - PUID=1000
       - PGID=1000

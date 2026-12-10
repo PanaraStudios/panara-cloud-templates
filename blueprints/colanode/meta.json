@@ -1,8 +1,8 @@
 {
   "id": "colanode",
-  "name": "Colanode Server",
+  "name": "Colanode",
   "version": "v0.1.6",
-  "description": "Open-source and local-first Slack and Notion alternative that puts you in control of your data",
+  "description": "Colanode is a local-first collaboration workspace with chat, documents and databases; this template runs its server.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/colanode/colanode",
@@ -10,8 +10,8 @@
     "docs": "https://colanode.com/docs/"
   },
   "tags": [
-    "documentation",
-    "knowledge-base",
-    "collaboration"
+    "productivity",
+    "chat",
+    "notes"
   ]
 }

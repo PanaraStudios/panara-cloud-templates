@@ -2,7 +2,7 @@
   "id": "dumbdrop",
   "name": "DumbDrop",
   "version": "latest",
-  "description": "DumbDrop is a simple, self-hosted file sharing service with no database or authentication required.",
+  "description": "DumbDrop is a simple drag-and-drop file upload service with no database.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/dumbwareio/dumbdrop",
@@ -10,8 +10,7 @@
     "docs": "https://github.com/dumbwareio/dumbdrop"
   },
   "tags": [
-    "file-sharing",
-    "self-hosted",
-    "simple"
+    "file-storage",
+    "file-sharing"
   ]
 }

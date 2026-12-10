@@ -2,14 +2,15 @@
   "id": "focalboard",
   "name": "Focalboard",
   "version": "8.0.0",
-  "description": "Open source project management for technical teams",
+  "description": "Focalboard is a project management tool with kanban boards, tables and calendars.",
   "logo": "focalboard.png",
   "links": {
     "github": "https://github.com/sysblok/focalboard",
-    "website": "https://focalboard.com",
-    "docs": "https://www.focalboard.com/docs/"
+    "website": "https://github.com/mattermost-community/focalboard",
+    "docs": "https://github.com/mattermost-community/focalboard#readme"
   },
   "tags": [
-    "kanban"
+    "productivity",
+    "tasks"
   ]
 }

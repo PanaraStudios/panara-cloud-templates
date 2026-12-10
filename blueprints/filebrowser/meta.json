@@ -1,8 +1,8 @@
 {
   "id": "filebrowser",
   "name": "File Browser",
-  "version": "2.31.2",
-  "description": "Filebrowser is a standalone file manager for uploading, deleting, previewing, renaming, and editing files, with support for multiple users, each with their own directory.",
+  "version": "2.63.23",
+  "description": "File Browser is a web file manager for uploading, previewing, renaming and editing files, with per-user directories.",
   "logo": "filebrowser.svg",
   "links": {
     "github": "https://github.com/filebrowser/filebrowser",
@@ -10,7 +10,6 @@
     "docs": "https://filebrowser.org/"
   },
   "tags": [
-    "file-manager",
-    "storage"
+    "file-storage"
   ]
 }

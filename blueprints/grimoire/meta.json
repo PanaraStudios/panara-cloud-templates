@@ -2,7 +2,7 @@
   "id": "grimoire",
   "name": "Grimoire",
   "version": "latest",
-  "description": "Grimoire is a self-hosted bookmarking app designed for speed and simplicity.",
+  "description": "Grimoire is a fast, simple bookmark manager.",
   "logo": "logo.webp",
   "links": {
     "github": "https://github.com/goniszewski/grimoire",
@@ -10,8 +10,7 @@
     "docs": "https://github.com/goniszewski/grimoire"
   },
   "tags": [
-    "bookmarks",
-    "self-hosted",
-    "knowledge-management"
+    "productivity",
+    "bookmarks"
   ]
 }

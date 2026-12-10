@@ -13,7 +13,7 @@ services:
       retries: 3
 
   onetimesecret:
-    image: 'onetimesecret/onetimesecret:latest'
+    image: 'onetimesecret/onetimesecret:v0.26.21'
     restart: unless-stopped
     environment:
       # To see all available environment variables, visit:

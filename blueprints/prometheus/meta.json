@@ -1,8 +1,8 @@
 {
   "id": "prometheus",
   "name": "Prometheus",
-  "version": "latest",
-  "description": "Prometheus is an open-source monitoring and alerting toolkit that collects metrics from your systems. Self-host it on your own server with Panara Cloud, which deploys Prometheus as a Docker Compose service in a few clicks.",
+  "version": "3.16.0",
+  "description": "Prometheus is a monitoring and alerting toolkit that collects and stores metrics as time series.",
   "logo": "Prometheus.svg",
   "links": {
     "github": "https://github.com/prometheus/prometheus",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "alerting",
     "metrics"
   ],
   "seoTitle": "Prometheus Docker Compose Setup",

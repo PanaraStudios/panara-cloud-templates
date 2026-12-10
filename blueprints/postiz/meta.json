@@ -1,17 +1,16 @@
 {
   "id": "postiz",
   "name": "Postiz",
-  "version": "latest",
-  "description": "Postiz is a modern, open-source platform for managing and publishing content across multiple channels.",
+  "version": "2.26.2",
+  "description": "Postiz is a social media scheduling tool for planning and publishing posts across many networks.",
   "logo": "postiz.png",
   "links": {
-    "github": "https://github.com/gitroomhq/postiz",
+    "github": "https://github.com/gitroomhq/postiz-app",
     "website": "https://postiz.com",
     "docs": "https://docs.postiz.com"
   },
   "tags": [
-    "cms",
-    "content-management",
-    "publishing"
+    "business",
+    "marketing"
   ]
 }

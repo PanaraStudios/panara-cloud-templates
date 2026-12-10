@@ -1,8 +1,8 @@
 {
   "id": "open-design",
   "name": "Open Design",
-  "version": "0.16.1",
-  "description": "Open Design is a local-first, open-source design tool with native desktop apps, a large library of design systems, and an extensible plugin ecosystem that runs across many coding agents.",
+  "version": "0.27.3",
+  "description": "Open Design is a local-first design tool with a library of design systems and plugins that work with many coding agents.",
   "logo": "open-design.svg",
   "links": {
     "github": "https://github.com/nexu-io/open-design",
@@ -10,7 +10,6 @@
     "docs": "https://open-design.ai"
   },
   "tags": [
-    "design",
-    "self-hosted"
+    "productivity"
   ]
 }

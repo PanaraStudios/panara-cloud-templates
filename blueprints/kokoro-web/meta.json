@@ -1,8 +1,8 @@
 {
   "id": "kokoro-web",
   "name": "Kokoro Web",
-  "version": "latest",
-  "description": "Kokoro Web provides an interface for text-to-speech using advanced AI voice synthesis. It allows model caching and API integration with authentication.",
+  "version": "0.1.3",
+  "description": "Kokoro Web is a web interface and OpenAI-compatible API for the Kokoro text-to-speech model.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/eduardolat/kokoro-web",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/eduardolat/kokoro-web#readme"
   },
   "tags": [
-    "text-to-speech",
-    "ai",
-    "voice",
-    "web"
+    "ai"
   ]
 }

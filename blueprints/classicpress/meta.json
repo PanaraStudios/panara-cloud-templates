@@ -1,8 +1,8 @@
 {
   "id": "classicpress",
   "name": "ClassicPress",
-  "version": "php8.3-apache",
-  "description": "ClassicPress is a community-led open source content management system for creators. It is a fork of WordPress 6.2 that preserves the TinyMCE classic editor as the default option.",
+  "version": "php8.5-apache",
+  "description": "ClassicPress is a content management system forked from WordPress that keeps the classic editor.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/ClassicPress/",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "cms",
-    "wordpress",
-    "content-management"
+    "blog"
   ]
 }

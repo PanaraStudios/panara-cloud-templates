@@ -1,6 +1,6 @@
 services:
   dumbassets:
-    image: dumbwareio/dumbassets:latest
+    image: dumbwareio/dumbassets:1.0.11
     restart: unless-stopped
     expose:
       - 3000

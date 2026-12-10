@@ -2,7 +2,7 @@
   "id": "airbyte",
   "name": "Airbyte",
   "version": "2.2.0",
-  "description": "Open-source data movement for ELT pipelines and AI agents.",
+  "description": "Airbyte is a data integration platform that moves data from APIs, databases and files into warehouses and lakes (ELT).",
   "logo": "airbyte.svg",
   "links": {
     "github": "https://github.com/airbytehq/airbyte",
@@ -10,9 +10,6 @@
     "docs": "https://docs.airbyte.com"
   },
   "tags": [
-    "analytics",
-    "data",
-    "elt",
-    "pipeline"
+    "database"
   ]
 }

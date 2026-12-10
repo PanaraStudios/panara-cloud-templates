@@ -1,8 +1,8 @@
 {
   "id": "stirling",
-  "name": "Stirling PDF",
+  "name": "Stirling-PDF",
   "version": "0.30.1",
-  "description": "A locally hosted one-stop shop for all your PDF needs",
+  "description": "Stirling-PDF is a web app for merging, splitting, converting, editing and signing PDF files.",
   "logo": "stirling.svg",
   "links": {
     "github": "https://github.com/Stirling-Tools/Stirling-PDF",
@@ -10,7 +10,6 @@
     "docs": "https://docs.stirlingpdf.com/"
   },
   "tags": [
-    "pdf",
-    "tools"
+    "utilities"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "lfsx",
   "name": "LFSX",
-  "version": "1.14.1",
-  "description": "Self-hosted Git LFS server that keeps large binaries off your forge's metered storage.",
+  "version": "1.26.153",
+  "description": "LFSX is a Git LFS server that keeps large files out of your Git host's storage.",
   "logo": "lfsx.svg",
   "links": {
     "github": "https://github.com/FerrLabs/LFSX",
@@ -10,9 +10,7 @@
     "docs": "https://lfsx.dev/docs/quickstart"
   },
   "tags": [
-    "git",
     "developer-tools",
-    "storage",
-    "self-hosted"
+    "git"
   ]
 }

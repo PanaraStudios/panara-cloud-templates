@@ -2,7 +2,7 @@
   "id": "puppetflow",
   "name": "Puppetflow",
   "version": "v2026.11.7",
-  "description": "A self-hosted browser automation platform for building, running, and monitoring JavaScript workflows powered by Puppeteer.",
+  "description": "Puppetflow is a browser automation platform for building, running and monitoring JavaScript workflows with Puppeteer.",
   "logo": "puppetflow.png",
   "links": {
     "github": "https://github.com/puppetflow/puppetflow",
@@ -10,8 +10,6 @@
     "docs": "https://docs.puppetflow.com/"
   },
   "tags": [
-    "automation",
-    "browser",
-    "workflow"
+    "automation"
   ]
 }

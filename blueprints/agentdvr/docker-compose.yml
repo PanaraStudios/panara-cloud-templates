@@ -1,6 +1,6 @@
 services:
   agentdvr:
-    image: mekayelanik/ispyagentdvr:latest
+    image: mekayelanik/ispyagentdvr:8.4.1.0
     restart: unless-stopped
     environment:
       - PUID=1000

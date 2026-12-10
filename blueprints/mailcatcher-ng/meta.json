@@ -2,7 +2,7 @@
   "id": "mailcatcher-ng",
   "name": "MailCatcher NG",
   "version": "1.6.8",
-  "description": "MailCatcher NG runs a super simple SMTP server which catches any message sent to it to display in a web interface. Point your app's SMTP settings at mailcatcher-ng:1025 and inspect every captured email in the browser.",
+  "description": "MailCatcher NG is an SMTP server that catches every message sent to it and shows it in a web interface, for testing apps.",
   "logo": "mailcatcher-ng.svg",
   "links": {
     "github": "https://github.com/spaquet/mailcatcher",
@@ -10,8 +10,6 @@
     "docs": "https://spaquet.github.io/docker-alpine-mailcatcher/"
   },
   "tags": [
-    "email",
-    "smtp",
-    "development"
+    "email"
   ]
 }

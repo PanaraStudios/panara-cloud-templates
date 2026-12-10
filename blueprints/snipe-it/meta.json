@@ -1,8 +1,8 @@
 {
   "id": "snipe-it",
   "name": "Snipe-IT",
-  "version": "v8.5.0",
-  "description": "Snipe-IT is an open-source IT asset management system for tracking hardware, software licenses, and more. Self-host it on your own server with Panara Cloud, which deploys Snipe-IT as a Docker Compose service in a few clicks.",
+  "version": "v8.8.6",
+  "description": "Snipe-IT is an IT asset management system for tracking hardware, software licences and accessories.",
   "logo": "snipe-it.png",
   "links": {
     "github": "https://github.com/grokability/snipe-it",
@@ -10,10 +10,7 @@
     "docs": "https://snipe-it.readme.io/docs"
   },
   "tags": [
-    "asset-management",
-    "inventory",
-    "business",
-    "self-hosted"
+    "business"
   ],
   "seoTitle": "Snipe-IT Docker Compose Setup",
   "seoDescription": "IT asset management and tracking system. Deploy Snipe-IT with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

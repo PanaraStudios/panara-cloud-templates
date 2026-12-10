@@ -1,6 +1,6 @@
 services:
   neko:
-    image: "ghcr.io/m1k1o/neko/firefox:latest"
+    image: "ghcr.io/m1k1o/neko/firefox:3.2.0"
     restart: "unless-stopped"
     shm_size: "2gb"
     ports:

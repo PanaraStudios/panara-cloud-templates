@@ -1,8 +1,8 @@
 {
   "id": "docling-serve",
   "name": "Docling Serve",
-  "version": "latest",
-  "description": "Running Docling as an API service for document processing and conversion with AI-powered capabilities.",
+  "version": "1.41.0",
+  "description": "Docling Serve runs Docling as an API that parses and converts PDFs, Office files and other documents into structured formats for AI use.",
   "logo": "docling-serve.png",
   "links": {
     "github": "https://github.com/docling-project/docling-serve",
@@ -11,11 +11,7 @@
     "dockerhub": "https://quay.io/repository/docling-project/docling-serve"
   },
   "tags": [
-    "document-processing",
-    "api",
     "ai",
-    "conversion",
-    "pdf",
-    "office"
+    "api"
   ]
 }

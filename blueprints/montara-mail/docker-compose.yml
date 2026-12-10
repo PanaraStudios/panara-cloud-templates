@@ -16,7 +16,7 @@ services:
       retries: 10
 
   montara-mail:
-    image: ghcr.io/montara-project/montara-mail-agent/community:v1.8.0
+    image: ghcr.io/montara-project/montara-mail-agent/community:v1.10.0
     restart: unless-stopped
     expose:
       - 8080

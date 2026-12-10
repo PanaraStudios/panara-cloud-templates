@@ -6,7 +6,7 @@ x-common: &common
       max-file: "3"
 x-clickhouse-defaults: &clickhouse-defaults
   !!merge <<: *common
-  image: clickhouse/clickhouse-server:25.5.6
+  image: clickhouse/clickhouse-server:25.12.11
   tty: true
   labels:
     signoz.io/scrape: "true"
@@ -36,7 +36,7 @@ x-clickhouse-defaults: &clickhouse-defaults
     - CLICKHOUSE_SKIP_USER_SETUP=1
 x-zookeeper-defaults: &zookeeper-defaults
   !!merge <<: *common
-  image: signoz/zookeeper:3.7.1
+  image: signoz/zookeeper:3.9.3
   user: root
   labels:
     signoz.io/scrape: "true"
@@ -59,7 +59,7 @@ x-db-depend: &db-depend
 services:
   init-clickhouse:
     !!merge <<: *common
-    image: clickhouse/clickhouse-server:25.5.6
+    image: clickhouse/clickhouse-server:25.12.11
     command:
       - bash
       - -c
@@ -96,7 +96,7 @@ services:
       - clickhouse:/var/lib/clickhouse/
   signoz:
     !!merge <<: *db-depend
-    image: signoz/signoz:v0.97.1
+    image: signoz/signoz:v0.153.0
     command:
       - --config=/root/config/prometheus.yml
     expose:
@@ -125,7 +125,7 @@ services:
       retries: 3
   otel-collector:
     !!merge <<: *db-depend
-    image: signoz/signoz-otel-collector:v0.129.7
+    image: signoz/signoz-otel-collector:v0.166.0
     command:
       - --config=/etc/otel-collector-config.yaml
     volumes:
@@ -138,7 +138,7 @@ services:
         condition: service_healthy
   schema-migrator-sync:
     !!merge <<: *common
-    image: signoz/signoz-schema-migrator:v0.129.7
+    image: signoz/signoz-schema-migrator:v0.144.15
     command:
       - sync
       - --dsn=tcp://clickhouse:9000
@@ -149,7 +149,7 @@ services:
     restart: on-failure
   schema-migrator-async:
     !!merge <<: *db-depend
-    image: signoz/signoz-schema-migrator:v0.129.7
+    image: signoz/signoz-schema-migrator:v0.144.15
     command:
       - async
       - --dsn=tcp://clickhouse:9000

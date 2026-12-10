@@ -2,7 +2,7 @@
   "id": "filestash",
   "name": "Filestash",
   "version": "latest",
-  "description": "Filestash is the enterprise-grade file manager connecting your storage with your identity provider and authorisations.",
+  "description": "Filestash is a web file manager that connects many storage backends (S3, SFTP, FTP, WebDAV and more) to one interface.",
   "logo": "filestash.svg",
   "links": {
     "github": "https://github.com/mickael-kerjean/filestash",
@@ -10,8 +10,6 @@
     "docs": "https://www.filestash.app/docs/"
   },
   "tags": [
-    "file-manager",
-    "document-editor",
-    "self-hosted"
+    "file-storage"
   ]
 }

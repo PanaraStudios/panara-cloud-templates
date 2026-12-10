@@ -1,8 +1,5 @@
-# This templates requires additional traefik port mapping and entry point
-# for port 8883 (mqtts over TCP)
-#
-# For the full instructions, refer to:
-# - https://github.com/Panara Cloud/panara-cloud/discussions/3126
+# MQTT over TLS (mqtts, port 8883) needs its own TCP entry point and port
+# mapping in Traefik; the web dashboard works without it.
 #
 # The initial login credentials are:
 # - USERNAME: admin
@@ -10,7 +7,7 @@
 
 services:
   emqx:
-    image: emqx/emqx-enterprise:6.0.1
+    image: emqx/emqx-enterprise:6.3.3
     hostname: node1.emqx.com
     environment:
       EMQX_NODE_NAME: emqx@node1.emqx.com

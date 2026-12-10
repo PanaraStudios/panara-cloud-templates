@@ -2,7 +2,7 @@
   "id": "uptimy-agent",
   "name": "Uptimy Agent",
   "version": "0.3.2",
-  "description": "Uptimy Agent is a lightweight, open-source uptime monitor with a status page: HTTP, TCP, ping, DNS, TLS and database checks, heartbeats for cron jobs, and alerts to Slack, Discord, Telegram, email and more. A single Go binary that idles at a few MiB of memory.",
+  "description": "Uptimy Agent is a lightweight uptime monitor with a status page: HTTP, TCP, ping, DNS, TLS and database checks, cron heartbeats and alerts to many channels, in one Go binary.",
   "logo": "uptimy-agent.svg",
   "links": {
     "github": "https://github.com/uptimy/agent",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "uptime",
-    "status-page",
-    "alerts"
+    "uptime"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "tor-browser",
   "name": "Tor Browser",
   "version": "latest",
-  "description": "A Dockerized Tor Browser accessible via web VNC (noVNC) and VNC client.",
+  "description": "Tor Browser in a container, used through a web VNC client (noVNC) or a VNC client.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/DomiStyle/docker-tor-browser",
@@ -10,9 +10,6 @@
     "docs": "https://hub.docker.com/r/domistyle/tor-browser"
   },
   "tags": [
-    "privacy",
-    "security",
-    "browser",
-    "tor"
+    "utilities"
   ]
 }

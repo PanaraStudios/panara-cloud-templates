@@ -2,7 +2,7 @@
   "id": "victoriametrics",
   "name": "VictoriaMetrics",
   "version": "v1.108.1",
-  "description": "VictoriaMetrics is a fast, cost-effective, and scalable monitoring solution and time series database. It is a drop-in replacement for Prometheus.",
+  "description": "VictoriaMetrics is a time series database and monitoring solution compatible with Prometheus.",
   "logo": "victoriametrics.png",
   "links": {
     "github": "https://github.com/VictoriaMetrics/VictoriaMetrics",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "metrics",
-    "time-series",
-    "prometheus"
+    "metrics"
   ]
 }

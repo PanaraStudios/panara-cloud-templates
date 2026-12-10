@@ -1,8 +1,8 @@
 {
   "id": "alist",
   "name": "AList",
-  "version": "v3.55.0",
-  "description": "ðŸ—‚ï¸A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs.",
+  "version": "v3.66.0",
+  "description": "AList is a file list and WebDAV server that puts many storage providers behind one interface.",
   "logo": "alist.svg",
   "links": {
     "github": "https://github.com/AlistGo/alist",
@@ -10,8 +10,6 @@
     "docs": "https://alistgo.com/guide/install/docker.html"
   },
   "tags": [
-    "file",
-    "webdav",
-    "storage"
+    "file-storage"
   ]
 }

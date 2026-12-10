@@ -2,7 +2,7 @@
   "id": "fluxer",
   "name": "Fluxer",
   "version": "1.0.0",
-  "description": "Fluxer is a self-hosted, scalable chat and community platform.",
+  "description": "Fluxer is a chat and community platform with text and voice channels.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/fluxerapp",
@@ -10,8 +10,8 @@
     "docs": "https://github.com/fluxerapp"
   },
   "tags": [
+    "communication",
     "chat",
-    "community",
-    "communication"
+    "video-calls"
   ]
 }

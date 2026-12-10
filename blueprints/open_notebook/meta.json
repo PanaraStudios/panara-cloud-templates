@@ -2,7 +2,7 @@
   "id": "open_notebook",
   "name": "Open Notebook",
   "version": "latest",
-  "description": "Open Notebook with SurrealDB for data storage and AI-powered features.",
+  "description": "Open Notebook is an AI research notebook for your documents, with SurrealDB for storage.",
   "logo": "open_notebook.svg",
   "links": {
     "github": "https://github.com/lfnovo/open_notebook",
@@ -10,9 +10,8 @@
     "docs": "https://www.open-notebook.ai/get-started.html"
   },
   "tags": [
-    "notebook",
     "ai",
-    "database",
-    "surrealdb"
+    "notes",
+    "llm"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "jellyseerr",
   "name": "Jellyseerr",
   "version": "2.7.3",
-  "description": "Jellyseerr is a media request manager for Jellyfin, Emby, and Plex. Self-host it on your own server with Panara Cloud, which deploys Jellyseerr as a Docker Compose service in a few clicks.",
+  "description": "Jellyseerr is a request manager for films and shows that works with Jellyfin, Emby and Plex.",
   "logo": "jellyseerr.svg",
   "links": {
     "github": "https://github.com/Fallenbagel/jellyseerr",
@@ -11,8 +11,7 @@
   },
   "tags": [
     "media",
-    "requests",
-    "jellyfin"
+    "downloaders"
   ],
   "seoTitle": "Jellyseerr Docker Compose Setup",
   "seoDescription": "Media request manager for Jellyfin and Plex. Deploy Jellyseerr with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

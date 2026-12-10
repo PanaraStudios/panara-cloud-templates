@@ -1,8 +1,8 @@
 {
   "id": "rustrak-sqlite",
-  "name": "Rustrak (Full Stack SQLite)",
-  "version": "latest",
-  "description": "Self-hosted error tracking compatible with Sentry SDKs. Full stack with the Rust server, web dashboard and built-in SQLite storage. No external database required.",
+  "name": "Rustrak (full stack, SQLite)",
+  "version": "0.38.1",
+  "description": "Rustrak is a lightweight error tracker compatible with the Sentry SDKs; this template runs the server and the web dashboard with SQLite.",
   "logo": "rustrak.svg",
   "links": {
     "github": "https://github.com/rustrak/rustrak",
@@ -10,11 +10,6 @@
     "docs": "https://rustrak.github.io/rustrak/getting-started/overview"
   },
   "tags": [
-    "monitoring",
-    "error-tracking",
-    "sentry",
-    "rust",
-    "observability",
-    "sqlite"
+    "monitoring"
   ]
 }

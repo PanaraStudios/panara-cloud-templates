@@ -1,7 +1,7 @@
 # panara-cloud: allow-host-ports — Lodestone hosts game servers (Minecraft et al.) on 25565-25590 (raw TCP) and the dashboard talks to the core agent on 16662 directly by server address; neither is routable through Traefik.
 services:
   lodestone:
-    image: ghcr.io/lodestone-team/lodestone_core
+    image: ghcr.io/lodestone-team/lodestone_core:v0.5.0
     ports:
       - "16662:16662"
       - "25565-25590:25565-25590" 

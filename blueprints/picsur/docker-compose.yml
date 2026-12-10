@@ -1,6 +1,6 @@
 services:
   picsur:
-    image: ghcr.io/caramelfur/picsur:latest
+    image: ghcr.io/caramelfur/picsur:0.5.6
     restart: unless-stopped
     environment:
       PICSUR_DB_HOST: picsur_postgres

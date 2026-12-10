@@ -1,8 +1,8 @@
 {
   "id": "plausible",
   "name": "Plausible",
-  "version": "v3.2.1",
-  "description": "Plausible is an open-source, lightweight, and privacy-friendly web analytics tool. Self-host it on your own server with Panara Cloud, which deploys Plausible as a Docker Compose service in a few clicks.",
+  "version": "v3.2.2",
+  "description": "Plausible is a lightweight, privacy-friendly web analytics tool without cookies (Community Edition).",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/plausible/plausible",

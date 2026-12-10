@@ -1,8 +1,8 @@
 {
   "id": "legejo",
   "name": "Legejo",
-  "version": "1.33.0",
-  "description": "Legejo is a self-hosted library for your EPUB books, with a web reader, Kobo sync, OPDS for reading apps, KOReader progress sync, shared shelves and audiobooks. Runs on SQLite with no other services needed.",
+  "version": "1.51.2",
+  "description": "Legejo is a library for EPUB books and audiobooks with a web reader, Kobo sync, OPDS, KOReader progress sync and shared shelves.",
   "logo": "legejo.svg",
   "links": {
     "github": "https://github.com/jularboolean/legejo",
@@ -10,10 +10,7 @@
     "docs": "https://github.com/jularboolean/legejo#readme"
   },
   "tags": [
-    "ebooks",
-    "library",
-    "reading",
-    "kobo",
-    "opds"
+    "media",
+    "books"
   ]
 }

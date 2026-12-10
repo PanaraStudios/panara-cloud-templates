@@ -2,7 +2,7 @@
   "id": "frappe-lms",
   "name": "Frappe LMS",
   "version": "v2.52.0",
-  "description": "Easy to use, open source learning management system to structure courses and reach out to learners, built on the Frappe Framework.",
+  "description": "Frappe LMS is a learning management system for structuring courses and teaching learners, built on the Frappe Framework.",
   "logo": "lms-logo.png",
   "links": {
     "github": "https://github.com/frappe/lms",
@@ -10,10 +10,6 @@
     "website": "https://frappe.io/learning"
   },
   "tags": [
-    "lms",
-    "learning",
-    "education",
-    "courses",
-    "frappe"
+    "education"
   ]
 }

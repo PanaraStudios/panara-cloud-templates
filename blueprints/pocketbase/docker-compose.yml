@@ -4,7 +4,7 @@
 
 services:
   pocketbase:
-    image: adrianmusante/pocketbase:latest
+    image: adrianmusante/pocketbase:0.43.0
     restart: always
     expose:
       - 8090

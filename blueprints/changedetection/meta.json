@@ -1,8 +1,8 @@
 {
   "id": "changedetection",
-  "name": "Change Detection",
-  "version": "0.49",
-  "description": "Changedetection.io is an intelligent tool designed to monitor changes on websites. Perfect for smart shoppers, data journalists, research engineers, data scientists, and security researchers.",
+  "name": "changedetection.io",
+  "version": "0.71",
+  "description": "changedetection.io watches web pages for changes and notifies you when they happen.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/dgtlmoon/changedetection.io",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/dgtlmoon/changedetection.io/wiki"
   },
   "tags": [
-    "monitoring",
-    "data",
-    "notifications"
+    "monitoring"
   ]
 }

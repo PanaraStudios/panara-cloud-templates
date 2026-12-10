@@ -1,6 +1,6 @@
 # TryPost
 
-Deploys [TryPost](https://github.com/trypostit/trypost) 2.0.0, requested in [#1214](https://github.com/PanaraStudios/panara-cloud-templates/issues/1214), with PostgreSQL, authenticated Redis, persistent media/API keys, Horizon workers, the scheduler, and Reverb WebSockets.
+Deploys [TryPost](https://github.com/trypostit/trypost) 2.0.0 with PostgreSQL, authenticated Redis, persistent media/API keys, Horizon workers, the scheduler, and Reverb WebSockets.
 
 ## First deployment
 

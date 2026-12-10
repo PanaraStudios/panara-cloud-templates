@@ -2,7 +2,7 @@
   "id": "typebot",
   "name": "Typebot",
   "version": "2.27.0",
-  "description": "Typebot is an open-source chatbot builder platform.",
+  "description": "Typebot is a builder for chatbots and conversational forms that you embed on websites and in messaging apps.",
   "logo": "typebot.svg",
   "links": {
     "github": "https://github.com/baptisteArno/typebot.io",
@@ -10,8 +10,7 @@
     "docs": "https://docs.typebot.io/get-started/introduction"
   },
   "tags": [
-    "chatbot",
-    "builder",
-    "open-source"
+    "automation",
+    "chatbot"
   ]
 }

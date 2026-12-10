@@ -2,7 +2,7 @@
   "id": "thingsboard",
   "name": "ThingsBoard",
   "version": "4.3.1.1",
-  "description": "ThingsBoard is an open-source IoT platform for device management, data collection, processing, visualization, and automation.",
+  "description": "ThingsBoard is an IoT platform for device management, data collection, processing, visualisation and automation.",
   "logo": "thingsboard.svg",
   "links": {
     "github": "https://github.com/thingsboard/thingsboard",
@@ -10,9 +10,6 @@
     "docs": "https://thingsboard.io/docs/"
   },
   "tags": [
-    "iot",
-    "device-management",
-    "monitoring",
-    "visualization"
+    "home-automation"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "pairdrop",
   "name": "PairDrop",
-  "version": "latest",
-  "description": "PairDrop is a self-hosted local file sharing web app for sending files and text between nearby devices.",
+  "version": "1.11.3",
+  "description": "PairDrop sends files and text between nearby devices from the browser, peer to peer.",
   "logo": "pairdrop.svg",
   "links": {
     "github": "https://github.com/schlagmichdoch/PairDrop",
@@ -10,9 +10,7 @@
     "docs": "https://github.com/schlagmichdoch/PairDrop/blob/master/docs/host-your-own.md"
   },
   "tags": [
-    "file-sharing",
-    "p2p",
-    "web-app",
-    "self-hosted"
+    "file-storage",
+    "file-sharing"
   ]
 }

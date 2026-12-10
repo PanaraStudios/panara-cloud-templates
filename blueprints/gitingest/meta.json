@@ -1,8 +1,8 @@
 {
   "id": "gitingest",
   "name": "Gitingest",
-  "version": "latest",
-  "description": "Gitingest is an application that supports Prometheus metrics, Sentry integration, and S3-backed storage.",
+  "version": "0.1.5",
+  "description": "Gitingest turns any Git repository into a plain-text digest that you can paste into an LLM prompt.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/coderamp-labs/gitingest",
@@ -10,10 +10,7 @@
     "docs": "https://github.com/coderamp-labs/gitingest#readme"
   },
   "tags": [
-    "analytics",
-    "s3",
-    "monitoring",
-    "sentry",
-    "metrics"
+    "ai",
+    "git"
   ]
 }

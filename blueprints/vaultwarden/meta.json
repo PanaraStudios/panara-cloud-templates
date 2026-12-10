@@ -2,7 +2,7 @@
   "id": "vaultwarden",
   "name": "Vaultwarden",
   "version": "1.37.5",
-  "description": "Vaultwarden is a lightweight password manager that works with Bitwarden apps. Self-host it on your own server with Panara Cloud, which deploys Vaultwarden as a Docker Compose service in a few clicks.",
+  "description": "Vaultwarden is a lightweight password manager server that works with the Bitwarden apps.",
   "logo": "vaultwarden.svg",
   "links": {
     "github": "https://github.com/dani-garcia/vaultwarden",
@@ -10,7 +10,8 @@
     "docs": "https://github.com/dani-garcia/vaultwarden/wiki"
   },
   "tags": [
-    "open-source"
+    "security",
+    "passwords"
   ],
   "seoTitle": "Vaultwarden Docker Compose Setup",
   "seoDescription": "Lightweight Bitwarden-compatible password manager. Deploy Vaultwarden with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

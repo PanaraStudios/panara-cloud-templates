@@ -2,17 +2,14 @@
   "id": "heyo-docs",
   "name": "Heyo Docs",
   "version": "3.4.1",
-  "description": "A themeable documentation toolkit for React Router, Next.js, and Astro with MDX content, search, OpenAPI references, and SEO built in.",
+  "description": "Heyo Docs is a documentation site toolkit for React Router, Next.js and Astro with MDX content, search and OpenAPI references.",
   "logo": "heyo-docs.svg",
   "links": {
     "github": "https://github.com/heyo-sh/heyo-docs",
-    "website": "https://docs.heyo.sh",
-    "docs": "https://docs.heyo.sh"
+    "website": "https://heyo.sh",
+    "docs": "https://github.com/heyo-sh/heyo-docs"
   },
   "tags": [
-    "documentation",
-    "react-router",
-    "mdx",
-    "developer-tools"
+    "documentation"
   ]
 }

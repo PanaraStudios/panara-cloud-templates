@@ -2,7 +2,7 @@
   "id": "casdoor",
   "name": "Casdoor",
   "version": "latest",
-  "description": "An open-source UI-first Identity and Access Management (IAM) / Single-Sign-On (SSO) platform with web UI supporting OAuth 2.0, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, and more.",
+  "description": "Casdoor is an identity and access management platform with single sign-on over OAuth 2.0, OIDC, SAML, CAS and LDAP.",
   "logo": "casdoor.png",
   "links": {
     "github": "https://github.com/casdoor/casdoor",
@@ -10,14 +10,7 @@
     "docs": "https://casdoor.org/docs/overview"
   },
   "tags": [
-    "authentication",
-    "authorization",
-    "oauth2",
-    "oidc",
-    "sso",
-    "saml",
-    "identity-management",
-    "access-management",
-    "security"
+    "security",
+    "authentication"
   ]
 }

@@ -1,6 +1,6 @@
 services:
   docling-serve:
-    image: quay.io/docling-project/docling-serve:latest
+    image: quay.io/docling-project/docling-serve:v1.41.0
     restart: unless-stopped
     expose:
       - 5001

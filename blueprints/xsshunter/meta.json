@@ -1,8 +1,8 @@
 {
   "id": "xsshunter",
-  "name": "XSSHunter",
+  "name": "XSS Hunter",
   "version": "latest",
-  "description": "XSSHunter is an open-source platform designed to identify and exploit blind Cross-Site Scripting (XSS) vulnerabilities. It provides security researchers, bug bounty hunters, and penetration testers with a comprehensive toolkit for detecting XSS flaws that are otherwise difficult to discover through traditional testing methods.",
+  "description": "XSS Hunter helps security researchers find blind cross-site scripting vulnerabilities by collecting and reporting payload callbacks.",
   "logo": "xsshunter.png",
   "links": {
     "github": "https://github.com/rs-loves-bugs/xsshunter",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/rs-loves-bugs/xsshunter#requirements"
   },
   "tags": [
-    "pentest",
-    "xsshunter",
-    "bugbounty"
+    "security"
   ]
 }

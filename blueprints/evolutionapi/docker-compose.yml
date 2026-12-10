@@ -1,6 +1,6 @@
 services:
   evolution-api:
-    image: evoapicloud/evolution-api:v2.3.7
+    image: evoapicloud/evolution-api:v2.3.8
     restart: always
     volumes:
       - evolution-instances:/evolution/instances
@@ -49,7 +49,7 @@ services:
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
 
   evolution-redis:
-    image: redis:alpine
+    image: redis:8
     restart: always
     volumes:
       - evolution-redis-data:/data

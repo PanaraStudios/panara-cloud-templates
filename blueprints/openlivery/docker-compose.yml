@@ -1,6 +1,6 @@
 services:
   openlivery:
-    image: caddy:2.10.2-alpine
+    image: caddy:2.11.9-alpine
     restart: unless-stopped
     volumes:
       - ../files/Caddyfile:/etc/caddy/Caddyfile:ro
@@ -13,7 +13,7 @@ services:
         condition: service_healthy
 
   db:
-    image: postgres:17.6-alpine
+    image: postgres:17.12-alpine
     restart: unless-stopped
     environment:
       POSTGRES_DB: openlivery
@@ -28,7 +28,7 @@ services:
       retries: 20
 
   api:
-    image: ghcr.io/sarrazola/openlivery-api:v0.4.0
+    image: ghcr.io/sarrazola/openlivery-api:v0.5.0
     platform: linux/amd64
     restart: unless-stopped
     environment:
@@ -56,7 +56,7 @@ services:
       start_period: 30s
 
   web:
-    image: ghcr.io/sarrazola/openlivery-web:v0.4.0
+    image: ghcr.io/sarrazola/openlivery-web:v0.5.0
     platform: linux/amd64
     restart: unless-stopped
     environment:
@@ -72,7 +72,7 @@ services:
       start_period: 30s
 
   whatsapp:
-    image: ghcr.io/sarrazola/openlivery-whatsapp:v0.4.0
+    image: ghcr.io/sarrazola/openlivery-whatsapp:v0.5.0
     platform: linux/amd64
     restart: unless-stopped
     environment:

@@ -1,8 +1,8 @@
 {
   "id": "booklore",
   "name": "Booklore",
-  "version": "latest",
-  "description": "Booklore is an application for managing and serving book-related data, backed by a MariaDB database.",
+  "version": "2.4.0",
+  "description": "Booklore is a web app for organising, reading and managing your book and comic library.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/booklore-app/BookLore",
@@ -10,9 +10,7 @@
     "docs": "https://github.com/booklore-app/BookLore/tree/develop/docs"
   },
   "tags": [
-    "books",
-    "library",
-    "database",
-    "mariadb"
+    "media",
+    "books"
   ]
 }

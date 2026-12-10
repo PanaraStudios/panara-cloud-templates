@@ -1,8 +1,8 @@
 {
   "id": "peerdb",
   "name": "PeerDB",
-  "version": "v0.35.5",
-  "description": "Data integration platform that synchronizes and federates data across databases with a unified API.",
+  "version": "stable-v0.37.18",
+  "description": "PeerDB replicates and streams data from PostgreSQL to data warehouses, queues and other databases.",
   "logo": "peerdb.jpeg",
   "links": {
     "github": "https://github.com/peerdb-io/peerdb",
@@ -10,10 +10,6 @@
     "docs": "https://docs.peerdb.io"
   },
   "tags": [
-    "database",
-    "integration",
-    "sync",
-    "sql",
-    "workflow"
+    "database"
   ]
 }

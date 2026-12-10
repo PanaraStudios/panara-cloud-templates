@@ -2,7 +2,7 @@
   "id": "cut",
   "name": "Cut",
   "version": "0.1.0",
-  "description": "A tiny, self-hosted URL shortener — short links that are entirely yours, with per-link passwords, expiries, and click limits.",
+  "description": "Cut is a small URL shortener with per-link passwords, expiry dates and click limits.",
   "logo": "cut.svg",
   "links": {
     "github": "https://github.com/MendyLanda/cut",
@@ -10,7 +10,6 @@
     "docs": "https://github.com/MendyLanda/cut#readme"
   },
   "tags": [
-    "url-shortener",
-    "links"
+    "utilities"
   ]
 }

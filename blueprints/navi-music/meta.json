@@ -2,7 +2,7 @@
   "id": "navi-music",
   "name": "NaviMusic",
   "version": "4.3.0",
-  "description": "A Discord music bot that plays YouTube and Spotify tracks and playlists in voice channels.",
+  "description": "NaviMusic is a Discord music bot that plays YouTube and Spotify tracks and playlists in voice channels.",
   "logo": "navi-music.png",
   "links": {
     "github": "https://github.com/andre-carbajal/NaviMusic",
@@ -10,8 +10,7 @@
     "docs": "https://github.com/andre-carbajal/NaviMusic#configuration"
   },
   "tags": [
-    "discord",
-    "music",
-    "bot"
+    "communication",
+    "music"
   ]
 }

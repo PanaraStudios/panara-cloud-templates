@@ -2,7 +2,7 @@
   "id": "frappe-hr",
   "name": "Frappe HR",
   "version": "version-15",
-  "description": "Feature rich HR & Payroll software. 100% FOSS and customizable.",
+  "description": "Frappe HR is HR and payroll software covering employees, leave, attendance, expenses and performance.",
   "logo": "frappe-hr.svg",
   "links": {
     "github": "https://github.com/frappe/hrms",
@@ -10,11 +10,6 @@
     "website": "https://frappe.io/hr"
   },
   "tags": [
-    "hrms",
-    "payroll",
-    "leaves",
-    "expenses",
-    "attendance",
-    "performace"
+    "business"
   ]
 }

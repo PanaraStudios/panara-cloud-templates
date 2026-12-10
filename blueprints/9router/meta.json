@@ -1,8 +1,8 @@
 {
   "id": "9router",
   "name": "9Router",
-  "version": "0.5.59",
-  "description": "Self-hosted AI model router that rotates requests across 40+ providers with automatic fallback, exposing an OpenAI-compatible endpoint for coding agents.",
+  "version": "0.5.128",
+  "description": "9Router is an AI model router that spreads requests across many providers with automatic fallback, behind one OpenAI-compatible endpoint.",
   "logo": "9router.png",
   "links": {
     "github": "https://github.com/decolua/9router",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "ai",
-    "proxy",
-    "developer-tools"
+    "llm"
   ]
 }

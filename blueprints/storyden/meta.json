@@ -2,7 +2,7 @@
   "id": "storyden",
   "name": "Storyden",
   "version": "latest",
-  "description": "With a fresh new take on traditional bulletin board forum software, Storyden is a modern, secure and extensible platform for building communities.",
+  "description": "Storyden is forum software for building communities, with a wiki-style library.",
   "logo": "storyden.png",
   "links": {
     "github": "https://github.com/Southclaws/storyden",
@@ -11,9 +11,6 @@
     "website": "https://www.storyden.org/"
   },
   "tags": [
-    "forum",
-    "discussion",
-    "community",
-    "open-source"
+    "social"
   ]
 }

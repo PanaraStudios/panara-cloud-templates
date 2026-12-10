@@ -1,8 +1,8 @@
 {
   "id": "linkwarden",
   "name": "Linkwarden",
-  "version": "2.9.3",
-  "description": "Linkwarden is an open-source bookmark manager for saving, organizing, and archiving links. Self-host it on your own server with Panara Cloud, which deploys Linkwarden as a Docker Compose service in a few clicks.",
+  "version": "2.17.0",
+  "description": "Linkwarden is a bookmark manager for saving, organising and archiving web pages.",
   "logo": "linkwarden.png",
   "links": {
     "github": "https://github.com/linkwarden/linkwarden",
@@ -10,8 +10,8 @@
     "docs": "https://docs.linkwarden.app/"
   },
   "tags": [
-    "bookmarks",
-    "link-sharing"
+    "productivity",
+    "bookmarks"
   ],
   "seoTitle": "Self-Host Linkwarden in minutes",
   "seoDescription": "Bookmark manager for saving and organizing links. Self-host Linkwarden on Panara Cloud in minutes – no manual setup needed."

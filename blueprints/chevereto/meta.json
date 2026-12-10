@@ -2,7 +2,7 @@
   "id": "chevereto",
   "name": "Chevereto",
   "version": "4",
-  "description": "Chevereto is a powerful, self-hosted image and video hosting platform designed for individuals, communities, and businesses. It allows users to upload, organize, and share media effortlessly.",
+  "description": "Chevereto is an image and video hosting platform for uploading, organising and sharing media.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/chevereto/chevereto",
@@ -10,10 +10,7 @@
     "docs": "https://v4-docs.chevereto.com/"
   },
   "tags": [
-    "image-hosting",
-    "file-management",
-    "open-source",
-    "multi-user",
-    "private-albums"
+    "media",
+    "photos"
   ]
 }

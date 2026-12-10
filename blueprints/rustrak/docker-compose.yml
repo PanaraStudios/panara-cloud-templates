@@ -1,6 +1,6 @@
 services:
   rustrak:
-    image: rustrak/rustrak-server:latest
+    image: rustrak/rustrak-server:v0.38.1
     restart: unless-stopped
     environment:
       - HOST=0.0.0.0

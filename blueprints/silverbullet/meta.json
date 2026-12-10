@@ -2,17 +2,15 @@
   "id": "silverbullet",
   "name": "SilverBullet",
   "version": "v2",
-  "description": "SilverBullet is a personal knowledge base and collaborative note-taking platform.",
+  "description": "SilverBullet is a Markdown-based personal knowledge base with scripting and queries.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/silverbulletmd/silverbullet",
     "website": "https://silverbullet.md",
-    "docs": "https://silverbullet.md/docs"
+    "docs": "https://silverbullet.md/"
   },
   "tags": [
-    "notes",
-    "knowledge-base",
     "productivity",
-    "markdown"
+    "notes"
   ]
 }

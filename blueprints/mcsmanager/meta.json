@@ -2,7 +2,7 @@
   "id": "mcsmanager",
   "name": "MCSManager",
   "version": "latest",
-  "description": "A modern dashboard for managing Minecraft servers. Primarily focused on Minecraft, but also supports other games and features a UI that's easy for beginners to use and supports i18n.",
+  "description": "MCSManager is a panel for managing Minecraft and other game servers.",
   "logo": "mcsmanager.png",
   "links": {
     "github": "https://github.com/MCSManager/MCSManager",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/MCSManager/MCSManager#readme"
   },
   "tags": [
-    "minecraft",
-    "game-server",
-    "management",
-    "dashboard"
+    "gaming"
   ]
 }

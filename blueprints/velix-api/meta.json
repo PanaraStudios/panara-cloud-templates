@@ -2,18 +2,16 @@
   "id": "velix-api",
   "name": "Velix API",
   "version": "1.1.0",
-  "description": "Self-hosted WhatsApp API with multi-instance support, webhooks, n8n node, and Chatwoot integration.",
+  "description": "Velix API is a WhatsApp API with several instances, webhooks, an n8n node and Chatwoot integration.",
   "logo": "velix-api.svg",
   "links": {
     "github": "https://github.com/paulolinder/velix-api",
-    "website": "https://velix.dev",
+    "website": "https://github.com/paulolinder/velix-api",
     "docs": "https://github.com/paulolinder/velix-api#readme"
   },
   "tags": [
+    "communication",
     "whatsapp",
-    "api",
-    "messaging",
-    "chatbot",
-    "automation"
+    "api"
   ]
 }

@@ -2,16 +2,15 @@
   "id": "palmr",
   "name": "Palmr",
   "version": "latest",
-  "description": "Palmr the open-source, self-hosted alternative to WeTransfer. Share files securely, without tracking or limitations.",
+  "description": "Palmr is a file sharing app for sending files through links, without tracking.",
   "logo": "palmr.png",
   "links": {
     "github": "https://github.com/kyantech/Palmr",
-    "website": "https://palmr.kyantech.com.br/",
-    "docs": "https://palmr.kyantech.com.br/docs/3.0-beta"
+    "website": "https://github.com/kyantech/Palmr",
+    "docs": "https://github.com/kyantech/Palmr#readme"
   },
   "tags": [
-    "file-sharing",
-    "self-hosted",
-    "open-source"
+    "file-storage",
+    "file-sharing"
   ]
 }

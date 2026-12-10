@@ -1,8 +1,8 @@
 {
   "id": "glpi",
-  "name": "GLPI Project",
+  "name": "GLPI",
   "version": "10.0.16",
-  "description": "The most complete open source service management software",
+  "description": "GLPI is IT service management software for help desk tickets, asset inventory and project management.",
   "logo": "glpi.webp",
   "links": {
     "github": "https://github.com/glpi-project/glpi",
@@ -10,8 +10,7 @@
     "docs": "https://glpi-project.org/documentation/"
   },
   "tags": [
-    "self-hosted",
-    "project-management",
-    "management"
+    "business",
+    "support"
   ]
 }

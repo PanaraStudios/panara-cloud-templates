@@ -1,8 +1,8 @@
 {
   "id": "glance",
   "name": "Glance",
-  "version": "latest",
-  "description": "A self-hosted dashboard that puts all your feeds in one place. Features RSS feeds, weather, bookmarks, site monitoring, and more in a minimal, fast interface.",
+  "version": "0.8.8",
+  "description": "Glance is a start page that puts feeds, weather, bookmarks, site status and other widgets on one page.",
   "logo": "glance.png",
   "links": {
     "github": "https://github.com/glanceapp/glance",
@@ -10,9 +10,6 @@
     "website": "https://glance.app/"
   },
   "tags": [
-    "dashboard",
-    "monitoring",
-    "widgets",
-    "rss"
+    "infrastructure"
   ]
 }

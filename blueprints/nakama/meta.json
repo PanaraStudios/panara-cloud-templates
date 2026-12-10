@@ -1,8 +1,8 @@
 {
   "id": "nakama",
   "name": "Nakama",
-  "version": "0.4.71",
-  "description": "AI agent platform for teams: a shared workspace where agents get their own tools, skills, memory and channels (Telegram, WhatsApp, Discord, Slack) with orgs, invites and roles built in.",
+  "version": "0.4.79",
+  "description": "Nakama is an AI agent workspace for teams, where agents get their own tools, skills, memory and channels such as Telegram, WhatsApp, Discord and Slack.",
   "logo": "nakama.svg",
   "links": {
     "github": "https://github.com/ahmadrosid/nakama",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "ai",
-    "agents",
-    "automation"
+    "agents"
   ]
 }

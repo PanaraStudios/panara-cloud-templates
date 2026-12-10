@@ -1,6 +1,6 @@
 services:
   mumble-server:
-    image: mumblevoip/mumble-server:latest
+    image: mumblevoip/mumble-server:v1.5.915
     restart: unless-stopped
     expose:
       - 64738

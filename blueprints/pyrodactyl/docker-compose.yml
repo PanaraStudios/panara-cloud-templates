@@ -11,10 +11,10 @@ services:
       MYSQL_PASSWORD:
       MYSQL_ROOT_PASSWORD:
   cache:
-    image: redis:alpine
+    image: redis:8
     restart: always
   panel:
-    image: ghcr.io/pyrodactyl-oss/pyrodactyl:latest
+    image: ghcr.io/pyrodactyl-oss/pyrodactyl:v5.0.6
     restart: always
     links:
       - database

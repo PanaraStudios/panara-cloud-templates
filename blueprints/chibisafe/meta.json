@@ -2,7 +2,7 @@
   "id": "chibisafe",
   "name": "Chibisafe",
   "version": "latest",
-  "description": "A beautiful and performant vault to save all your files in the cloud.",
+  "description": "Chibisafe is a file uploader and vault for storing and sharing files.",
   "logo": "chibisafe.svg",
   "links": {
     "github": "https://github.com/chibisafe/chibisafe",
@@ -10,8 +10,7 @@
     "docs": "https://chibisafe.app/docs/intro"
   },
   "tags": [
-    "media-system",
-    "storage",
+    "file-storage",
     "file-sharing"
   ]
 }

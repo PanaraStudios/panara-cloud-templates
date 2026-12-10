@@ -2,7 +2,7 @@
   "id": "anubis",
   "name": "Anubis",
   "version": "latest",
-  "description": "Anubis is a bot protector, It will block bots from accessing your website.",
+  "description": "Anubis is a reverse proxy that asks browsers for a proof-of-work check to keep scrapers and bots away from a website.",
   "logo": "anubis.webp",
   "links": {
     "github": "https://github.com/TecharoHQ/anubis",
@@ -10,7 +10,6 @@
     "docs": "https://anubis.techaro.lol/docs/"
   },
   "tags": [
-    "self-hosted",
-    "bot-protection"
+    "security"
   ]
 }

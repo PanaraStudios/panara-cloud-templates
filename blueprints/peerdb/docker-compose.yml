@@ -100,7 +100,7 @@ services:
       - 8080
 
   flow-api:
-    image: ghcr.io/peerdb-io/flow-api:stable-v0.35.5
+    image: ghcr.io/peerdb-io/flow-api:stable-v0.37.18
     restart: unless-stopped
     expose:
       - 8112
@@ -113,7 +113,7 @@ services:
         condition: service_healthy
 
   flow-snapshot-worker:
-    image: ghcr.io/peerdb-io/flow-snapshot-worker:stable-v0.35.5
+    image: ghcr.io/peerdb-io/flow-snapshot-worker:stable-v0.37.18
     restart: unless-stopped
     environment:
       <<: [*catalog-config, *flow-worker-env, *minio-config]
@@ -122,7 +122,7 @@ services:
         condition: service_healthy
 
   flow-worker:
-    image: ghcr.io/peerdb-io/flow-worker:stable-v0.35.5
+    image: ghcr.io/peerdb-io/flow-worker:stable-v0.37.18
     restart: unless-stopped
     environment:
       <<: [*catalog-config, *flow-worker-env, *minio-config]
@@ -132,7 +132,7 @@ services:
 
   peerdb:
     stop_signal: SIGINT
-    image: ghcr.io/peerdb-io/peerdb-server:stable-v0.35.5
+    image: ghcr.io/peerdb-io/peerdb-server:stable-v0.37.18
     restart: unless-stopped
     environment:
       <<: *catalog-config
@@ -147,7 +147,7 @@ services:
         condition: service_healthy
 
   peerdb-ui:
-    image: ghcr.io/peerdb-io/peerdb-ui:stable-v0.35.5
+    image: ghcr.io/peerdb-io/peerdb-ui:stable-v0.37.18
     restart: unless-stopped
     expose:
       - 3000
@@ -164,7 +164,7 @@ services:
       - flow-api
 
   minio:
-    image: pgsty/minio:RELEASE.2026-06-18T00-00-00Z
+    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
     restart: unless-stopped
     volumes:
       - minio-data:/data

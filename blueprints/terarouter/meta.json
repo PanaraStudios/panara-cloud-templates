@@ -2,7 +2,7 @@
   "id": "terarouter",
   "name": "Tera Router",
   "version": "v1.23.0",
-  "description": "Self-hosted AI router: a single OpenAI/Anthropic-compatible gateway in front of all your providers, with a dashboard for accounts, routing, model catalogs, and cost analytics.",
+  "description": "Tera Router is an AI gateway with one OpenAI- and Anthropic-compatible endpoint in front of your providers, with routing, model catalogues and cost analytics.",
   "logo": "tera.png",
   "links": {
     "github": "https://github.com/montara-project/tera-router",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "ai",
-    "proxy",
-    "developer-tools"
+    "llm"
   ]
 }

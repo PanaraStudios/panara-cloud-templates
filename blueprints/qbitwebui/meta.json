@@ -2,7 +2,7 @@
   "id": "qbitwebui",
   "name": "qBittorrent Web UI",
   "version": "latest",
-  "description": "A modern web interface for managing multiple qBittorrent instances. Built with React, Hono, and Bun.",
+  "description": "qbitwebui is a web interface for managing several qBittorrent instances.",
   "logo": "qbitwebui.png",
   "links": {
     "github": "https://github.com/Maciejonos/qbitwebui",
@@ -10,9 +10,7 @@
     "docs": "https://github.com/Maciejonos/qbitwebui#readme"
   },
   "tags": [
-    "torrent",
-    "download",
     "media",
-    "qbittorrent"
+    "downloaders"
   ]
 }

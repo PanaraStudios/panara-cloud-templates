@@ -2,7 +2,7 @@
   "id": "jitsi",
   "name": "Jitsi Meet",
   "version": "1.0.0",
-  "description": "Jitsi Meet is an open-source video conferencing platform for secure, self-hosted meetings.",
+  "description": "Jitsi Meet is a video conferencing platform.",
   "links": {
     "github": "https://github.com/jitsi/docker-jitsi-meet",
     "website": "https://jitsi.org/jitsi-meet/",
@@ -10,9 +10,7 @@
   },
   "logo": "jitsi.svg",
   "tags": [
-    "video-conferencing",
-    "meetings",
-    "self-hosted",
-    "webrtc"
+    "communication",
+    "video-calls"
   ]
 }

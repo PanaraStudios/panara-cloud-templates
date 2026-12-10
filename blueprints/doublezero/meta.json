@@ -2,7 +2,7 @@
   "id": "doublezero",
   "name": "Double Zero",
   "version": "v0.2.1",
-  "description": "00 is a self hostable SES dashboard for sending and monitoring emails with AWS",
+  "description": "Double Zero is a dashboard for sending and monitoring email through Amazon SES.",
   "logo": "doublezero.svg",
   "links": {
     "github": "https://github.com/technomancy-dev/00",

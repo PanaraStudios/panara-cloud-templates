@@ -1,8 +1,8 @@
 {
   "id": "macos",
-  "name": "MacOS (dockerized)",
+  "name": "macOS (Docker)",
   "version": "1.14",
-  "description": "MacOS inside a Docker container.",
+  "description": "Runs macOS in a virtual machine inside a Docker container, with a web viewer.",
   "logo": "macos.png",
   "links": {
     "github": "https://github.com/dockur/macos",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/dockur/macos?tab=readme-ov-file#how-do-i-use-it"
   },
   "tags": [
-    "self-hosted",
-    "open-source",
-    "os"
+    "utilities"
   ]
 }

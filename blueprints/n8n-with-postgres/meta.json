@@ -1,8 +1,8 @@
 {
   "id": "n8n-with-postgres",
-  "name": "n8n with Postgres",
-  "version": "latest",
-  "description": "n8n is an open source low-code platform for automating workflows and integrations with PostgreSQL database for better performance and scalability.",
+  "name": "n8n with PostgreSQL",
+  "version": "3.5.4",
+  "description": "n8n workflow automation backed by a PostgreSQL database.",
   "logo": "n8n.png",
   "links": {
     "github": "https://github.com/n8n-io/n8n",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "automation",
-    "workflow",
-    "low-code",
-    "postgres"
+    "low-code"
   ]
 }

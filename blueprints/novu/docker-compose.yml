@@ -12,7 +12,7 @@ services:
       retries: 5
 
   mongodb:
-    image: mongo:8.0.17
+    image: mongo:8.3.17
     restart: unless-stopped
     environment:
       MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
@@ -38,7 +38,7 @@ services:
       start_period: 20s
 
   api:
-    image: ghcr.io/novuhq/novu/api:3.18.0
+    image: ghcr.io/novuhq/novu/api:3.21.0
     restart: unless-stopped
     depends_on:
       mongodb:
@@ -93,7 +93,7 @@ services:
       start_period: 40s
 
   worker:
-    image: ghcr.io/novuhq/novu/worker:3.18.0
+    image: ghcr.io/novuhq/novu/worker:3.21.0
     restart: unless-stopped
     depends_on:
       mongodb:
@@ -140,7 +140,7 @@ services:
       start_period: 20s
 
   ws:
-    image: ghcr.io/novuhq/novu/ws:3.18.0
+    image: ghcr.io/novuhq/novu/ws:3.21.0
     restart: unless-stopped
     depends_on:
       mongodb:
@@ -175,7 +175,7 @@ services:
       start_period: 40s
 
   novu:
-    image: ghcr.io/novuhq/novu/dashboard:3.18.0
+    image: ghcr.io/novuhq/novu/dashboard:3.21.0
     restart: unless-stopped
     depends_on:
       api:

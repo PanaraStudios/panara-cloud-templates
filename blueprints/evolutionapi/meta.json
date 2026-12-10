@@ -1,8 +1,8 @@
 {
   "id": "evolutionapi",
   "name": "Evolution API",
-  "version": "v2.3.7",
-  "description": "Evolution API is a robust platform dedicated to empowering small businesses with limited resources, going beyond a simple messaging solution via WhatsApp.",
+  "version": "v2.3.8",
+  "description": "Evolution API is a REST API for WhatsApp messaging, with integrations for chatbots and customer service tools.",
   "logo": "evolutionapi.png",
   "links": {
     "github": "https://github.com/evolution-foundation/evolution-api",
@@ -10,8 +10,8 @@
     "website": "https://evolutionfoundation.com.br/"
   },
   "tags": [
-    "api",
+    "communication",
     "whatsapp",
-    "messaging"
+    "api"
   ]
 }

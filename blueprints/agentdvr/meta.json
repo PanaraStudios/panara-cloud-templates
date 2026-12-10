@@ -1,20 +1,15 @@
 {
   "id": "agentdvr",
   "name": "Agent DVR",
-  "version": "latest",
-  "description": "Agent DVR is a comprehensive video surveillance software with motion detection, alerts, and remote access capabilities.",
+  "version": "8.4.1.0",
+  "description": "Agent DVR is video surveillance software for IP cameras, with motion detection, alerts and remote access.",
   "logo": "agentdvr.png",
   "links": {
-    "github": "https://github.com/ispysoftware/AgentDVR",
+    "github": "https://github.com/ispysoftware/agent-install-scripts",
     "website": "https://www.ispyconnect.com/",
-    "docs": "https://www.ispyconnect.com/userguide-agent-dvr.aspx"
+    "docs": "https://www.ispyconnect.com/docs/agent/about"
   },
   "tags": [
-    "surveillance",
-    "security",
-    "video",
-    "monitoring",
-    "dvr",
-    "camera"
+    "home-automation"
   ]
 }

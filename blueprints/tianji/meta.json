@@ -2,7 +2,7 @@
   "id": "tianji",
   "name": "Tianji",
   "version": "latest",
-  "description": "Tianji is a lightweight web analytic service and uptime monitoring tool.",
+  "description": "Tianji combines lightweight web analytics, uptime monitoring and server status in one app.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/msgbyte/tianji",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "analytics",
-    "monitoring",
-    "web",
     "uptime"
   ]
 }

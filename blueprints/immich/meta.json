@@ -2,7 +2,7 @@
   "id": "immich",
   "name": "Immich",
   "version": "v3.0.2",
-  "description": "Immich is a photo and video backup app and an alternative to Google Photos. Self-host it on your own server with Panara Cloud, which deploys Immich as a Docker Compose service in a few clicks.",
+  "description": "Immich is a photo and video backup and library app with mobile apps, face recognition and smart search.",
   "logo": "immich.svg",
   "links": {
     "github": "https://github.com/immich-app/immich",
@@ -10,10 +10,9 @@
     "docs": "https://immich.app/docs/overview/introduction"
   },
   "tags": [
+    "media",
     "photos",
-    "videos",
-    "backup",
-    "media"
+    "backup"
   ],
   "seoTitle": "Immich Docker Compose Setup",
   "seoDescription": "Photo and video backup solution – a self-hosted alternative to Google Photos. Deploy with Docker Compose on Panara Cloud in minutes.",

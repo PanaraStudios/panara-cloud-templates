@@ -1,6 +1,6 @@
 services:
   plark:
-    image: plarkinc/plark:latest
+    image: plarkinc/plark:1.2.1
     pull_policy: always
     restart: unless-stopped
     expose:

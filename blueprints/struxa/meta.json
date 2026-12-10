@@ -2,7 +2,7 @@
   "id": "struxa",
   "name": "Struxa",
   "version": "latest",
-  "description": "Struxa is a self-hosted, open-source server management panel — a modern, fully typed replacement for Pterodactyl.",
+  "description": "Struxa is a game server management panel.",
   "links": {
     "github": "https://github.com/struxadotcloud/struxa",
     "website": "https://struxa.cloud",
@@ -10,9 +10,6 @@
   },
   "logo": "struxa.svg",
   "tags": [
-    "hosting",
-    "game-server",
-    "panel",
-    "self-hosted"
+    "gaming"
   ]
 }

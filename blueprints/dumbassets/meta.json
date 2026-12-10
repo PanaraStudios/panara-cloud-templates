@@ -1,8 +1,8 @@
 {
   "id": "dumbassets",
   "name": "DumbAssets",
-  "version": "latest",
-  "description": "DumbAssets is a simple, self-hosted asset tracking service with no database or authentication required.",
+  "version": "1.0.11",
+  "description": "DumbAssets is a simple asset tracker for recording what you own, with warranties and maintenance dates, and no database.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/dumbwareio/dumbassets",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/dumbwareio/dumbassets"
   },
   "tags": [
-    "asset-tracking",
-    "self-hosted",
-    "simple"
+    "productivity"
   ]
 }

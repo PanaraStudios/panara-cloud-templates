@@ -2,7 +2,7 @@
   "id": "typesense",
   "name": "Typesense",
   "version": "29.0",
-  "description": "Typesense is a fast, open-source search engine for building modern search experiences.",
+  "description": "Typesense is a typo-tolerant search engine for building fast search into your apps.",
   "logo": "typesense.png",
   "links": {
     "github": "https://github.com/typesense/typesense",
@@ -10,6 +10,6 @@
     "docs": "https://typesense.org/docs"
   },
   "tags": [
-    "search"
+    "database"
   ]
 }

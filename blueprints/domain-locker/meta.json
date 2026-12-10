@@ -1,8 +1,8 @@
 {
   "id": "domain-locker",
   "name": "Domain Locker",
-  "version": "latest",
-  "description": "Domain Locker is an open-source tool for tracking domain expirations and sending renewal reminders.",
+  "version": "0.3.10",
+  "description": "Domain Locker keeps track of your domain names, their expiry dates and DNS records, and sends renewal reminders.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/Lissy93/domain-locker",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/Lissy93/domain-locker#readme"
   },
   "tags": [
-    "domains",
-    "monitoring",
-    "utilities",
-    "postgres"
+    "monitoring"
   ]
 }

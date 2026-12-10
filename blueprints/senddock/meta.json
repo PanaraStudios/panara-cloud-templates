@@ -2,7 +2,7 @@
   "id": "senddock",
   "name": "SendDock",
   "version": "0.8.3",
-  "description": "Open-source, self-hosted email marketing platform with BYO SMTP. Manage subscribers, templates, broadcasts, and scheduled campaigns from one place.",
+  "description": "SendDock is an email marketing platform that uses your own SMTP server, with subscribers, templates, broadcasts and scheduled campaigns.",
   "logo": "senddock.svg",
   "links": {
     "github": "https://github.com/SendDock/senddock",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "email",
-    "newsletter",
-    "mailing-list",
-    "marketing"
+    "newsletter"
   ]
 }

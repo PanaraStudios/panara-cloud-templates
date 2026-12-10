@@ -1,6 +1,6 @@
 services:
   ihatemoney:
-    image: ihatemoney/ihatemoney:latest
+    image: ihatemoney/ihatemoney:7.2.1
     environment:
       - DEBUG=False
       - ACTIVATE_DEMO_PROJECT=True

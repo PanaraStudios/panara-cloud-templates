@@ -2,7 +2,7 @@
   "id": "budget-board",
   "name": "Budget Board",
   "version": "release",
-  "description": "Self-hosted budgeting app with a web UI and a server backed by PostgreSQL.",
+  "description": "Budget Board is a personal budgeting app for tracking accounts, transactions and goals.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/teelur/budget-board",
@@ -11,9 +11,6 @@
   },
   "tags": [
     "finance",
-    "postgres",
-    "self-hosted",
-    "docker",
-    "compose"
+    "budgeting"
   ]
 }

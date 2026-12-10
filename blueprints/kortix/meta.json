@@ -2,7 +2,7 @@
   "id": "kortix",
   "name": "Kortix",
   "version": "0.14.19",
-  "description": "Kortix is an open source AI Operating System: AI agents that do real work for your team, with your own models and tools. Self-host it on your own server with Panara Cloud in a few clicks.",
+  "description": "Kortix is a platform for running AI agents that do work for your team, with your own models and tools.",
   "logo": "kortix.svg",
   "links": {
     "github": "https://github.com/kortix-ai/suna",
@@ -11,9 +11,7 @@
   },
   "tags": [
     "ai",
-    "agents",
-    "automation",
-    "self-hosted"
+    "agents"
   ],
   "seoTitle": "Kortix: Self-Hosted AI Agents & Docker Compose",
   "seoDescription": "Open source AI agents for your team. Self-host Kortix via Docker Compose on Panara Cloud: your data, your model keys."

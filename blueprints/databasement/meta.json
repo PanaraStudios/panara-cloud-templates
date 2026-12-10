@@ -1,8 +1,8 @@
 {
   "id": "databasement",
   "name": "Databasement",
-  "version": "1.8.4",
-  "description": "Self-hosted database backup manager with a web UI. Schedule, backup, and restore MySQL, PostgreSQL, MariaDB, Microsoft SQL Server, MongoDB, SQLite, Firebird and Redis to S3, SFTP, Samba or local storage. SSH tunnel support.",
+  "version": "1.11.0",
+  "description": "Databasement is a database backup manager with a web UI for MySQL, PostgreSQL, MariaDB, SQL Server, MongoDB, SQLite, Firebird and Redis.",
   "logo": "databasement.png",
   "links": {
     "github": "https://github.com/David-Crty/databasement",
@@ -10,10 +10,7 @@
     "docs": "https://david-crty.github.io/databasement/self-hosting/docker"
   },
   "tags": [
-    "backup",
     "database",
-    "mysql",
-    "postgres",
-    "mongodb"
+    "backup"
   ]
 }

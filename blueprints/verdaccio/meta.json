@@ -2,7 +2,7 @@
   "id": "verdaccio",
   "name": "Verdaccio",
   "version": "6",
-  "description": "A lightweight Node.js private proxy registry",
+  "description": "Verdaccio is a lightweight private npm registry and proxy.",
   "logo": "verdaccio.svg",
   "links": {
     "github": "https://github.com/verdaccio/verdaccio",
@@ -10,8 +10,6 @@
     "docs": "https://www.verdaccio.org/docs/what-is-verdaccio"
   },
   "tags": [
-    "node-js",
-    "package-repository",
-    "npm"
+    "developer-tools"
   ]
 }

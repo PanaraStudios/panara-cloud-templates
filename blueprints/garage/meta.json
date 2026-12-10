@@ -1,8 +1,8 @@
 {
   "id": "garage",
-  "name": "Garage S3",
-  "version": "latest",
-  "description": "Garage is an open-source distributed object storage service tailored for self-hosting.",
+  "name": "Garage",
+  "version": "2.6.0",
+  "description": "Garage is a lightweight, distributed S3-compatible object storage service.",
   "logo": "garage.svg",
   "links": {
     "github": "https://git.deuxfleurs.fr/Deuxfleurs/garage",
@@ -10,7 +10,7 @@
     "docs": "https://garagehq.deuxfleurs.fr/documentation/quick-start/"
   },
   "tags": [
-    "storage",
+    "file-storage",
     "object-storage"
   ]
 }

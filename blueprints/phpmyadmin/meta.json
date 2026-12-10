@@ -1,8 +1,8 @@
 {
   "id": "phpmyadmin",
-  "name": "Phpmyadmin",
+  "name": "phpMyAdmin",
   "version": "5.2.3",
-  "description": "phpMyAdmin is an open-source web interface for managing MySQL and MariaDB databases. Self-host it on your own server with Panara Cloud, which deploys phpMyAdmin as a Docker Compose service in a few clicks.",
+  "description": "phpMyAdmin is a web interface for managing MySQL and MariaDB databases.",
   "logo": "phpmyadmin.png",
   "links": {
     "github": "https://github.com/phpmyadmin/phpmyadmin",

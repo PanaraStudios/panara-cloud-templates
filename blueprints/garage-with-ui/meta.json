@@ -1,8 +1,8 @@
 {
   "id": "garage-with-ui",
-  "name": "Garage S3 with Web UI",
-  "version": "latest",
-  "description": "Garage is an open-source distributed object storage service tailored for self-hosting. For authentication in the web-ui please go to https://github.com/khairul169/garage-webui?tab=readme-ov-file#authentication",
+  "name": "Garage with Web UI",
+  "version": "2.6.0",
+  "description": "Garage is a lightweight, distributed S3-compatible object storage service; this template adds the community Garage Web UI.",
   "logo": "garage.svg",
   "links": {
     "github": "https://git.deuxfleurs.fr/Deuxfleurs/garage",
@@ -10,7 +10,7 @@
     "docs": "https://garagehq.deuxfleurs.fr/documentation/quick-start/"
   },
   "tags": [
-    "storage",
+    "file-storage",
     "object-storage"
   ]
 }

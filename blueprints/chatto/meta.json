@@ -1,8 +1,8 @@
 {
   "id": "chatto",
-  "name": "Chatto (single binary)",
-  "version": "0.4.x",
-  "description": "A fully-featured real-time chat application for teams and communities. This template deploys the single Chatto binary with embedded NATS. Note: email/password registration requires SMTP to be configured after deployment; voice/video calls are not included in the single-binary setup.",
+  "name": "Chatto",
+  "version": "0.6",
+  "description": "Chatto is a real-time chat app for teams and communities; this template runs the single binary with embedded NATS.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/chattocorp/chatto",
@@ -10,9 +10,7 @@
     "docs": "https://docs.chatto.run"
   },
   "tags": [
-    "chat",
     "communication",
-    "messaging",
-    "self-hosted"
+    "chat"
   ]
 }

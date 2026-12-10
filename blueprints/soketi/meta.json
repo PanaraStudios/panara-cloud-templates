@@ -2,7 +2,7 @@
   "id": "soketi",
   "name": "Soketi",
   "version": "v1.6.1-16",
-  "description": "Soketi is your simple, fast, and resilient open-source WebSockets server.",
+  "description": "Soketi is a WebSocket server compatible with the Pusher protocol.",
   "logo": "soketi.png",
   "links": {
     "github": "https://github.com/soketi/soketi",
@@ -10,6 +10,6 @@
     "docs": "https://docs.soketi.app/"
   },
   "tags": [
-    "chat"
+    "developer-tools"
   ]
 }

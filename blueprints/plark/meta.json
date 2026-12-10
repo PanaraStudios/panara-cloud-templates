@@ -1,8 +1,8 @@
 {
   "id": "plark",
   "name": "Plark",
-  "version": "latest",
-  "description": "Self-hosted Website Builder",
+  "version": "1.2.1",
+  "description": "Plark is a website builder.",
   "logo": "plark.svg",
   "links": {
     "github": "https://github.com/plark-inc/render",
@@ -10,8 +10,6 @@
     "docs": "https://plark.com/get-started"
   },
   "tags": [
-    "cms",
-    "content-management",
-    "blog"
+    "cms"
   ]
 }

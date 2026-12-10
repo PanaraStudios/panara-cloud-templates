@@ -1,8 +1,8 @@
 {
   "id": "ackee",
   "name": "Ackee",
-  "version": "latest",
-  "description": "Ackee is a self-hosted analytics tool for your website.",
+  "version": "3.7.2",
+  "description": "Ackee is a privacy-friendly web analytics tool that tracks visits without cookies.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/electerious/Ackee",
@@ -10,7 +10,6 @@
     "docs": "https://docs.ackee.electerious.com/"
   },
   "tags": [
-    "analytics",
-    "self-hosted"
+    "analytics"
   ]
 }

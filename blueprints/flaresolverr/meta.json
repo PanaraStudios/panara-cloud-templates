@@ -1,8 +1,8 @@
 {
   "id": "flaresolverr",
   "name": "FlareSolverr",
-  "version": "latest",
-  "description": "FlareSolverr is a proxy server to bypass Cloudflare and DDoS-GUARD protection.",
+  "version": "3.5.2",
+  "description": "FlareSolverr is a proxy that solves Cloudflare and DDoS-Guard browser challenges for other tools.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/FlareSolverr/FlareSolverr",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/FlareSolverr/FlareSolverr"
   },
   "tags": [
-    "proxy",
-    "cloudflare",
-    "bypass",
-    "ddos-guard"
+    "developer-tools"
   ]
 }

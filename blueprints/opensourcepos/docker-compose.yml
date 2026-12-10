@@ -1,6 +1,6 @@
 services:
   opensourcepos:
-    image: jekkos/opensourcepos:master
+    image: jekkos/opensourcepos:3.4.3
     restart: unless-stopped
     depends_on:
       opensourcepos-db:

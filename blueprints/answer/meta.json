@@ -1,8 +1,8 @@
 {
   "id": "answer",
-  "name": "Answer",
+  "name": "Apache Answer",
   "version": "v1.4.1",
-  "description": "Answer is an open-source Q&A platform for building a self-hosted question-and-answer service.",
+  "description": "Apache Answer is a question-and-answer platform for communities, help centres and internal knowledge sharing.",
   "logo": "answer.png",
   "links": {
     "github": "https://github.com/apache/answer",
@@ -10,7 +10,6 @@
     "docs": "https://answer.apache.org/docs"
   },
   "tags": [
-    "q-and-a",
-    "self-hosted"
+    "social"
   ]
 }

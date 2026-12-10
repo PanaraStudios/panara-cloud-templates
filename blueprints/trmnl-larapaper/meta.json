@@ -1,8 +1,8 @@
 {
   "id": "trmnl-larapaper",
-  "name": "TRMNL LaraPaper",
+  "name": "LaraPaper",
   "version": "0.46.0",
-  "description": "LaraPaper is a self-hosted application (BYOS) to manage TRMNL e-ink devices.",
+  "description": "LaraPaper is a bring-your-own-server application for managing TRMNL e-ink displays and their content.",
   "logo": "larapaper.svg",
   "links": {
     "github": "https://github.com/usetrmnl/larapaper",
@@ -10,6 +10,6 @@
     "docs": "https://github.com/usetrmnl/larapaper/blob/main/README.md"
   },
   "tags": [
-    "e-ink"
+    "home-automation"
   ]
 }

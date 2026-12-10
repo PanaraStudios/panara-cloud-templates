@@ -1,8 +1,8 @@
 {
   "id": "babybuddy",
-  "name": "BabyBuddy",
-  "version": "2.7.0",
-  "description": "BabyBuddy is a comprehensive, user-friendly platform designed to help parents and caregivers manage essential details about their child's growth and development. It provides tools for tracking feedings, sleep schedules, diaper changes, and milestones.",
+  "name": "Baby Buddy",
+  "version": "2.11.0",
+  "description": "Baby Buddy helps parents track a baby's feedings, sleep, diaper changes and growth.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/babybuddy/babybuddy",
@@ -10,8 +10,6 @@
     "docs": "https://docs.baby-buddy.net/"
   },
   "tags": [
-    "parenting",
-    "tracking",
-    "family"
+    "productivity"
   ]
 }

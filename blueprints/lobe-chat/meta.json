@@ -1,8 +1,8 @@
 {
   "id": "lobe-chat",
-  "name": "Lobe Chat",
-  "version": "v1.26.1",
-  "description": "Lobe Chat - an open-source, modern-design AI chat framework.",
+  "name": "LobeChat",
+  "version": "v1.52.16",
+  "description": "LobeChat is an AI chat interface with support for many model providers, plugins and agents.",
   "logo": "lobe-chat.png",
   "links": {
     "github": "https://github.com/lobehub/lobe-chat",
@@ -10,7 +10,7 @@
     "docs": "https://lobehub.com/docs/self-hosting/platform/docker-compose"
   },
   "tags": [
-    "ia",
-    "chat"
+    "ai",
+    "chatbot"
   ]
 }

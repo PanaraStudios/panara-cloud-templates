@@ -2,7 +2,7 @@
   "id": "erpnext",
   "name": "ERPNext",
   "version": "version-15",
-  "description": "ERPNext is an ERP system for managing accounting, inventory, sales, and more. Self-host it on your own server with Panara Cloud, which deploys ERPNext as a Docker Compose service in a few clicks.",
+  "description": "ERPNext is an ERP system for accounting, inventory, sales, purchasing, manufacturing and HR (version 15).",
   "logo": "erpnext.svg",
   "links": {
     "github": "https://github.com/frappe/erpnext",
@@ -10,13 +10,9 @@
     "website": "https://erpnext.com"
   },
   "tags": [
+    "business",
     "erp",
-    "accounts",
-    "manufacturing",
-    "retail",
-    "sales",
-    "pos",
-    "hrms"
+    "accounting"
   ],
   "seoTitle": "Self-Host ERPNext in minutes",
   "seoDescription": "Open source ERP for business management. Self-host ERPNext on Panara Cloud in minutes – no manual setup needed."

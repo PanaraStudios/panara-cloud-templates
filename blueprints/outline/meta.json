@@ -1,8 +1,8 @@
 {
   "id": "outline",
   "name": "Outline",
-  "version": "0.82.0",
-  "description": "Outline is a self-hosted knowledge base for team documentation. Self-host it on your own server with Panara Cloud, which deploys Outline as a Docker Compose service in a few clicks.",
+  "version": "1.13.0",
+  "description": "Outline is a knowledge base for team documentation with real-time collaborative editing.",
   "links": {
     "github": "https://github.com/outline/outline",
     "website": "https://getoutline.com/",
@@ -10,9 +10,7 @@
   },
   "logo": "outline.png",
   "tags": [
-    "documentation",
-    "knowledge-base",
-    "self-hosted"
+    "documentation"
   ],
   "seoTitle": "Self-Host Outline in minutes",
   "seoDescription": "Knowledge base and team documentation tool. Self-host Outline on Panara Cloud in minutes – no manual setup needed."

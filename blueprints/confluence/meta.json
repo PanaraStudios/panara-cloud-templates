@@ -1,8 +1,8 @@
 {
   "id": "confluence",
   "name": "Confluence",
-  "version": "8.6",
-  "description": "Confluence is a powerful team collaboration and knowledge-sharing tool. It allows you to create, organize, and collaborate on content in a centralized space. Designed for project management, documentation, and team communication, Confluence helps streamline workflows and enhances productivity.",
+  "version": "8.8",
+  "description": "Confluence is a team workspace for writing, organising and sharing documentation and knowledge.",
   "links": {
     "website": "https://confluence.atlassian.com",
     "docs": "https://confluence.atlassian.com/doc/confluence-documentation-135922.html",
@@ -10,9 +10,6 @@
   },
   "logo": "logo.svg",
   "tags": [
-    "collaboration",
-    "documentation",
-    "productivity",
-    "project-management"
+    "documentation"
   ]
 }

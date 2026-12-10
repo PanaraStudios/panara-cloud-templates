@@ -33,7 +33,7 @@ services:
   # Main instance: serves the editor UI and webhooks, publishes executions
   # to the Redis (Bull) queue instead of running them itself.
   n8n:
-    image: n8nio/n8n:2.30.4
+    image: n8nio/n8n:3.6.0
     restart: unless-stopped
     environment:
       # PostgreSQL
@@ -82,7 +82,7 @@ services:
   # Queue workers: pull executions from Redis and run them. Scale them by
   # changing the N8N_WORKER_REPLICAS environment variable and redeploying.
   n8n-worker:
-    image: n8nio/n8n:2.30.4
+    image: n8nio/n8n:3.6.0
     restart: unless-stopped
     command: worker
     deploy:

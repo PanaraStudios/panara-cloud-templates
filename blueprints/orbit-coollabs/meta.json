@@ -1,8 +1,8 @@
 {
   "id": "orbit-coollabs",
-  "name": "Orbit by Coolify",
-  "version": "0.3.0",
-  "description": "Self-hosted workspace for teams: tasks, docs and chat in one app on your own server, with an MCP endpoint for AI clients. By the team behind Coolify, on the latest stable release, without the inbound mail server.",
+  "name": "Orbit (coollabs)",
+  "version": "0.6.0",
+  "description": "Orbit is a team workspace with tasks, docs and chat in one app and an MCP endpoint for AI clients; this template leaves out its inbound mail server.",
   "logo": "orbit.png",
   "links": {
     "github": "https://github.com/coollabsio/orbit",
@@ -11,8 +11,7 @@
   },
   "tags": [
     "productivity",
-    "collaboration",
-    "workspace",
-    "mcp"
+    "tasks",
+    "chat"
   ]
 }

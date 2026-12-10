@@ -2,7 +2,7 @@
   "id": "tandoor-recipes",
   "name": "Tandoor Recipes",
   "version": "2.6.11",
-  "description": "Tandoor Recipes is a self-hosted recipe manager, meal planner, and shopping list application.",
+  "description": "Tandoor Recipes is a recipe manager, meal planner and shopping list.",
   "logo": "tandoor-recipes.svg",
   "links": {
     "github": "https://github.com/TandoorRecipes/recipes",
@@ -10,8 +10,6 @@
     "docs": "https://docs.tandoor.dev/"
   },
   "tags": [
-    "recipes",
-    "meal-planning",
-    "self-hosted"
+    "productivity"
   ]
 }

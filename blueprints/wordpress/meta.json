@@ -1,8 +1,8 @@
 {
   "id": "wordpress",
-  "name": "Wordpress",
+  "name": "WordPress",
   "version": "latest",
-  "description": "Wordpress is a free and open source content management system (CMS) for publishing and managing websites.",
+  "description": "WordPress is a content management system for publishing websites and blogs.",
   "logo": "wordpress.png",
   "links": {
     "github": "https://github.com/WordPress/WordPress",
@@ -10,6 +10,7 @@
     "docs": "https://wordpress.org/documentation/"
   },
   "tags": [
-    "cms"
+    "cms",
+    "blog"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "openinary",
   "name": "Openinary",
   "version": "latest",
-  "description": "Openinary is a self-hosted Cloudinary alternative.",
+  "description": "Openinary is an image and video transformation and delivery service with an API, similar to Cloudinary.",
   "logo": "openinary.svg",
   "links": {
     "github": "https://github.com/openinary/openinary",
@@ -11,9 +11,7 @@
   },
   "tags": [
     "media",
-    "images",
-    "videos",
-    "cloudinary-alternative",
-    "developer-tools"
+    "photos",
+    "api"
   ]
 }

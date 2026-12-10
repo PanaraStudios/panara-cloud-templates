@@ -2,7 +2,7 @@
   "id": "moltbot",
   "name": "Moltbot",
   "version": "2026.1.25",
-  "description": "WhatsApp gateway CLI with Pi RPC agent - self-hosted AI-powered messaging platform",
+  "description": "Moltbot is a personal AI assistant you talk to through WhatsApp and other messaging apps, with a gateway and agent runtime.",
   "logo": "moltbot.svg",
   "links": {
     "github": "https://github.com/moltbot/moltbot",
@@ -10,12 +10,8 @@
     "docs": "https://docs.molt.bot"
   },
   "tags": [
-    "whatsapp",
     "ai",
-    "messaging",
-    "chatbot",
-    "gateway",
-    "self-hosted",
-    "automation"
+    "agents",
+    "whatsapp"
   ]
 }

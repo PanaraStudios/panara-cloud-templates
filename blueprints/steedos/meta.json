@@ -2,7 +2,7 @@
   "id": "steedos",
   "name": "Steedos",
   "version": "3.0.14",
-  "description": "Steedos is an open-source low-code platform and alternative to Salesforce, designed to help you build enterprise applications like CRM with clicks, not code.",
+  "description": "Steedos is a low-code platform for building business applications such as CRM.",
   "logo": "steedos.png",
   "links": {
     "github": "https://github.com/steedos/steedos-platform",
@@ -10,7 +10,8 @@
     "docs": "https://docs.steedos.com/"
   },
   "tags": [
-    "crm",
-    "low-code"
+    "business",
+    "low-code",
+    "crm"
   ]
 }

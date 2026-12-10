@@ -16,7 +16,7 @@ services:
       start_period: 10s
 
   documenso:
-    image: documenso/documenso:v1.12.10
+    image: documenso/documenso:v2.22.0
     depends_on:
       postgres:
         condition: service_healthy
@@ -106,7 +106,7 @@ services:
           -legacy \
           -passout pass:"$$CERT_PASSPHRASE"
         
-        # Set permissions (may fail if not root, but will work in Coolify)
+        # Set permissions (fails harmlessly when not running as root)
         chown 1001:1001 cert.p12 private.key certificate.crt 2>/dev/null || true
         chmod 400 cert.p12 private.key certificate.crt
         

@@ -1,8 +1,8 @@
 {
   "id": "akaunting",
   "name": "Akaunting",
-  "version": "latest",
-  "description": "Akaunting is a self-hosted, open-source accounting app for small businesses.",
+  "version": "3.3.2",
+  "description": "Akaunting is online accounting software for small businesses, with invoicing, expenses and reports.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/akaunting/akaunting",
@@ -11,9 +11,6 @@
   },
   "tags": [
     "finance",
-    "accounting",
-    "php",
-    "mariadb",
-    "self-hosted"
+    "accounting"
   ]
 }

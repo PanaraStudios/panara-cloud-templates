@@ -1,8 +1,8 @@
 {
   "id": "trilium-next",
-  "name": "TriliumNext",
+  "name": "TriliumNext Notes",
   "version": "latest",
-  "description": "Is a free and open-source, cross-platform hierarchical note taking application with focus on building large personal knowledge bases.",
+  "description": "TriliumNext Notes is the community continuation of Trilium, a hierarchical note-taking app for large personal knowledge bases.",
   "logo": "trilium-next-logo.svg",
   "links": {
     "github": "https://github.com/TriliumNext/Trilium",
@@ -10,8 +10,7 @@
     "docs": "https://docs.triliumnotes.org/"
   },
   "tags": [
-    "self-hosted",
     "productivity",
-    "personal-use"
+    "notes"
   ]
 }

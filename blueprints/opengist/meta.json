@@ -1,8 +1,8 @@
 {
   "id": "opengist",
-  "name": "OpenGist",
-  "version": "1",
-  "description": "OpenGist is a self-hosted pastebin alternative.",
+  "name": "Opengist",
+  "version": "1.16.0",
+  "description": "Opengist is a pastebin for code snippets backed by Git.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/thomiceli/opengist",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/thomiceli/opengist"
   },
   "tags": [
-    "pastebin",
-    "code",
-    "snippets",
-    "self-hosted"
+    "developer-tools"
   ]
 }

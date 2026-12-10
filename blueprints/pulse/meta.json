@@ -2,7 +2,7 @@
   "id": "pulse",
   "name": "Pulse",
   "version": "latest",
-  "description": "A responsive monitoring platform for Proxmox VE, PBS, and Docker with real-time metrics across nodes and containers.",
+  "description": "Pulse monitors Proxmox VE, Proxmox Backup Server and Docker with real-time metrics across nodes and containers.",
   "logo": "pulse.svg",
   "links": {
     "github": "https://github.com/rcourtman/Pulse",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "proxmox",
-    "docker",
     "metrics"
   ]
 }

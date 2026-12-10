@@ -2,7 +2,7 @@
   "id": "shlink",
   "name": "Shlink",
   "version": "stable",
-  "description": "URL shortener that can be used to serve shortened URLs under your own domain.",
+  "description": "Shlink is a URL shortener for serving short links under your own domain; this template includes its web client.",
   "logo": "shlink.svg",
   "links": {
     "github": "https://github.com/shlinkio/shlink",
@@ -10,8 +10,6 @@
     "docs": "https://shlink.io/documentation"
   },
   "tags": [
-    "sharing",
-    "shortener",
-    "url"
+    "utilities"
   ]
 }

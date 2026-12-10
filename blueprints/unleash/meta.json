@@ -2,7 +2,7 @@
   "id": "unleash",
   "name": "Unleash",
   "version": "7.4.0",
-  "description": "Open-source feature management platform",
+  "description": "Unleash is a feature flag and feature management platform.",
   "logo": "unleash.png",
   "links": {
     "github": "https://github.com/unleash/unleash",
@@ -10,9 +10,6 @@
     "docs": "https://docs.getunleash.io/"
   },
   "tags": [
-    "feature-flag",
-    "feature-management",
-    "feature-toggle",
-    "remote-configuration"
+    "developer-tools"
   ]
 }

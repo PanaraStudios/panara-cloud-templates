@@ -1,8 +1,8 @@
 {
   "id": "glitchtip",
-  "name": "Glitchtip",
+  "name": "GlitchTip",
   "version": "6.1.0",
-  "description": "Glitchtip is simple, open source error tracking",
+  "description": "GlitchTip is an error tracking and uptime monitoring tool compatible with the Sentry SDKs.",
   "logo": "glitchtip.png",
   "links": {
     "github": "https://gitlab.com/glitchtip/",
@@ -10,6 +10,6 @@
     "docs": "https://glitchtip.com/documentation"
   },
   "tags": [
-    "hosting"
+    "monitoring"
   ]
 }

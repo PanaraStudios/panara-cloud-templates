@@ -1,6 +1,6 @@
 services:
   louez:
-    image: synapsr/louez:2.1.0
+    image: synapsr/louez:2.3.1
     restart: unless-stopped
     environment:
       LOUEZ_MODE: standalone
@@ -44,7 +44,7 @@ services:
       retries: 10
 
   minio:
-    image: pgsty/minio:RELEASE.2026-06-18T00-00-00Z
+    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
     restart: unless-stopped
     # A bucket is a top-level directory of the data drive; creating it here
     # keeps the stack to three services instead of adding a one-shot job. The

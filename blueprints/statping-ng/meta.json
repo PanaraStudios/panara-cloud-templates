@@ -2,7 +2,7 @@
   "id": "statping-ng",
   "name": "Statping-NG",
   "version": "latest",
-  "description": "Statping-NG is an easy-to-use status page for monitoring websites and applications with beautiful metrics, analytics, and health checks.",
+  "description": "Statping-ng is a status page that monitors websites and applications and keeps their health history.",
   "logo": "statping-ng.png",
   "links": {
     "github": "https://github.com/adamboutcher/statping-ng",
@@ -11,6 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "status-page"
+    "uptime"
   ]
 }

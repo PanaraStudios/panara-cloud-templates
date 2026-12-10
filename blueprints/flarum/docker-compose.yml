@@ -1,6 +1,6 @@
 services:
   flarum:
-    image: crazymax/flarum:latest
+    image: crazymax/flarum:2.0.2
     restart: unless-stopped
     expose:
       - 8000

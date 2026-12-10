@@ -1,6 +1,6 @@
 services:
   rustrak-server:
-    image: rustrak/rustrak-server:latest
+    image: rustrak/rustrak-server:v0.38.1
     restart: unless-stopped
     environment:
       - HOST=0.0.0.0
@@ -15,7 +15,7 @@ services:
       - 8080
 
   rustrak-ui:
-    image: rustrak/rustrak-ui:latest
+    image: rustrak/rustrak-ui:v0.38.1
     restart: unless-stopped
     environment:
       - RUSTRAK_API_URL=${RUSTRAK_API_URL}

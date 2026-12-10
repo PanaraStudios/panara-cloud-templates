@@ -1,8 +1,8 @@
 {
   "id": "seq",
   "name": "Seq",
-  "version": "2025.2",
-  "description": "Seq is a self-hosted search, analysis, and alerting server for structured application logs and events.",
+  "version": "2026.2",
+  "description": "Seq is a search, analysis and alerting server for structured application logs.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/datalust/seq-tickets",
@@ -10,8 +10,7 @@
     "docs": "https://datalust.co/docs"
   },
   "tags": [
-    "logging",
-    "observability",
-    "monitoring"
+    "monitoring",
+    "logs"
   ]
 }

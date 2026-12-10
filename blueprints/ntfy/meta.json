@@ -1,8 +1,8 @@
 {
   "id": "ntfy",
-  "name": "NTFY",
-  "version": "latest",
-  "description": "ntfy lets you send push notifications to your phone or desktop via scripts from any computer, using simple HTTP PUT or POST requests.",
+  "name": "ntfy",
+  "version": "2.38.4",
+  "description": "ntfy sends push notifications to your phone or desktop from scripts through simple HTTP requests.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/binwiederhier/ntfy",
@@ -10,10 +10,6 @@
     "docs": "https://docs.ntfy.sh/"
   },
   "tags": [
-    "alerting",
-    "alerts",
-    "api",
-    "notifications",
-    "self-hosted"
+    "communication"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "calibre-web",
   "name": "Calibre-Web",
   "version": "latest",
-  "description": "Calibre-Web is a web interface for browsing, reading, and downloading ebooks from a Calibre library. Self-host it on your own server with Panara Cloud, which deploys Calibre-Web as a Docker Compose service in a few clicks.",
+  "description": "Calibre-Web is a web interface for browsing, reading and downloading e-books from a Calibre library.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/janeczku/calibre-web",
@@ -10,10 +10,8 @@
     "docs": "https://github.com/janeczku/calibre-web/wiki"
   },
   "tags": [
-    "ebooks",
     "media",
-    "library",
-    "self-hosted"
+    "books"
   ],
   "seoTitle": "Calibre-Web Docker Compose Setup",
   "seoDescription": "Web interface for browsing your ebook library. Deploy Calibre-Web with Docker Compose on Panara Cloud – requires an existing Calibre database.",

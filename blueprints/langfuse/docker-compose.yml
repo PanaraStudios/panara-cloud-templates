@@ -73,7 +73,7 @@ services:
       - langfuse-redis-data:/data
 
   langfuse-worker:
-    image: docker.io/langfuse/langfuse-worker:4
+    image: docker.io/langfuse/langfuse-worker:4.95.0
     restart: unless-stopped
     depends_on: &langfuse-depends-on
       postgres:
@@ -117,7 +117,7 @@ services:
       REDIS_TLS_ENABLED: "false"
 
   langfuse-web:
-    image: docker.io/langfuse/langfuse:4
+    image: docker.io/langfuse/langfuse:4.95.0
     restart: unless-stopped
     depends_on: *langfuse-depends-on
     environment:

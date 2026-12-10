@@ -1,8 +1,8 @@
 {
   "id": "listmonk",
   "name": "Listmonk",
-  "version": "v3.0.0",
-  "description": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard.",
+  "version": "v6.2.0",
+  "description": "listmonk is a newsletter and mailing list manager.",
   "logo": "listmonk.png",
   "links": {
     "github": "https://github.com/knadh/listmonk",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "email",
-    "newsletter",
-    "mailing-list"
+    "newsletter"
   ]
 }

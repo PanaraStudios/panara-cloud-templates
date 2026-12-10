@@ -1,8 +1,8 @@
 {
   "id": "botpress",
   "name": "Botpress",
-  "version": "latest",
-  "description": "Botpress is a platform for building conversational AI agents. It provides a simple and effective solution for building conversational AI agents from anywhere.",
+  "version": "12.31.10",
+  "description": "Botpress is a platform for building conversational chatbots and AI agents.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/botpress/botpress",
@@ -11,6 +11,6 @@
   },
   "tags": [
     "ai",
-    "self-hosted"
+    "chatbot"
   ]
 }

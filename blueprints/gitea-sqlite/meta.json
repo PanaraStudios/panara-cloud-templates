@@ -1,8 +1,8 @@
 {
   "id": "gitea-sqlite",
   "name": "Gitea (SQLite)",
-  "version": "1.24.4",
-  "description": "Self-hosted Git service using SQLite for a simple one-container setup.",
+  "version": "1.27.3",
+  "description": "Gitea is a lightweight Git service for hosting repositories, with issues, pull requests and packages; this template uses SQLite in one container.",
   "logo": "gitea.png",
   "links": {
     "github": "https://github.com/go-gitea/gitea",
@@ -10,9 +10,7 @@
     "docs": "https://docs.gitea.com/"
   },
   "tags": [
-    "git",
-    "scm",
     "developer-tools",
-    "self-hosted"
+    "git"
   ]
 }

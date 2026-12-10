@@ -2,7 +2,7 @@
   "id": "openstatus",
   "name": "OpenStatus",
   "version": "e1a9825",
-  "description": "OpenStatus is an open-source synthetic monitoring platform with beautiful status pages, uptime and API monitoring as code, and alerting.",
+  "description": "OpenStatus is a synthetic monitoring platform with status pages, uptime and API checks defined as code, and alerting.",
   "logo": "openstatus.png",
   "links": {
     "github": "https://github.com/openstatusHQ/openstatus",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "status-page",
     "uptime"
   ]
 }

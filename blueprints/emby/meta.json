@@ -2,7 +2,7 @@
   "id": "emby",
   "name": "Emby",
   "version": "4.9.1.17",
-  "description": "Emby Server is a personal media server with apps on just about every device.",
+  "description": "Emby Server is a personal media server that streams your films, shows, music and photos to apps on many devices.",
   "logo": "emby.png",
   "links": {
     "github": "https://github.com/MediaBrowser/Emby",
@@ -11,6 +11,6 @@
   },
   "tags": [
     "media",
-    "media-system"
+    "video"
   ]
 }

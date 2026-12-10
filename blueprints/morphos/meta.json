@@ -1,17 +1,15 @@
 {
   "id": "morphos",
   "name": "Morphos",
-  "version": "latest",
-  "description": "Morphos is a lightweight service for distributed operations and orchestration.",
+  "version": "0.6.0",
+  "description": "Morphos is a file converter server for images and documents, with a web UI and an API.",
   "logo": "image.png",
   "links": {
-    "github": "https://github.com/danvergara/morphos-server",
-    "website": "https://github.com/danvergara/morphos-server",
-    "docs": "https://github.com/danvergara/morphos-server#readme"
+    "github": "https://github.com/danvergara/morphos",
+    "website": "https://github.com/danvergara/morphos",
+    "docs": "https://github.com/danvergara/morphos#readme"
   },
   "tags": [
-    "server",
-    "orchestration",
-    "lightweight"
+    "utilities"
   ]
 }

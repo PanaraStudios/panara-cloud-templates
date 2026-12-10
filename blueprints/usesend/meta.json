@@ -2,7 +2,7 @@
   "id": "usesend",
   "name": "useSend",
   "version": "latest",
-  "description": "Open source alternative to Resend, Sendgrid, Postmark etc.",
+  "description": "useSend is an email platform for sending transactional and marketing email through Amazon SES.",
   "logo": "usesend.png",
   "links": {
     "github": "https://github.com/usesend/usesend",
@@ -10,9 +10,7 @@
     "docs": "https://docs.usesend.com/introduction"
   },
   "tags": [
-    "e-mail",
-    "marketing",
-    "business",
-    "self-hosted"
+    "email",
+    "newsletter"
   ]
 }

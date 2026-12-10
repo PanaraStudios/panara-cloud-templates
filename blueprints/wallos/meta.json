@@ -2,7 +2,7 @@
   "id": "wallos",
   "name": "Wallos",
   "version": "latest",
-  "description": "Wallos is a self-hosted subscription tracking application that helps you manage and monitor your subscriptions, providing insights into your spending habits.",
+  "description": "Wallos tracks your subscriptions and recurring payments and shows what you spend.",
   "logo": "wallos.png",
   "links": {
     "github": "https://github.com/ellite/wallos",
@@ -11,9 +11,6 @@
   },
   "tags": [
     "finance",
-    "subscription",
-    "budgeting",
-    "expense-tracking",
-    "spending"
+    "budgeting"
   ]
 }

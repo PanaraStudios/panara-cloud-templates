@@ -2,7 +2,7 @@
   "id": "posthog",
   "name": "PostHog",
   "version": "master-2026-07-14",
-  "description": "PostHog is an open-source product analytics platform with feature flags and session replay. Self-host it on your own server with Panara Cloud, which deploys PostHog as a Docker Compose service in a few clicks.",
+  "description": "PostHog is a product analytics platform with session replay, feature flags and experiments.",
   "logo": "posthog.svg",
   "links": {
     "github": "https://github.com/PostHog/posthog",
@@ -10,11 +10,7 @@
     "docs": "https://posthog.com/docs/self-host"
   },
   "tags": [
-    "analytics",
-    "product-analytics",
-    "feature-flags",
-    "session-replay",
-    "ab-testing"
+    "analytics"
   ],
   "seoTitle": "Self-Host PostHog in minutes",
   "seoDescription": "Product analytics with feature flags and session replay. Self-host PostHog on Panara Cloud in minutes – no manual setup needed."

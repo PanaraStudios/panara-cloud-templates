@@ -1,6 +1,6 @@
 services:
   dragonflydb:
-    image: 'docker.dragonflydb.io/dragonflydb/dragonfly'
+    image: 'docker.dragonflydb.io/dragonflydb/dragonfly:v2.1.0'
     ulimits:
       memlock: -1
     expose:

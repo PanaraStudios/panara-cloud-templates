@@ -1,13 +1,16 @@
 {
   "id": "shoutrrr",
   "name": "Shoutrrr",
-  "version": "1.5.4",
-  "description": "Shoutrrr is an open source social media scheduler for drafting, scheduling, and publishing posts across multiple accounts and workspaces.",
+  "version": "1.5.9",
+  "description": "Shoutrrr is a social media scheduler for drafting, scheduling and publishing posts across several accounts and workspaces.",
   "logo": "shoutrrr.svg",
   "links": {
     "github": "https://github.com/coollabsio/shoutrrr",
     "website": "https://shoutrrr.com",
     "docs": "https://shoutrrr.com/docs/getting-started"
   },
-  "tags": ["social-media", "marketing", "scheduling"]
+  "tags": [
+    "business",
+    "marketing"
+  ]
 }

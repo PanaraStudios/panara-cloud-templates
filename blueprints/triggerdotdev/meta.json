@@ -2,7 +2,7 @@
   "id": "triggerdotdev",
   "name": "Trigger.dev",
   "version": "v3",
-  "description": "Trigger is a platform for building event-driven applications.",
+  "description": "Trigger.dev runs long-running background jobs and workflows written in TypeScript, with retries, queues and observability.",
   "logo": "triggerdotdev.svg",
   "links": {
     "github": "https://github.com/triggerdotdev/trigger.dev",
@@ -10,7 +10,6 @@
     "docs": "https://trigger.dev/docs"
   },
   "tags": [
-    "event-driven",
-    "applications"
+    "developer-tools"
   ]
 }

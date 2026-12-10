@@ -1,17 +1,16 @@
 {
   "id": "obsidian-livesync",
   "name": "Obsidian LiveSync",
-  "version": "latest",
-  "description": "Obsidian LiveSync with CouchDB for real-time note synchronization.",
+  "version": "3.5.3",
+  "description": "A CouchDB server set up for Self-hosted LiveSync, the Obsidian plugin that syncs notes between devices in real time.",
   "logo": "obsidian.png",
   "links": {
     "github": "https://github.com/vrtmrz/obsidian-livesync",
     "website": "https://obsidian.md/sync",
-    "docs": "https://docs.couchdb.apache.org/"
+    "docs": "https://github.com/vrtmrz/obsidian-livesync/blob/main/docs/setup_own_server.md"
   },
   "tags": [
-    "database",
-    "sync",
-    "obsidian"
+    "productivity",
+    "notes"
   ]
 }

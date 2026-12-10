@@ -1,8 +1,8 @@
 {
   "id": "crawlab-master",
   "name": "Crawlab (Master)",
-  "version": "latest",
-  "description": "Crawlab is a distributed web crawler admin platform supporting multiple programming languages and frameworks. This template deploys the master node with MongoDB.",
+  "version": "0.6.4",
+  "description": "Crawlab is a distributed web crawler management platform for spiders in any language; this template runs the master node with MongoDB.",
   "logo": "crawlab.jpeg",
   "links": {
     "github": "https://github.com/crawlab-team/crawlab",
@@ -10,9 +10,6 @@
     "docs": "https://docs.crawlab.cn"
   },
   "tags": [
-    "crawler",
-    "scraping",
-    "distributed",
-    "self-hosted"
+    "developer-tools"
   ]
 }

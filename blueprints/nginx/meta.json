@@ -1,8 +1,8 @@
 {
   "id": "nginx",
-  "name": "Nginx",
-  "version": "latest",
-  "description": "Nginx is a high-performance web server and reverse proxy. Self-host it on your own server with Panara Cloud, which deploys Nginx as a Docker Compose service in a few clicks.",
+  "name": "NGINX",
+  "version": "1.31.10",
+  "description": "NGINX is a web server and reverse proxy.",
   "logo": "nginx.png",
   "links": {
     "github": "https://github.com/nginx/nginx",
@@ -10,7 +10,7 @@
     "docs": "https://nginx.org/en/docs/"
   },
   "tags": [
-    "webserver"
+    "infrastructure"
   ],
   "seoTitle": "Nginx Docker Compose Setup",
   "seoDescription": "High-performance web server and reverse proxy. Deploy Nginx with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

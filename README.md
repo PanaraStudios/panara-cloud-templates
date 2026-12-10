@@ -17,10 +17,12 @@ with the `TEMPLATES_BASE_URL` environment variable.
 
 1. Create `blueprints/<id>/` with `docker-compose.yml`, `template.toml`, `meta.json` and a logo.
    `meta.json` holds `id` (same as the folder), `name`, `version`, `description`, `logo`,
-   `links` (`github`, `website`, `docs`) and `tags`.
+   `links` (`github`, `website`, `docs`) and `tags`: one category first, then at most three
+   tags, all from [TAXONOMY.md](TAXONOMY.md).
 2. Services join the shared `panara-cloud-network` only when they need it; domains are set in
    `template.toml`.
-3. Run `python3 scripts/build-meta.py` and commit the updated `meta.json`.
+3. Run `python3 scripts/check-tags.py` and `python3 scripts/build-meta.py`, and commit the
+   updated `meta.json`.
 
 ## License
 

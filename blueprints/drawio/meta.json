@@ -1,8 +1,8 @@
 {
   "id": "drawio",
   "name": "draw.io",
-  "version": "24.7.17",
-  "description": "draw.io is a configurable diagramming/whiteboarding visualization application.",
+  "version": "27.1.6",
+  "description": "draw.io is a diagramming application for flowcharts, network diagrams, UML and more.",
   "logo": "drawio.svg",
   "links": {
     "github": "https://github.com/jgraph/drawio",
@@ -10,7 +10,6 @@
     "docs": "https://www.drawio.com/docs/"
   },
   "tags": [
-    "drawing",
-    "diagrams"
+    "productivity"
   ]
 }

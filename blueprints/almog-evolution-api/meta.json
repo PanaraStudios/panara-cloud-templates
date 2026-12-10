@@ -2,7 +2,7 @@
   "id": "almog-evolution-api",
   "name": "Evolution API (Almog Cohen fork)",
   "version": "2.3.7-fork.316448a",
-  "description": "Unofficial Evolution API 2.3.7 fork by Almog Cohen, built from a pinned source commit and including WhatsApp integration improvements. Not endorsed by Evolution Foundation.",
+  "description": "An unofficial fork of Evolution API 2.3.7, built from a pinned source commit, with WhatsApp integration changes. It is not endorsed by the Evolution API project.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/AlmogCohen/evolution-api",
@@ -10,9 +10,8 @@
     "website": "https://evolutionfoundation.com.br/"
   },
   "tags": [
-    "api",
+    "communication",
     "whatsapp",
-    "messaging",
-    "unofficial-fork"
+    "api"
   ]
 }

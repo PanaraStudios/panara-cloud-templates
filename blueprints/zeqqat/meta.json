@@ -2,12 +2,15 @@
   "id": "zeqqat",
   "name": "Zeqqat",
   "version": "latest",
-  "description": "Give AI agents access to your Panara Cloud without handing them your API key. Per-tool permissions, team roles and a full log of every call.",
+  "description": "Zeqqat is an MCP gateway that gives AI agents permission-scoped, logged access to a hosting panel's API. It is built for another panel and does not manage Panara Cloud.",
   "logo": "zeqqat.svg",
   "links": {
     "github": "https://github.com/zeqqat/zeqqat",
     "website": "https://zeqqat.com",
     "docs": "https://zeqqat.com/docs/self-host"
   },
-  "tags": ["ai", "mcp", "devops", "security"]
+  "tags": [
+    "ai",
+    "mcp"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "emqx",
   "name": "EMQX",
-  "version": "6.0.1",
-  "description": "A scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
+  "version": "6.3.3",
+  "description": "EMQX is a scalable MQTT broker for IoT and connected devices.",
   "logo": "emqx.svg",
   "links": {
     "github": "https://github.com/emqx/emqx",
@@ -10,8 +10,6 @@
     "docs": "https://docs.emqx.com"
   },
   "tags": [
-    "broker",
-    "iot",
-    "mqtt"
+    "home-automation"
   ]
 }

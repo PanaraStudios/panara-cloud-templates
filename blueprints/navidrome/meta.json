@@ -1,8 +1,8 @@
 {
   "id": "navidrome",
   "name": "Navidrome",
-  "version": "latest",
-  "description": "Navidrome is a modern music server and streamer compatible with Subsonic/Airsonic. Stream your music collection anywhere.",
+  "version": "0.5.0",
+  "description": "Navidrome is a music server and streamer compatible with Subsonic clients.",
   "logo": "navidrome.png",
   "links": {
     "github": "https://github.com/navidrome/navidrome",
@@ -10,11 +10,7 @@
     "docs": "https://www.navidrome.org/docs/"
   },
   "tags": [
-    "music",
-    "streaming",
-    "media-server",
-    "subsonic",
-    "self-hosted",
-    "audio"
+    "media",
+    "music"
   ]
 }

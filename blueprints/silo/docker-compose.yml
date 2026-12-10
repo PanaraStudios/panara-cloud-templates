@@ -1,6 +1,6 @@
 services:
   silo:
-    image: pgsty/silo:RELEASE.2026-08-06T00-00-00Z
+    image: pgsty/silo:RELEASE.2026-12-07T07-00-00Z
     restart: unless-stopped
     expose:
       - 9000

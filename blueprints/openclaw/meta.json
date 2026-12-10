@@ -1,8 +1,8 @@
 {
   "id": "openclaw",
-  "name": "Openclaw",
-  "version": "2026.1.29",
-  "description": "WhatsApp gateway CLI with Pi RPC agent - self-hosted AI-powered messaging platform",
+  "name": "OpenClaw",
+  "version": "2026.12.5",
+  "description": "OpenClaw is a personal AI assistant you talk to through WhatsApp and other messaging apps, with a gateway, agent runtime and browser.",
   "logo": "openclaw.svg",
   "links": {
     "github": "https://github.com/openclaw/openclaw",
@@ -10,12 +10,8 @@
     "docs": "https://docs.openclaw.ai/"
   },
   "tags": [
-    "whatsapp",
     "ai",
-    "messaging",
-    "chatbot",
-    "gateway",
-    "self-hosted",
-    "automation"
+    "agents",
+    "whatsapp"
   ]
 }

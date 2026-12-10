@@ -1,8 +1,8 @@
 {
   "id": "i18n-blog",
-  "name": "i18n Blog (Kuno)",
-  "version": "latest",
-  "description": "Kuno is an internationalized blogging platform with a backend built in Go and a frontend in Next.js.",
+  "name": "Kuno",
+  "version": "1.4.3",
+  "description": "Kuno is a multilingual blogging platform with a Go backend and a Next.js front end.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/xuemian168/kuno",
@@ -10,10 +10,7 @@
     "docs": "https://github.com/xuemian168/kuno#readme"
   },
   "tags": [
-    "blog",
-    "i18n",
-    "nextjs",
-    "go",
-    "web"
+    "cms",
+    "blog"
   ]
 }

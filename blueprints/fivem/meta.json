@@ -1,8 +1,8 @@
 {
   "id": "fivem",
-  "name": "FiveM Server",
+  "name": "FiveM",
   "version": "latest",
-  "description": "A modded GTA V multiplayer server with optional txAdmin web interface for easy server management.",
+  "description": "FiveM is a multiplayer modification server for GTA V, with the optional txAdmin web panel.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/spritsail/fivem",
@@ -10,9 +10,6 @@
     "docs": "https://docs.fivem.net/docs/server-manual/"
   },
   "tags": [
-    "gaming",
-    "gta",
-    "multiplayer",
-    "server"
+    "gaming"
   ]
 }

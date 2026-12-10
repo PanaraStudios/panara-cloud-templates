@@ -1,8 +1,8 @@
 {
   "id": "onetimesecret",
-  "name": "One Time Secret",
-  "version": "latest",
-  "description": "Share sensitive information securely with self-destructing links that are only viewable once.",
+  "name": "Onetime Secret",
+  "version": "0.26.21",
+  "description": "Onetime Secret shares sensitive text through links that can be viewed only once.",
   "logo": "onetimesecret.svg",
   "links": {
     "github": "https://github.com/onetimesecret/onetimesecret",
@@ -10,9 +10,6 @@
     "docs": "https://docs.onetimesecret.com"
   },
   "tags": [
-    "auth",
-    "password",
-    "secret",
-    "secure"
+    "security"
   ]
 }

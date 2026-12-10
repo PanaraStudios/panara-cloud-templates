@@ -1,8 +1,8 @@
 {
   "id": "openhabittracker",
   "name": "OpenHabitTracker",
-  "version": "latest",
-  "description": "Take notes, plan tasks and track habits - free, ad-free, open source, with all data on your own server. Native apps for Windows, Linux, Android, iOS and macOS sync to it.",
+  "version": "1.2.6",
+  "description": "OpenHabitTracker is for notes, tasks and habits, with apps for Windows, Linux, Android, iOS and macOS that sync to your server.",
   "logo": "openhabittracker.png",
   "links": {
     "github": "https://github.com/Jinjinov/OpenHabitTracker",
@@ -11,9 +11,6 @@
   },
   "tags": [
     "productivity",
-    "notes",
-    "tasks",
-    "habits",
-    "self-hosted"
+    "tasks"
   ]
 }

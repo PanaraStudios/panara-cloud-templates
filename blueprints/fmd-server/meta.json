@@ -1,8 +1,8 @@
 {
   "id": "fmd-server",
   "name": "FMD Server",
-  "version": "0.16.0",
-  "description": "A server to communicate with the FMD Android app, to locate and control your devices.",
+  "version": "0.17.1",
+  "description": "FMD Server works with the FMD Android app to locate, ring and lock your devices.",
   "logo": "fmd-server.svg",
   "links": {
     "github": "https://gitlab.com/fmd-foss/fmd-server",
@@ -10,9 +10,6 @@
     "docs": "https://fmd-foss.org/docs/fmd-server/overview"
   },
   "tags": [
-    "phone",
-    "security",
-    "gps",
-    "location"
+    "security"
   ]
 }

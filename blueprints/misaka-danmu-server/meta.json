@@ -1,8 +1,8 @@
 {
   "id": "misaka-danmu-server",
   "name": "Misaka Danmu Server",
-  "version": "latest",
-  "description": "A self-hosted danmaku (bullet comments) server for live streaming and video platforms.",
+  "version": "2.9.3",
+  "description": "Misaka Danmu Server is a danmaku (bullet comment) server that provides comment overlays for video players and media servers.",
   "logo": "misaka-danmu-server.png",
   "links": {
     "github": "https://github.com/l429609201/misaka_danmu_server",
@@ -10,8 +10,7 @@
     "docs": "https://github.com/l429609201/misaka_danmu_server#readme"
   },
   "tags": [
-    "streaming",
-    "danmaku",
-    "live"
+    "media",
+    "video"
   ]
 }

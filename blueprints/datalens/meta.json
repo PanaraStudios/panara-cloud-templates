@@ -2,7 +2,7 @@
   "id": "datalens",
   "name": "DataLens",
   "version": "1.23.0",
-  "description": "A modern, scalable business intelligence and data visualization system.",
+  "description": "DataLens is a business intelligence and data visualisation system for building charts and dashboards.",
   "logo": "datalens.svg",
   "links": {
     "github": "https://github.com/datalens-tech/datalens",
@@ -10,9 +10,6 @@
     "docs": "https://datalens.tech/docs/"
   },
   "tags": [
-    "analytics",
-    "self-hosted",
-    "bi",
-    "monitoring"
+    "analytics"
   ]
 }

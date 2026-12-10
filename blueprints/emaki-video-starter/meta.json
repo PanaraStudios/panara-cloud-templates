@@ -1,8 +1,8 @@
 {
   "id": "emaki-video-starter",
-  "name": "Seedance 2.5 Video Generator",
+  "name": "Seedance Video Generator",
   "version": "1.0.0",
-  "description": "One-page text-to-video and image-to-video web app on the Seedance 2.5 API from emaki. Set EMAKI_API_KEY; an access password is generated so only people you share it with can spend your credits.",
+  "description": "A one-page text-to-video and image-to-video app that uses the Seedance API from emaki; it needs an emaki API key.",
   "logo": "emaki-video-starter.png",
   "links": {
     "github": "https://github.com/hanshs474/emaki-video-starter",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "ai",
-    "video-generation",
-    "text-to-video"
+    "video"
   ]
 }

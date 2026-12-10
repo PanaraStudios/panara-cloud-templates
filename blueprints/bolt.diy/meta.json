@@ -1,8 +1,8 @@
 {
   "id": "bolt.diy",
   "name": "bolt.diy",
-  "version": "latest",
-  "description": "Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
+  "version": "1.0.3",
+  "description": "bolt.diy lets you prompt, run, edit and deploy full-stack web apps using the LLM of your choice.",
   "logo": "logo.jpg",
   "links": {
     "github": "https://github.com/stackblitz-labs/bolt.diy",
@@ -10,11 +10,6 @@
     "docs": "https://stackblitz-labs.github.io/bolt.diy/"
   },
   "tags": [
-    "ai",
-    "self-hosted",
-    "development",
-    "chatbot",
-    "ide",
-    "llm"
+    "ai"
   ]
 }

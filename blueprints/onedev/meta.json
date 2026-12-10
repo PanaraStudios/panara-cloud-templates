@@ -2,7 +2,7 @@
   "id": "onedev",
   "name": "OneDev",
   "version": "11.6.6",
-  "description": "Git server with CI/CD, kanban, and packages. Seamless integration. Unparalleled experience.",
+  "description": "OneDev is a Git server with CI/CD, kanban boards and package registries.",
   "logo": "onedev.png",
   "links": {
     "github": "https://github.com/theonedev/onedev/",
@@ -10,7 +10,7 @@
     "docs": "https://docs.onedev.io/"
   },
   "tags": [
-    "self-hosted",
-    "development"
+    "developer-tools",
+    "git"
   ]
 }

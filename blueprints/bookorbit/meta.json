@@ -1,8 +1,8 @@
 {
   "id": "bookorbit",
   "name": "BookOrbit",
-  "version": "3.8.0",
-  "description": "BookOrbit is a self-hosted reading space to organize, track, and read your personal book library, with OPDS feeds and KOReader and Kobo sync.",
+  "version": "3.12.0",
+  "description": "BookOrbit is a reading space to organise, track and read your book library, with OPDS feeds and KOReader and Kobo sync.",
   "logo": "bookorbit.png",
   "links": {
     "github": "https://github.com/bookorbit/bookorbit",
@@ -10,10 +10,7 @@
     "docs": "https://bookorbit.app/installation"
   },
   "tags": [
-    "books",
-    "reading",
-    "library",
-    "ebooks",
-    "opds"
+    "media",
+    "books"
   ]
 }

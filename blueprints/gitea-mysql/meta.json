@@ -2,7 +2,7 @@
   "id": "gitea-mysql",
   "name": "Gitea (MySQL)",
   "version": "1.24.4",
-  "description": "Gitea bundled with MySQL 8.",
+  "description": "Gitea is a lightweight Git service for hosting repositories, with issues, pull requests and packages; this template uses MySQL.",
   "logo": "gitea.png",
   "links": {
     "github": "https://github.com/go-gitea/gitea",
@@ -10,10 +10,7 @@
     "docs": "https://docs.gitea.com/"
   },
   "tags": [
-    "git",
-    "scm",
-    "mysql",
     "developer-tools",
-    "self-hosted"
+    "git"
   ]
 }

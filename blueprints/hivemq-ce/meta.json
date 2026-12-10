@@ -1,13 +1,15 @@
 {
-	"id": "hivemq-ce",
-	"name": "HiveMQ Community Edition",
-	"version": "2026.5",
-	"description": "Open-source MQTT 3.x and MQTT 5 broker with persistent sessions, WebSocket transport, and file-based client authentication.",
-	"logo": "hivemq-ce.svg",
-	"links": {
-		"github": "https://github.com/hivemq/hivemq-community-edition",
-		"website": "https://www.hivemq.com/",
-		"docs": "https://github.com/hivemq/hivemq-community-edition/wiki"
-	},
-	"tags": ["broker", "iot", "mqtt"]
+  "id": "hivemq-ce",
+  "name": "HiveMQ Community Edition",
+  "version": "2026.5",
+  "description": "HiveMQ Community Edition is an MQTT 3 and MQTT 5 broker with persistent sessions and WebSocket transport.",
+  "logo": "hivemq-ce.svg",
+  "links": {
+    "github": "https://github.com/hivemq/hivemq-community-edition",
+    "website": "https://www.hivemq.com/",
+    "docs": "https://github.com/hivemq/hivemq-community-edition/wiki"
+  },
+  "tags": [
+    "home-automation"
+  ]
 }

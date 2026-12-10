@@ -2,7 +2,7 @@
   "id": "baserow",
   "name": "Baserow",
   "version": "1.25.2",
-  "description": "Baserow is an open source database management tool that allows you to create and manage databases.",
+  "description": "Baserow is a no-code database tool for building databases and apps in a spreadsheet-like interface.",
   "logo": "baserow.webp",
   "links": {
     "github": "https://github.com/Baserow/baserow",
@@ -10,6 +10,7 @@
     "docs": "https://baserow.io/docs/index"
   },
   "tags": [
-    "database"
+    "productivity",
+    "low-code"
   ]
 }

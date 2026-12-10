@@ -1,8 +1,8 @@
 {
   "id": "jenkins",
-  "name": "jenkins",
+  "name": "Jenkins",
   "version": "latest",
-  "description": "Jenkins is an open-source automation server for building CI/CD pipelines. Self-host it on your own server with Panara Cloud, which deploys Jenkins as a Docker Compose service in a few clicks.",
+  "description": "Jenkins is an automation server for building, testing and deploying software with CI/CD pipelines.",
   "logo": "jenkins.svg",
   "links": {
     "github": "https://github.com/jenkinsci/jenkins",
@@ -10,11 +10,7 @@
     "docs": "https://www.jenkins.io/doc/"
   },
   "tags": [
-    "ci-cd",
-    "devops",
-    "automation",
-    "pipelines",
-    "open-source"
+    "developer-tools"
   ],
   "seoTitle": "Jenkins Docker Compose Setup",
   "seoDescription": "Automation server for CI/CD pipelines. Deploy Jenkins with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

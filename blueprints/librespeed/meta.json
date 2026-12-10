@@ -1,8 +1,8 @@
 {
   "id": "librespeed",
   "name": "LibreSpeed",
-  "version": "latest",
-  "description": "LibreSpeed is a lightweight, self-hosted HTML5 speed test for measuring download, upload, ping, and jitter in modern browsers.",
+  "version": "6.3.2",
+  "description": "LibreSpeed is a lightweight HTML5 speed test for download, upload, ping and jitter.",
   "logo": "librespeed.svg",
   "links": {
     "github": "https://github.com/librespeed/speedtest",
@@ -10,9 +10,6 @@
     "docs": "https://docs.linuxserver.io/images/docker-librespeed/"
   },
   "tags": [
-    "speedtest",
-    "networking",
-    "monitoring",
-    "self-hosted"
+    "networking"
   ]
 }

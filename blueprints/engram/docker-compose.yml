@@ -15,7 +15,7 @@ services:
       retries: 10
 
   engram:
-    image: ghcr.io/gentleman-programming/engram:1.16.3
+    image: ghcr.io/gentleman-programming/engram:3.7.2
     restart: unless-stopped
     depends_on:
       postgres:

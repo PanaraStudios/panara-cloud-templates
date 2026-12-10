@@ -1,8 +1,8 @@
 {
   "id": "java",
-  "name": "Java Runtime (Multi-Version)",
+  "name": "Java Runtime",
   "version": "8-21",
-  "description": "Configurable Java runtime environment supporting versions 8, 11, 16, 17, and 21. Perfect for Minecraft servers, Spring Boot apps, and custom Java applications.",
+  "description": "A configurable Java runtime container (Java 8, 11, 16, 17 or 21) for running Java apps or game servers such as Minecraft.",
   "logo": "java.png",
   "links": {
     "github": "https://github.com/pterodactyl/yolks",
@@ -10,9 +10,6 @@
     "docs": "https://docs.oracle.com/en/java/"
   },
   "tags": [
-    "java",
-    "minecraft",
-    "runtime",
-    "pterodactyl"
+    "developer-tools"
   ]
 }

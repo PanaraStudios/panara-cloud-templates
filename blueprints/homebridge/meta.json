@@ -2,7 +2,7 @@
   "id": "homebridge",
   "name": "Homebridge",
   "version": "latest",
-  "description": "Homebridge is a tool that brings Apple HomeKit support to smart home devices that don't support it natively. Self-host it on your own server with Panara Cloud, which deploys Homebridge as a Docker Compose service in a few clicks.",
+  "description": "Homebridge adds Apple HomeKit support to smart home devices that lack it.",
   "logo": "homebridge.svg",
   "links": {
     "github": "https://github.com/homebridge/homebridge",
@@ -10,11 +10,7 @@
     "docs": "https://github.com/homebridge/homebridge/wiki"
   },
   "tags": [
-    "iot",
-    "homekit",
-    "internet-of-things",
-    "self-hosted",
-    "server"
+    "home-automation"
   ],
   "seoTitle": "Homebridge Docker Compose Setup",
   "seoDescription": "Brings HomeKit support to smart home devices. Deploy Homebridge with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

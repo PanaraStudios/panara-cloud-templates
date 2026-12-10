@@ -2,7 +2,7 @@
   "id": "rybbit",
   "name": "Rybbit",
   "version": "v2.7.0",
-  "description": "Open-source and privacy-friendly alternative to Google Analytics that is 10x more intuitive",
+  "description": "Rybbit is a privacy-friendly web and product analytics tool.",
   "logo": "rybbit.png",
   "links": {
     "github": "https://github.com/rybbit-io/rybbit",

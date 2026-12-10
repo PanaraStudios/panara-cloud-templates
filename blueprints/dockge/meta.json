@@ -2,7 +2,7 @@
   "id": "dockge",
   "name": "Dockge",
   "version": "1",
-  "description": "Dockge is a web interface for managing Docker Compose stacks. Self-host it on your own server with Panara Cloud, which deploys Dockge as a Docker Compose service in a few clicks.",
+  "description": "Dockge is a web interface for managing Docker Compose stacks.",
   "logo": "dockge.svg",
   "links": {
     "github": "https://github.com/louislam/dockge",
@@ -10,9 +10,7 @@
     "docs": "https://github.com/louislam/dockge"
   },
   "tags": [
-    "docker",
-    "compose",
-    "management"
+    "infrastructure"
   ],
   "seoTitle": "Dockge Docker Compose Setup",
   "seoDescription": "Web UI for managing Docker Compose stacks. Deploy Dockge with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

@@ -2,7 +2,7 @@
   "id": "flowise",
   "name": "Flowise",
   "version": "3.1.3",
-  "description": "Flowise is an open-source UI visual tool to build and run LLM-powered applications.",
+  "description": "Flowise is a visual builder for LLM apps, agents and chat flows.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/FlowiseAI/Flowise",
@@ -12,7 +12,6 @@
   "tags": [
     "ai",
     "llm",
-    "workflow",
-    "automation"
+    "agents"
   ]
 }

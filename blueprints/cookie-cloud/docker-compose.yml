@@ -1,6 +1,6 @@
 services:
   cookiecloud:
-    image: easychen/cookiecloud:latest
+    image: easychen/cookiecloud:2026.11.13
     restart: unless-stopped
     expose:
       - 8088

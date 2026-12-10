@@ -1,8 +1,8 @@
 {
   "id": "nodelink",
   "name": "NodeLink",
-  "version": "3.8.0",
-  "description": "NodeLink is a lightweight Lavalink-compatible audio server built in Node.js for Discord music bots and real-time audio systems.",
+  "version": "3.9.0",
+  "description": "NodeLink is a Lavalink-compatible audio server written in Node.js for Discord music bots.",
   "logo": "nodelink.svg",
   "links": {
     "github": "https://github.com/PerformanC/NodeLink",
@@ -10,9 +10,7 @@
     "docs": "https://nodelink.js.org/docs/advanced/docker"
   },
   "tags": [
-    "audio",
-    "discord",
-    "lavalink",
+    "communication",
     "music"
   ]
 }

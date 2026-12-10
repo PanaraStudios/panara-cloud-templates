@@ -1,8 +1,8 @@
 {
   "id": "appflowy",
-  "name": "App Flowy",
+  "name": "AppFlowy",
   "version": "0.9.3",
-  "description": "AppFlowy is a workspace app for notes, docs, and projects, and an open-source alternative to Notion. Self-host it on your own server with Panara Cloud, which deploys AppFlowy as a Docker Compose service in a few clicks.",
+  "description": "AppFlowy is a workspace for notes, documents, wikis and project boards.",
   "links": {
     "github": "https://github.com/AppFlowy-IO/AppFlowy",
     "website": "https://appflowy.io/",
@@ -11,10 +11,8 @@
   "logo": "appflowy.png",
   "tags": [
     "productivity",
-    "self-hosted",
     "notes",
-    "knowledge-base",
-    "notion-alternative"
+    "tasks"
   ],
   "seoTitle": "Self-Host AppFlowy in minutes",
   "seoDescription": "Workspace app, an alternative to Notion. Self-host AppFlowy on Panara Cloud in minutes – no manual setup needed."

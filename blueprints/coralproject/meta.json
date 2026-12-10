@@ -2,7 +2,7 @@
   "id": "coralproject",
   "name": "Coral",
   "version": "9.7.0",
-  "description": "Coral is a revolutionary commenting platform designed to enhance website interactions. It features smart technology for meaningful discussions, journalist identification, moderation tools with AI support, and complete data control without ads or trackers. Used by major news sites worldwide.",
+  "description": "Coral is a commenting platform for news websites, with moderation tools and community features.",
   "links": {
     "website": "https://coralproject.net/",
     "docs": "https://docs.coralproject.net/",
@@ -10,8 +10,6 @@
   },
   "logo": "logo.png",
   "tags": [
-    "communication",
-    "community",
-    "privacy"
+    "cms"
   ]
 }

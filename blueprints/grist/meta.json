@@ -1,8 +1,8 @@
 {
   "id": "grist",
   "name": "Grist",
-  "version": "latest",
-  "description": "Grist is an open-source spreadsheet and database alternative that combines the flexibility of spreadsheets with the power of databases.",
+  "version": "0.7.7",
+  "description": "Grist is a spreadsheet with relational database features, formulas in Python and custom views.",
   "logo": "grist.png",
   "links": {
     "github": "https://github.com/gristlabs/grist-core",
@@ -10,10 +10,7 @@
     "docs": "https://support.getgrist.com/self-managed/"
   },
   "tags": [
-    "spreadsheet",
-    "database",
     "productivity",
-    "self-hosted",
-    "data-management"
+    "low-code"
   ]
 }

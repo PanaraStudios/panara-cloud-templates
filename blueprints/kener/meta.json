@@ -1,8 +1,8 @@
 {
   "id": "kener",
   "name": "Kener",
-  "version": "4.1.1",
-  "description": "Kener is an open-source status page system for monitoring and alerting. It provides a modern interface for tracking service uptime and sending notifications.",
+  "version": "4.2.2",
+  "description": "Kener is a status page system that monitors service uptime and sends notifications.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/rajnandan1/kener",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "status-page",
-    "alerting",
-    "self-hosted"
+    "uptime"
   ]
 }

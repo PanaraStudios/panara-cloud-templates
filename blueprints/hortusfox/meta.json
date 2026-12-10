@@ -1,8 +1,8 @@
 {
   "id": "hortusfox",
   "name": "HortusFox",
-  "version": "5.0",
-  "description": "HortusFox is an open source task and photo management app, designed for photographers and creatives to manage projects, tasks, and images effectively.",
+  "version": "6.4",
+  "description": "HortusFox is a collaborative plant management app for tracking your indoor and outdoor plants, their care, tasks and photos.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/danielbrendel/hortusfox-web",
@@ -11,10 +11,6 @@
     "discord": "https://discord.gg/kc6xGmjzVS"
   },
   "tags": [
-    "productivity",
-    "photo",
-    "task-management",
-    "php",
-    "mariadb"
+    "productivity"
   ]
 }

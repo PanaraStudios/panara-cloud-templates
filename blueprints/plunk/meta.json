@@ -1,8 +1,8 @@
 {
   "id": "plunk",
   "name": "Plunk",
-  "version": "latest",
-  "description": "Plunk is the open-source, affordable email platform that brings together marketing, transactional and broadcast emails into one single, complete solution",
+  "version": "0.19.0",
+  "description": "Plunk is an email platform for transactional, marketing and broadcast emails.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/useplunk/plunk",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "email",
-    "newsletter",
-    "mailing-list",
-    "marketing"
+    "newsletter"
   ]
 }

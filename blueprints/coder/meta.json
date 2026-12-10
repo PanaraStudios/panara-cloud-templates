@@ -2,7 +2,7 @@
   "id": "coder",
   "name": "Coder",
   "version": "2.15.3",
-  "description": "Coder is an open-source cloud development environment (CDE) that you host in your cloud or on-premises.",
+  "description": "Coder provisions cloud development environments on your own infrastructure.",
   "logo": "coder.svg",
   "links": {
     "github": "https://github.com/coder/coder",
@@ -10,8 +10,6 @@
     "docs": "https://coder.com/docs"
   },
   "tags": [
-    "self-hosted",
-    "open-source",
-    "builder"
+    "developer-tools"
   ]
 }

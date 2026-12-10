@@ -1,6 +1,6 @@
 services:
   crawlab-worker:
-    image: crawlabteam/crawlab:latest
+    image: crawlabteam/crawlab:0.6.4
     restart: unless-stopped
     environment:
       - CRAWLAB_NODE_MASTER=N

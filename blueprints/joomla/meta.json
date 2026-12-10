@@ -2,7 +2,7 @@
   "id": "joomla",
   "name": "Joomla",
   "version": "6.1.0-apache",
-  "description": "Joomla is a flexible open-source content management system for building websites, portals, and online applications.",
+  "description": "Joomla is a content management system for building websites and online applications.",
   "logo": "joomla.svg",
   "links": {
     "github": "https://github.com/joomla/joomla-cms",
@@ -10,9 +10,6 @@
     "docs": "https://manual.joomla.org/"
   },
   "tags": [
-    "cms",
-    "website",
-    "php",
-    "mariadb"
+    "cms"
   ]
 }

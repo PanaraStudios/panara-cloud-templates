@@ -1,6 +1,6 @@
 services:
   backend:
-    image: ghcr.io/leonmuscoden/letterfeed-backend:latest
+    image: ghcr.io/leonmuscoden/letterfeed-backend:0.5.3
     restart: unless-stopped
     environment:
       LETTERFEED_APP_BASE_URL: ${LETTERFEED_APP_BASE_URL}
@@ -21,7 +21,7 @@ services:
       - letterfeed_data:/data
 
   frontend:
-    image: ghcr.io/leonmuscoden/letterfeed-frontend:latest
+    image: ghcr.io/leonmuscoden/letterfeed-frontend:0.5.3
     restart: unless-stopped
     environment:
       LETTERFEED_APP_BASE_URL: ${LETTERFEED_APP_BASE_URL}

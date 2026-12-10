@@ -1,8 +1,8 @@
 {
   "id": "paymenter",
   "name": "Paymenter",
-  "version": "latest",
-  "description": "Paymenter is a modern billing and payment management system for hosting providers, with automation, invoicing, and client management features.",
+  "version": "1.6.1",
+  "description": "Paymenter is a billing and client management system for hosting providers, with invoicing and service automation.",
   "logo": "paymenter.png",
   "links": {
     "github": "https://github.com/Paymenter/Paymenter",
@@ -10,12 +10,7 @@
     "docs": "https://paymenter.org/docs/getting-started/introduction"
   },
   "tags": [
-    "billing",
-    "payment",
-    "hosting",
-    "invoicing",
     "business",
-    "automation",
-    "client-management"
+    "accounting"
   ]
 }

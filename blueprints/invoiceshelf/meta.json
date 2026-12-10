@@ -2,7 +2,7 @@
   "id": "invoiceshelf",
   "name": "InvoiceShelf",
   "version": "latest",
-  "description": "InvoiceShelf is a self-hosted open source invoicing system for freelancers and small businesses.",
+  "description": "InvoiceShelf is invoicing software for freelancers and small businesses, with estimates, payments and expenses.",
   "logo": "invoiceshelf.png",
   "links": {
     "github": "https://github.com/InvoiceShelf/invoiceshelf",
@@ -10,8 +10,7 @@
     "docs": "https://github.com/InvoiceShelf/invoiceshelf#readme"
   },
   "tags": [
-    "invoice",
-    "business",
-    "finance"
+    "finance",
+    "accounting"
   ]
 }

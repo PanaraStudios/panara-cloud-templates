@@ -1,8 +1,8 @@
 {
   "id": "signoz",
   "name": "SigNoz",
-  "version": "v0.97.1",
-  "description": "SigNoz is an open-source Datadog or New Relic alternative. Get APM, logs,traces, metrics, exceptions, & alerts in a single tool.",
+  "version": "v0.153.0",
+  "description": "SigNoz is an observability platform for application traces, metrics, logs and alerts, built on OpenTelemetry.",
   "logo": "signoz.svg",
   "links": {
     "github": "https://github.com/SigNoz/signoz",
@@ -11,11 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "observability",
-    "metrics",
-    "traces",
-    "logs",
-    "opentelemetry",
-    "apm"
+    "logs"
   ]
 }

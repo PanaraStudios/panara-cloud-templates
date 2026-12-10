@@ -1,8 +1,8 @@
 {
   "id": "lubelogger",
   "name": "LubeLogger",
-  "version": "v1.6.5",
-  "description": "LubeLogger is a self-hosted vehicle maintenance and fuel mileage tracker for managing service records, reminders, fuel logs, and vehicle expenses.",
+  "version": "v1.7.5",
+  "description": "LubeLogger tracks vehicle maintenance, fuel mileage, service records and expenses.",
   "logo": "lubelogger.png",
   "links": {
     "github": "https://github.com/hargata/lubelog",
@@ -10,9 +10,6 @@
     "docs": "https://docs.lubelogger.com/"
   },
   "tags": [
-    "vehicle",
-    "maintenance",
-    "fleet",
-    "self-hosted"
+    "productivity"
   ]
 }

@@ -1,6 +1,6 @@
 services:
   argilla-web:
-    image: argilla/argilla-server:latest
+    image: argilla/argilla-server:v2.8.0
     restart: unless-stopped
     expose:
       - 6900
@@ -21,7 +21,7 @@ services:
       - argilla-redis
 
   argilla-worker:
-    image: argilla/argilla-server:latest
+    image: argilla/argilla-server:v2.8.0
     restart: unless-stopped
     environment:
       - BACKGROUND_NUM_WORKERS=2
@@ -38,7 +38,7 @@ services:
       - argilla-redis
 
   argilla-elasticsearch:
-    image: docker.elastic.co/elasticsearch/elasticsearch:8.12.2
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.19.26
     restart: unless-stopped
     environment:
       - node.name=elasticsearch

@@ -1,17 +1,16 @@
 {
   "id": "checkcle",
   "name": "Checkcle",
-  "version": "latest",
-  "description": "Checkcle is a security and compliance tool by Operacle, providing insights into system configuration and runtime checks.",
+  "version": "1.6.0",
+  "description": "Checkcle is a monitoring platform for uptime, servers and SSL certificates, with status pages and alerts.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/Operacle/checkcle",
-    "website": "https://operacle.com/",
-    "docs": "https://github.com/Operacle/checkcle#readme"
+    "website": "https://docs.checkcle.io/",
+    "docs": "https://docs.checkcle.io/"
   },
   "tags": [
-    "security",
-    "compliance",
-    "monitoring"
+    "monitoring",
+    "uptime"
   ]
 }

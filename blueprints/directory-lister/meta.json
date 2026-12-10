@@ -1,8 +1,8 @@
 {
   "id": "directory-lister",
   "name": "Directory Lister",
-  "version": "latest",
-  "description": "Directory Lister is a simple PHP application that lists the contents of any web-accessible directory and allows navigation there within.",
+  "version": "5.8.3",
+  "description": "Directory Lister is a PHP app that shows the contents of a web directory and lets you browse and download files.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/DirectoryLister/DirectoryLister",
@@ -10,8 +10,6 @@
     "docs": "https://docs.directorylister.com/"
   },
   "tags": [
-    "file-manager",
-    "directory-listing",
-    "php"
+    "file-storage"
   ]
 }

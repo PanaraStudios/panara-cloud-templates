@@ -1,6 +1,6 @@
 services:
   portabase:
-    image: portabase/portabase:latest
+    image: portabase/portabase:1.37.1
     restart: unless-stopped
     environment:
       - PROJECT_URL=${PROJECT_URL}

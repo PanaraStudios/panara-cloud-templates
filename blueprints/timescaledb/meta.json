@@ -2,7 +2,7 @@
   "id": "timescaledb",
   "name": "TimescaleDB",
   "version": "2.26.4-pg17",
-  "description": "TimescaleDB is an open-source time-series database packaged as a PostgreSQL extension, optimized for fast ingest and real-time analytics with standard SQL.",
+  "description": "TimescaleDB is a PostgreSQL extension for time series data, with fast ingest and real-time analytics in SQL.",
   "logo": "timescaledb.svg",
   "links": {
     "github": "https://github.com/timescale/timescaledb",
@@ -10,10 +10,6 @@
     "docs": "https://docs.timescale.com/"
   },
   "tags": [
-    "database",
-    "postgresql",
-    "time-series",
-    "analytics",
-    "sql"
+    "database"
   ]
 }

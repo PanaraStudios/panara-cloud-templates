@@ -15,7 +15,7 @@ services:
       - postgres-data:/var/lib/postgresql/data
 
   paperclip:
-    image: ghcr.io/paperclipai/paperclip:latest
+    image: ghcr.io/paperclipai/paperclip:2026.1207.0
     restart: unless-stopped
     depends_on:
       postgres:

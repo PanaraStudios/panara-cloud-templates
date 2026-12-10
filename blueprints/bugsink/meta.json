@@ -2,7 +2,7 @@
   "id": "bugsink",
   "name": "Bugsink",
   "version": "latest",
-  "description": "Bugsink is a self-hosted Error Tracker. Built to self-host; Sentry-SDK compatible; Scalable and reliable",
+  "description": "Bugsink is an error tracker compatible with the Sentry SDKs.",
   "logo": "bugsink.png",
   "links": {
     "github": "https://github.com/bugsink/bugsink/",
@@ -10,8 +10,6 @@
     "docs": "https://www.bugsink.com/docs/"
   },
   "tags": [
-    "hosting",
-    "self-hosted",
-    "development"
+    "monitoring"
   ]
 }

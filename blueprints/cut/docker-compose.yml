@@ -1,6 +1,6 @@
 services:
   cut:
-    image: ghcr.io/mendylanda/cut:latest
+    image: ghcr.io/mendylanda/cut:0.1.0
     restart: unless-stopped
     depends_on:
       redis:

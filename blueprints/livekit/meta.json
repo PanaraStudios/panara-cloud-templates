@@ -1,8 +1,8 @@
 {
   "id": "livekit",
-  "name": "Livekit",
+  "name": "LiveKit",
   "version": "v1.9.0",
-  "description": "LiveKit is an open source platform for developers building realtime media applications.",
+  "description": "LiveKit is a WebRTC server for building real-time audio and video applications.",
   "logo": "livekit.svg",
   "links": {
     "github": "https://github.com/livekit/livekit",
@@ -10,10 +10,7 @@
     "docs": "https://docs.livekit.io/"
   },
   "tags": [
-    "video",
-    "audio",
-    "real-time",
-    "streaming",
-    "webrtc"
+    "communication",
+    "video-calls"
   ]
 }

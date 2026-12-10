@@ -2,7 +2,7 @@
   "id": "streamflow",
   "name": "StreamFlow",
   "version": "2.1",
-  "description": "StreamFlow is a multi-platform live streaming web application that enables simultaneous RTMP streaming to YouTube, Facebook, and other platforms with video gallery, scheduled streaming, and real-time monitoring.",
+  "description": "StreamFlow is a live streaming web app that streams over RTMP to YouTube, Facebook and other platforms at once, with a video gallery and scheduled streams.",
   "logo": "streamflow.png",
   "links": {
     "github": "https://github.com/bangtutorial/streamflow",
@@ -10,10 +10,7 @@
     "docs": "https://github.com/bangtutorial/streamflow#readme"
   },
   "tags": [
-    "streaming",
-    "rtmp",
-    "video",
-    "live-streaming",
-    "media"
+    "media",
+    "video"
   ]
 }

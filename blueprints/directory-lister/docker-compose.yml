@@ -1,6 +1,6 @@
 services:
   directory-lister:
-    image: directorylister/directorylister:latest
+    image: directorylister/directorylister:5.8.3
     restart: unless-stopped
     expose:
       - 80

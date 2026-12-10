@@ -1,8 +1,8 @@
 {
   "id": "elastic-search",
   "name": "Elasticsearch",
-  "version": "9.5.3",
-  "description": "Elasticsearch is an open-source search and analytics engine, used for full-text search and analytics on structured data such as text, web pages, images, and videos.",
+  "version": "9.6.0",
+  "description": "Elasticsearch is a search and analytics engine; this template runs it with Kibana.",
   "logo": "elasticsearch.svg",
   "links": {
     "github": "https://github.com/elastic/elasticsearch",
@@ -10,7 +10,6 @@
     "docs": "https://www.elastic.co/docs/solutions/search"
   },
   "tags": [
-    "search",
-    "analytics"
+    "database"
   ]
 }

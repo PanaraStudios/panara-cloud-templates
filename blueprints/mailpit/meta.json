@@ -1,8 +1,8 @@
 {
   "id": "mailpit",
   "name": "Mailpit",
-  "version": "v1.22.3",
-  "description": "Mailpit is a tiny, self-contained, and secure email & SMTP testing tool with API for developers.",
+  "version": "v1.34.1",
+  "description": "Mailpit is an email and SMTP testing tool for developers, with a web UI and an API.",
   "logo": "mailpit.svg",
   "links": {
     "github": "https://github.com/axllent/mailpit",
@@ -10,7 +10,6 @@
     "docs": "https://mailpit.axllent.org/docs/"
   },
   "tags": [
-    "email",
-    "smtp"
+    "email"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "rustdesk",
   "name": "RustDesk",
-  "version": "latest",
-  "description": "RustDesk is a remote desktop tool and an open-source alternative to TeamViewer. Self-host it on your own server with Panara Cloud, which deploys RustDesk as a Docker Compose service in a few clicks.",
+  "version": "1.1.16",
+  "description": "RustDesk is a remote desktop tool; this template runs its ID and relay servers.",
   "logo": "rustdesk.png",
   "links": {
     "github": "https://github.com/rustdesk/rustdesk-server",
@@ -10,9 +10,7 @@
     "docs": "https://rustdesk.com/docs/"
   },
   "tags": [
-    "remote-desktop",
-    "self-hosted",
-    "productivity"
+    "utilities"
   ],
   "seoTitle": "RustDesk Docker Compose Setup",
   "seoDescription": "Open source remote desktop, an alternative to TeamViewer. Deploy RustDesk with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

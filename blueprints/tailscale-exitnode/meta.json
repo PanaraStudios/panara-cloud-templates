@@ -1,8 +1,8 @@
 {
   "id": "tailscale-exitnode",
-  "name": "Tailscale Exit nodes",
+  "name": "Tailscale Exit Node",
   "version": "1.0.0",
-  "description": "Tailscale ExitNode is a feature that lets you route your internet traffic through a specific device in your Tailscale network.",
+  "description": "Runs a Tailscale node that other devices in your tailnet can use as an exit node for their internet traffic.",
   "logo": "tailscale-exitnode.svg",
   "links": {
     "github": "https://github.com/tailscale-dev/docker-guide-code-examples",
@@ -10,6 +10,6 @@
     "docs": "https://tailscale.com/kb/1408/quick-guide-exit-nodes"
   },
   "tags": [
-    "network"
+    "networking"
   ]
 }

@@ -1,6 +1,6 @@
 services:
   leantime:
-    image: leantime/leantime:latest
+    image: leantime/leantime:3.17.0
     restart: unless-stopped
     expose:
       - 8080

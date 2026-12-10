@@ -1,8 +1,8 @@
 {
   "id": "memos",
   "name": "Memos",
-  "version": "latest",
-  "description": "Memos is a self-hosted, open-source note-taking application that allows you to create, organize, and share notes with ease. It provides a simple and effective solution for managing your notes from anywhere.",
+  "version": "26.11.3",
+  "description": "Memos is a lightweight note-taking app for quickly capturing and sharing short notes.",
   "logo": "memos.png",
   "links": {
     "github": "https://github.com/usememos/memos",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "productivity",
-    "notes",
-    "bookmarks"
+    "notes"
   ]
 }

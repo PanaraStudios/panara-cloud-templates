@@ -2,17 +2,14 @@
   "id": "snapp",
   "name": "Snapp",
   "version": "0.9-rc-020",
-  "description": "Snapp is a self-hosted screenshot sharing service with user management and authentication.",
+  "description": "Snapp is a URL shortener with user management, link statistics and authentication.",
   "logo": "logo.png",
   "links": {
-    "github": "https://github.com/UraniaDev/snapp",
-    "website": "https://github.com/UraniaDev/snapp",
-    "docs": "https://github.com/UraniaDev/snapp"
+    "github": "https://github.com/urania-dev/snapp",
+    "website": "https://github.com/urania-dev/snapp",
+    "docs": "https://github.com/urania-dev/snapp#readme"
   },
   "tags": [
-    "screenshot",
-    "sharing",
-    "self-hosted",
-    "authentication"
+    "utilities"
   ]
 }

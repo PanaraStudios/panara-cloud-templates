@@ -2,7 +2,7 @@
   "id": "stalwart",
   "name": "Stalwart",
   "version": "latest",
-  "description": "Stalwart Mail Server is an open-source mail server solution with JMAP, IMAP4, POP3, and SMTP support and a wide range of modern features. It is written in Rust and designed to be secure, fast, robust and scalable.",
+  "description": "Stalwart is a mail server written in Rust with JMAP, IMAP4, POP3 and SMTP support.",
   "logo": "stalwart.svg",
   "links": {
     "github": "https://github.com/stalwartlabs/mail-server",
@@ -10,12 +10,6 @@
     "docs": "https://stalw.art/docs/"
   },
   "tags": [
-    "email",
-    "smtp",
-    "jmap",
-    "imap4",
-    "pop3",
-    "self-hosted",
-    "mail-server"
+    "email"
   ]
 }

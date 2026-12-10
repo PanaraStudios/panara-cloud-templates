@@ -1,8 +1,8 @@
 {
   "id": "qbittorrent",
   "name": "qBittorrent",
-  "version": "latest",
-  "description": "qBittorrent is an open-source BitTorrent client you can control from a web interface. Self-host it on your own server with Panara Cloud, which deploys qBittorrent as a Docker Compose service in a few clicks.",
+  "version": "5.3.1",
+  "description": "qBittorrent is a BitTorrent client controlled from a web interface.",
   "logo": "qbittorrent.svg",
   "links": {
     "github": "https://github.com/qbittorrent/qBittorrent",
@@ -10,9 +10,8 @@
     "docs": "https://github.com/qbittorrent/qBittorrent/wiki"
   },
   "tags": [
-    "torrent",
-    "download",
-    "file-sharing"
+    "media",
+    "downloaders"
   ],
   "seoTitle": "qBittorrent Docker Compose Setup",
   "seoDescription": "Open source BitTorrent client. Deploy qBittorrent with Docker Compose on Panara Cloud – check the container logs for your temporary admin password on first login.",

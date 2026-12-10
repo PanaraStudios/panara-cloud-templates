@@ -2,17 +2,16 @@
   "id": "wuzapi",
   "name": "WuzAPI",
   "version": "v1.0.0",
-  "description": "A RESTful API service for WhatsApp with multiple device support and concurrent sessions.",
+  "description": "WuzAPI is a REST API for WhatsApp with several devices and concurrent sessions.",
   "logo": "wuzapi.png",
   "links": {
     "github": "https://github.com/asternic/wuzapi",
-    "website": "https://www.wuzapi.app/",
+    "website": "https://github.com/asternic/wuzapi",
     "docs": "https://github.com/asternic/wuzapi/blob/main/README.md"
   },
   "tags": [
-    "api",
+    "communication",
     "whatsapp",
-    "messaging",
-    "automation"
+    "api"
   ]
 }

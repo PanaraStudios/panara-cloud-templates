@@ -1,8 +1,8 @@
 {
   "id": "soft-serve",
   "name": "Soft Serve",
-  "version": "v0.11.6",
-  "description": "Soft Serve is a self-hosted Git server with an SSH TUI, HTTP Git access, Git LFS support, and simple repository management.",
+  "version": "v0.12.4",
+  "description": "Soft Serve is a Git server with an SSH text interface, HTTP access and Git LFS support.",
   "logo": "soft-serve.svg",
   "links": {
     "github": "https://github.com/charmbracelet/soft-serve",
@@ -10,9 +10,7 @@
     "docs": "https://github.com/charmbracelet/soft-serve/blob/main/README.md"
   },
   "tags": [
-    "git",
-    "ssh",
     "developer-tools",
-    "self-hosted"
+    "git"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "markup",
   "name": "Markup",
-  "version": "main",
-  "description": "Markup is a fast, keyboard-first markdown workspace with live preview, graph view, whiteboards, mind maps, and PostgreSQL-powered cloud sync.",
+  "version": "1.2.0",
+  "description": "Markup is a keyboard-first Markdown workspace with live preview, graph view, whiteboards, mind maps and sync through PostgreSQL.",
   "logo": "markup.svg",
   "links": {
     "github": "https://github.com/pphilfre/markup",
@@ -10,9 +10,7 @@
     "docs": "https://docs.markup.freddiephilpot.dev/"
   },
   "tags": [
-    "markdown",
-    "notes",
-    "editor",
-    "self-hosted"
+    "productivity",
+    "notes"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "hedgedoc",
   "name": "HedgeDoc",
-  "version": "1.10.8",
-  "description": "HedgeDoc is a collaborative Markdown editor for teams that need real-time notes, documentation, and knowledge sharing.",
+  "version": "1.12.3",
+  "description": "HedgeDoc is a real-time collaborative Markdown editor for notes, documents and presentations.",
   "logo": "hedgedoc.svg",
   "links": {
     "github": "https://github.com/hedgedoc/hedgedoc",
@@ -10,10 +10,7 @@
     "docs": "https://docs.hedgedoc.org/"
   },
   "tags": [
-    "markdown",
-    "notes",
-    "documentation",
-    "collaboration",
-    "wiki"
+    "productivity",
+    "notes"
   ]
 }

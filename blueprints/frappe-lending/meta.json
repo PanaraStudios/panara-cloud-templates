@@ -2,7 +2,7 @@
   "id": "frappe-lending",
   "name": "Frappe Lending",
   "version": "latest",
-  "description": "A comprehensive loan management system built on Frappe Framework. 100% open source and customizable for managing loans, repayments, and lending operations.",
+  "description": "Frappe Lending is a loan management system for loans, repayments and lending operations, built on the Frappe Framework.",
   "logo": "frappe-lending.png",
   "links": {
     "github": "https://github.com/frappe/lending",
@@ -10,11 +10,6 @@
     "website": "https://frappe.io"
   },
   "tags": [
-    "lending",
-    "finance",
-    "loans",
-    "payments",
-    "accounting",
-    "self-hosted"
+    "finance"
   ]
 }

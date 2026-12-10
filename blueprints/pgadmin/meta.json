@@ -1,8 +1,8 @@
 {
   "id": "pgadmin",
   "name": "pgAdmin",
-  "version": "8.3",
-  "description": "pgAdmin is an administration and management tool for PostgreSQL databases. Self-host it on your own server with Panara Cloud, which deploys pgAdmin as a Docker Compose service in a few clicks.",
+  "version": "9.19.0",
+  "description": "pgAdmin is a web-based administration tool for PostgreSQL.",
   "links": {
     "github": "https://github.com/pgadmin-org/pgadmin4",
     "website": "https://www.pgadmin.org/",
@@ -10,9 +10,7 @@
   },
   "logo": "pgadmin.webp",
   "tags": [
-    "database",
-    "postgres",
-    "admin"
+    "database"
   ],
   "seoTitle": "pgAdmin Docker Compose Setup",
   "seoDescription": "Admin tool for PostgreSQL databases. Deploy pgAdmin with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

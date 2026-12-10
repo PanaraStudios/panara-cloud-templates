@@ -1,8 +1,8 @@
 {
   "id": "homarr",
   "name": "Homarr",
-  "version": "latest",
-  "description": "Homarr is a dashboard for organizing and accessing all your apps from one place. Self-host it on your own server with Panara Cloud, which deploys Homarr as a Docker Compose service in a few clicks.",
+  "version": "2.16.0",
+  "description": "Homarr is a dashboard for organising your apps and services, with integrations and widgets.",
   "logo": "homarr.png",
   "links": {
     "github": "https://github.com/homarr-labs/homarr",
@@ -10,8 +10,7 @@
     "website": "https://homarr.dev/"
   },
   "tags": [
-    "dashboard",
-    "monitoring"
+    "infrastructure"
   ],
   "seoTitle": "Homarr Docker Compose Setup",
   "seoDescription": "Dashboard for organizing self-hosted apps. Deploy Homarr with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

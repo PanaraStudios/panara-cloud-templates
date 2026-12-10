@@ -1,8 +1,8 @@
 {
   "id": "open-webui",
   "name": "Open WebUI",
-  "version": "v0.3.7",
-  "description": "Open WebUI is an OpenSource ChatGPT-style chat interface for running AI models. Self-host it on your own server with Panara Cloud, which deploys Open WebUI as a Docker Compose service in a few clicks.",
+  "version": "v0.14.0",
+  "description": "Open WebUI is a chat interface for local and hosted AI models, with Ollama and OpenAI-compatible APIs.",
   "logo": "open-webui.png",
   "links": {
     "github": "https://github.com/open-webui/open-webui",
@@ -10,7 +10,8 @@
     "docs": "https://docs.openwebui.com/"
   },
   "tags": [
-    "chat"
+    "ai",
+    "chatbot"
   ],
   "seoTitle": "Open WebUI Docker Compose Setup",
   "seoDescription": "Self-hosted ChatGPT-style AI chat interface. Deploy Open WebUI with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

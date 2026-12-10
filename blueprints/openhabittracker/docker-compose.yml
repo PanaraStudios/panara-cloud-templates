@@ -1,6 +1,6 @@
 services:
   openhabittracker:
-    image: jinjinov/openhabittracker:latest
+    image: jinjinov/openhabittracker:1.2.6
     expose:
       - '8080'
     environment:

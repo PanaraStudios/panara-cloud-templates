@@ -1,8 +1,8 @@
 {
   "id": "blinko",
   "name": "Blinko",
-  "version": "latest",
-  "description": "Blinko is a modern web application for managing and organizing your digital content and workflows.",
+  "version": "1.8.9",
+  "description": "Blinko is a note-taking app for quickly capturing short notes and ideas, with AI-assisted search.",
   "logo": "blinko.svg",
   "links": {
     "github": "https://github.com/blinkospace/blinko",
@@ -11,8 +11,6 @@
   },
   "tags": [
     "productivity",
-    "organization",
-    "workflow",
-    "nextjs"
+    "notes"
   ]
 }

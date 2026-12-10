@@ -1,8 +1,8 @@
 {
   "id": "duplicati",
   "name": "Duplicati",
-  "version": "2.3.0",
-  "description": "Duplicati is a free, open-source backup solution that offers zero-trust, fully encrypted backups for your data",
+  "version": "2.4.1",
+  "description": "Duplicati makes encrypted, incremental backups to cloud storage and remote servers on a schedule.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/duplicati/duplicati",
@@ -10,8 +10,7 @@
     "docs": "https://docs.duplicati.com/"
   },
   "tags": [
-    "backup",
-    "self-hosted",
-    "simple"
+    "file-storage",
+    "backup"
   ]
 }

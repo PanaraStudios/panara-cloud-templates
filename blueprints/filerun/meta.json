@@ -2,16 +2,15 @@
   "id": "filerun",
   "name": "FileRun",
   "version": "latest",
-  "description": "FileRun is a self-hosted file manager and file sharing platform.",
+  "description": "FileRun is a file manager and sharing platform with WebDAV and photo and media previews.",
   "logo": "filerun.svg",
   "links": {
     "website": "https://filerun.com/",
     "docs": "https://docs.filerun.com/docker",
-    "github": "https://github.com/filerun/docker"
+    "github": "https://github.com/filerun"
   },
   "tags": [
-    "file-manager",
-    "file-sharing",
-    "storage"
+    "file-storage",
+    "file-sharing"
   ]
 }

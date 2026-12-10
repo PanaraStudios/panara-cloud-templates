@@ -2,7 +2,7 @@
   "id": "discord-tickets",
   "name": "Discord Tickets",
   "version": "4.0.21",
-  "description": "An open-source Discord bot for creating and managing support ticket channels.",
+  "description": "Discord Tickets is a Discord bot for creating and managing support ticket channels.",
   "logo": "discord-tickets.png",
   "links": {
     "github": "https://github.com/discord-tickets/bot",
@@ -10,8 +10,7 @@
     "docs": "https://discordtickets.app/self-hosting/installation/docker/"
   },
   "tags": [
-    "discord",
-    "tickets",
+    "communication",
     "support"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "komari-monitor",
-  "name": "Komari Monitor",
-  "version": "latest",
-  "description": "A lightweight, self-hosted server monitoring tool for tracking server performance.",
+  "name": "Komari",
+  "version": "1.6.2",
+  "description": "Komari is a lightweight server monitoring tool with agents that report performance to a web dashboard.",
   "logo": "komari-monitor.ico",
   "links": {
     "github": "https://github.com/komari-monitor/komari",
@@ -11,6 +11,6 @@
   },
   "tags": [
     "monitoring",
-    "self-hosted"
+    "metrics"
   ]
 }

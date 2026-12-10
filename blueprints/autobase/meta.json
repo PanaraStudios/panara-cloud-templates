@@ -2,7 +2,7 @@
   "id": "autobase",
   "name": "Autobase",
   "version": "2.11.0",
-  "description": "Autobase for PostgreSQL® is an open-source alternative to cloud-managed databases (self-hosted DBaaS).",
+  "description": "Autobase is a console for deploying and managing highly available PostgreSQL clusters on your own servers.",
   "links": {
     "github": "https://github.com/vitabaks/autobase",
     "website": "https://autobase.tech/",
@@ -10,10 +10,6 @@
   },
   "logo": "autobase.svg",
   "tags": [
-    "database",
-    "postgres",
-    "automation",
-    "self-hosted",
-    "dbaas"
+    "database"
   ]
 }

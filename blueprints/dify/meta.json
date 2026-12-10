@@ -2,7 +2,7 @@
   "id": "dify",
   "name": "Dify",
   "version": "1.15.0",
-  "description": "Dify is an open-source LLM app development platform. Build AI workflows, RAG pipelines, agents and chatbots with a visual interface and publish them as APIs or web apps.",
+  "description": "Dify is an LLM app development platform for building AI workflows, RAG pipelines, agents and chatbots in a visual editor.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/langgenius/dify",
@@ -12,6 +12,6 @@
   "tags": [
     "ai",
     "llm",
-    "rag"
+    "agents"
   ]
 }

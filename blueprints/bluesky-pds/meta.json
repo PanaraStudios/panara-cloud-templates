@@ -2,7 +2,7 @@
   "id": "bluesky-pds",
   "name": "Bluesky PDS",
   "version": "0.4.182",
-  "description": "Bluesky PDS is a personal data server for Bluesky.",
+  "description": "A Bluesky Personal Data Server (PDS) hosts your own accounts and data on the AT Protocol network.",
   "logo": "bluesky-pds.svg",
   "links": {
     "github": "https://github.com/bluesky-social/pds",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/bluesky-social/pds"
   },
   "tags": [
-    "bluesky",
-    "pds",
-    "data",
-    "server"
+    "social"
   ]
 }

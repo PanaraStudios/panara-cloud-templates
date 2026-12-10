@@ -2,7 +2,7 @@
   "id": "glances",
   "name": "Glances",
   "version": "4.3.0.8",
-  "description": "Glances is a cross-platform system monitoring tool. Self-host it on your own server with Panara Cloud, which deploys Glances as a Docker Compose service in a few clicks.",
+  "description": "Glances is a system monitoring tool for CPU, memory, disks, network and processes, with a web interface.",
   "logo": "glances.svg",
   "links": {
     "github": "https://github.com/nicolargo/glances",
@@ -10,7 +10,8 @@
     "docs": "https://glances.readthedocs.io/"
   },
   "tags": [
-    "monitoring"
+    "monitoring",
+    "metrics"
   ],
   "seoTitle": "Glances Docker Compose Setup",
   "seoDescription": "Cross-platform system monitoring tool. Deploy Glances with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

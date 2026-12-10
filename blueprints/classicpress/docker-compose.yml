@@ -1,6 +1,6 @@
 services:
   classicpress:
-    image: classicpress/classicpress:php8.3-apache
+    image: classicpress/classicpress:php8.5-apache
     expose:
       - "80"
     environment:
@@ -14,7 +14,7 @@ services:
       - db
 
   db:
-    image: mariadb:10.6
+    image: mariadb:10.11
     environment:
       - MYSQL_DATABASE=wordpress
       - MYSQL_USER=wordpress

@@ -1,8 +1,8 @@
 {
   "id": "browserless",
   "name": "Browserless",
-  "version": "2.23.0",
-  "description": "Browserless allows remote clients to connect and execute headless work, all inside of docker. It supports the standard, unforked Puppeteer and Playwright libraries, as well offering REST-based APIs for common actions like data collection, PDF generation and more.",
+  "version": "2.65.1",
+  "description": "Browserless runs headless Chrome for Puppeteer and Playwright clients, with REST APIs for screenshots, PDFs and scraping.",
   "logo": "browserless.svg",
   "links": {
     "github": "https://github.com/browserless/browserless",
@@ -10,7 +10,6 @@
     "docs": "https://docs.browserless.io/"
   },
   "tags": [
-    "browser",
-    "automation"
+    "developer-tools"
   ]
 }

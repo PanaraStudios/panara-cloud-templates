@@ -1,8 +1,8 @@
 {
   "id": "kutt",
   "name": "Kutt",
-  "version": "latest",
-  "description": "Kutt is a modern URL shortener with support for custom domains. Create and edit links, view statistics, manage users, and more.",
+  "version": "3.2.6",
+  "description": "Kutt is a URL shortener with custom domains, link statistics and user management.",
   "logo": "kutt.png",
   "links": {
     "github": "https://github.com/thedevs-network/kutt",
@@ -10,7 +10,6 @@
     "docs": "https://github.com/thedevs-network/kutt#kuttit"
   },
   "tags": [
-    "link-shortener",
-    "link-sharing"
+    "utilities"
   ]
 }

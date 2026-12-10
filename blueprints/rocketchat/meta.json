@@ -1,8 +1,8 @@
 {
   "id": "rocketchat",
-  "name": "Rocketchat",
+  "name": "Rocket.Chat",
   "version": "6.9.2",
-  "description": "Rocket.Chat is a team communication platform and an open-source alternative to Slack. Self-host it on your own server with Panara Cloud, which deploys Rocket.Chat as a Docker Compose service in a few clicks.",
+  "description": "Rocket.Chat is a team communication platform with channels, direct messages, video calls and omnichannel support.",
   "logo": "rocketchat.png",
   "links": {
     "github": "https://github.com/RocketChat/Rocket.Chat",
@@ -10,6 +10,7 @@
     "docs": "https://rocket.chat/docs/"
   },
   "tags": [
+    "communication",
     "chat"
   ],
   "seoTitle": "Self-Host Rocket.Chat in minutes",

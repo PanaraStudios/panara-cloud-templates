@@ -1,8 +1,8 @@
 {
   "id": "n8n-runner-postgres-ollama",
-  "name": "n8n + Worker + Runner with Redis/Postgres and Ollama",
+  "name": "n8n with workers, runners and Ollama",
   "version": "latest",
-  "description": "n8n is an open source low-code platform for automating workflows and integrations with PostgreSQL database and Ollama AI model.",
+  "description": "n8n with a worker, a task runner, Redis, PostgreSQL and Ollama for local AI models.",
   "logo": "n8n.png",
   "links": {
     "github": "https://github.com/n8n-io/n8n",
@@ -10,11 +10,8 @@
     "docs": "https://docs.n8n.io/"
   },
   "tags": [
-    "ai",
     "automation",
-    "workflow",
     "low-code",
-    "postgres",
-    "ollama"
+    "llm"
   ]
 }

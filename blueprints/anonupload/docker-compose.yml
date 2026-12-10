@@ -1,6 +1,6 @@
 services:
   anonupload:
-    image: ghcr.io/supernova3339/anonfiles:1
+    image: ghcr.io/supernova3339/anonfiles:1.0.0
     restart: unless-stopped
     expose:
       - 80

@@ -1,8 +1,8 @@
 {
   "id": "excaliself",
   "name": "Excaliself",
-  "version": "0.12.0",
-  "description": "Self-hosted, open-source alternative to Excalidraw+ for teams. Shared drawings, folders, live collaboration, comments and SSO, stored in Postgres.",
+  "version": "0.15.2",
+  "description": "Excaliself is a team edition of Excalidraw with shared drawings, folders, live collaboration, comments and SSO, stored in PostgreSQL.",
   "logo": "excaliself.svg",
   "links": {
     "github": "https://github.com/maciekzygmunt/excaliself",
@@ -10,9 +10,6 @@
     "docs": "https://excaliself.com/docs/"
   },
   "tags": [
-    "whiteboard",
-    "diagrams",
-    "collaboration",
-    "self-hosted"
+    "productivity"
   ]
 }

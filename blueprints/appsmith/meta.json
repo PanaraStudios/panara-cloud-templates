@@ -1,8 +1,8 @@
 {
   "id": "appsmith",
   "name": "Appsmith",
-  "version": "v1.94",
-  "description": "Appsmith is a free and open source platform for building internal tools and applications.",
+  "version": "v2.4",
+  "description": "Appsmith is a low-code platform for building internal tools, dashboards and admin panels.",
   "logo": "appsmith.png",
   "links": {
     "github": "https://github.com/appsmithorg/appsmith",
@@ -10,6 +10,7 @@
     "docs": "https://docs.appsmith.com/"
   },
   "tags": [
-    "cms"
+    "developer-tools",
+    "low-code"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "peppermint",
   "name": "Peppermint",
   "version": "latest",
-  "description": "Peppermint is a modern, open-source API development platform that helps you build, test and document your APIs.",
+  "description": "Peppermint is a ticket management and help desk system.",
   "logo": "peppermint.svg",
   "links": {
     "github": "https://github.com/Peppermint-Lab/peppermint",
@@ -10,8 +10,7 @@
     "docs": "https://docs.peppermint.sh/"
   },
   "tags": [
-    "api",
-    "development",
-    "documentation"
+    "business",
+    "support"
   ]
 }

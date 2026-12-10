@@ -2,7 +2,7 @@
   "id": "evolutiongo",
   "name": "Evolution GO",
   "version": "latest",
-  "description": "Evolution Go is a high-performance implementation of the WhatsApp API, written in Go. Built with Go’s standard library and modern development practices, it provides a robust and efficient solution for WhatsApp integration using the whatsmeow library.",
+  "description": "Evolution GO is a WhatsApp API written in Go.",
   "logo": "evolutionapi.png",
   "links": {
     "github": "https://github.com/evolution-foundation/evolution-go",
@@ -10,8 +10,8 @@
     "website": "https://docs.evolutionfoundation.com.br/evolution-go"
   },
   "tags": [
-    "api",
+    "communication",
     "whatsapp",
-    "messaging"
+    "api"
   ]
 }

@@ -1,17 +1,15 @@
 {
   "id": "pyrodactyl",
   "name": "Pyrodactyl",
-  "version": "main",
-  "description": "Pyrodactyl is the Pterodactyl-based game server panel that's faster, smaller, safer, and more accessible than Pelican. ",
+  "version": "5.0.6",
+  "description": "Pyrodactyl is a game server management panel based on Pterodactyl.",
   "logo": "pyrodactyl.png",
   "links": {
     "github": "https://github.com/pyrohost/pyrodactyl",
-    "website": "https://pyrodactyl.dev",
-    "docs": "https://pyrodactyl.dev/docs"
+    "website": "https://github.com/pyrohost/pyrodactyl",
+    "docs": "https://github.com/pyrohost/pyrodactyl#readme"
   },
   "tags": [
-    "self-hosted",
-    "open-source",
-    "management"
+    "gaming"
   ]
 }

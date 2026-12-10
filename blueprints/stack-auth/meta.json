@@ -2,7 +2,7 @@
   "id": "stack-auth",
   "name": "Stack Auth",
   "version": "latest",
-  "description": "Open-source Auth0/Clerk alternative. Stack Auth is a free and open source authentication tool that allows you to authenticate your users.",
+  "description": "Stack Auth is an authentication service for adding sign-up, sign-in, OAuth and user management to your apps.",
   "logo": "stack-auth.png",
   "links": {
     "github": "https://github.com/stack-auth/stack-auth",
@@ -10,8 +10,7 @@
     "docs": "https://docs.stack-auth.com/next/overview"
   },
   "tags": [
-    "authentication",
-    "auth",
-    "authorization"
+    "security",
+    "authentication"
   ]
 }

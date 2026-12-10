@@ -2,7 +2,7 @@
   "id": "passbolt",
   "name": "Passbolt",
   "version": "latest-ce",
-  "description": "Passbolt is an open-source password manager built for teams. Self-host it on your own server with Panara Cloud, which deploys Passbolt as a Docker Compose service in a few clicks.",
+  "description": "Passbolt is a password manager built for teams, with end-to-end encryption and sharing.",
   "logo": "passbolt.svg",
   "links": {
     "github": "https://github.com/passbolt/passbolt_api",
@@ -10,10 +10,8 @@
     "docs": "https://www.passbolt.com/docs/"
   },
   "tags": [
-    "password-manager",
     "security",
-    "team-collaboration",
-    "encryption"
+    "passwords"
   ],
   "seoTitle": "Passbolt Docker Compose Setup",
   "seoDescription": "Password manager built for teams. Deploy Passbolt with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

@@ -1,8 +1,8 @@
 {
   "id": "owncloud-infinite-scale",
   "name": "ownCloud Infinite Scale",
-  "version": "8.0.3",
-  "description": "ownCloud Infinite Scale is a modern file sync and share platform with WebDAV and ownCloud client support.",
+  "version": "1.31",
+  "description": "ownCloud Infinite Scale is a file sync and sharing platform with WebDAV and the ownCloud desktop and mobile clients.",
   "logo": "owncloud-infinite-scale.svg",
   "links": {
     "github": "https://github.com/owncloud/ocis",
@@ -10,10 +10,7 @@
     "docs": "https://doc.owncloud.com/ocis/latest/"
   },
   "tags": [
-    "storage",
-    "files",
-    "sync",
-    "webdav",
-    "collaboration"
+    "file-storage",
+    "file-sharing"
   ]
 }

@@ -1,6 +1,6 @@
 services:
   couchdb:
-    image: couchdb:latest
+    image: couchdb:3.5.3
     user: "0:0"
     environment:
       - COUCHDB_USER=${COUCHDB_USER}

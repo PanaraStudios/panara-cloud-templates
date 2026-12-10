@@ -2,7 +2,7 @@
   "id": "cloudflare-ddns",
   "name": "Cloudflare DDNS",
   "version": "1.15.1",
-  "description": "A small, feature-rich, and robust Cloudflare DDNS updater.",
+  "description": "A small Cloudflare DDNS updater that keeps your DNS records pointed at your current IP address.",
   "logo": "cloudflare-ddns.svg",
   "links": {
     "github": "https://github.com/favonia/cloudflare-ddns",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/favonia/cloudflare-ddns"
   },
   "tags": [
-    "cloud",
-    "networking",
-    "ddns"
+    "networking"
   ]
 }

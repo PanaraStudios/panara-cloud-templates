@@ -1,8 +1,8 @@
 {
   "id": "bookstack",
   "name": "BookStack",
-  "version": "24.12.1",
-  "description": "BookStack is a wiki platform for organizing documentation. Self-host it on your own server with Panara Cloud, which deploys BookStack as a Docker Compose service in a few clicks.",
+  "version": "26.12.20261208",
+  "description": "BookStack is a wiki for organising documentation into shelves, books, chapters and pages.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/BookStackApp/BookStack",
@@ -10,8 +10,7 @@
     "docs": "https://www.bookstackapp.com/docs"
   },
   "tags": [
-    "documentation",
-    "self-hosted"
+    "documentation"
   ],
   "seoTitle": "BookStack Docker Compose Setup",
   "seoDescription": "Platform for building documentation wikis. Deploy BookStack with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

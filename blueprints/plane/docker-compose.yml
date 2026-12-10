@@ -196,7 +196,7 @@ services:
       start_period: 10s
 
   plane-redis:
-    image: valkey/valkey:7.2.11-alpine
+    image: valkey/valkey:7.2.16-alpine
     restart: unless-stopped
     volumes:
       - redisdata:/data
@@ -208,7 +208,7 @@ services:
       start_period: 5s
 
   plane-mq:
-    image: rabbitmq:3.13.6-management-alpine
+    image: rabbitmq:3.13.7-management-alpine
     restart: unless-stopped
     environment:
       <<: *mq-env
@@ -222,7 +222,7 @@ services:
       start_period: 30s
 
   plane-minio:
-    image: pgsty/minio:RELEASE.2026-06-18T00-00-00Z
+    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
     restart: unless-stopped
     command: server /export --console-address ":9090"
     environment:

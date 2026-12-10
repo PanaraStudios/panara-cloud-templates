@@ -2,7 +2,7 @@
   "id": "tolgee",
   "name": "Tolgee",
   "version": "latest",
-  "description": "Developer & translator friendly web-based localization platform",
+  "description": "Tolgee is a web-based localisation platform for developers and translators, with in-context editing.",
   "logo": "tolgee.svg",
   "links": {
     "github": "https://github.com/tolgee/tolgee-platform",
@@ -10,9 +10,6 @@
     "docs": "https://tolgee.io/platform"
   },
   "tags": [
-    "self-hosted",
-    "i18n",
-    "localization",
-    "translations"
+    "developer-tools"
   ]
 }

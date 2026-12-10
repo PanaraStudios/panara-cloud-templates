@@ -2,7 +2,7 @@
   "id": "audiobookshelf",
   "name": "Audiobookshelf",
   "version": "2.19.4",
-  "description": "Audiobookshelf is a self-hosted server designed to manage and play your audiobooks and podcasts. It works best when you have an organized directory structure.",
+  "description": "Audiobookshelf is a server for audiobooks and podcasts, with progress sync and mobile apps.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/advplyr/audiobookshelf",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "media",
-    "audiobooks",
-    "podcasts"
+    "books"
   ]
 }

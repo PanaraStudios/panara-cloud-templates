@@ -1,8 +1,8 @@
 {
   "id": "influxdb",
   "name": "InfluxDB",
-  "version": "2.7.10",
-  "description": "InfluxDB 2.7 is the platform purpose-built to collect, store, process and visualize time series data.",
+  "version": "2.10.1",
+  "description": "InfluxDB is a time series database for metrics, events and sensor data (version 2).",
   "logo": "influxdb.png",
   "links": {
     "github": "https://github.com/influxdata/influxdb",
@@ -10,9 +10,6 @@
     "docs": "https://docs.influxdata.com/influxdb/v2/"
   },
   "tags": [
-    "self-hosted",
-    "open-source",
-    "storage",
     "database"
   ]
 }

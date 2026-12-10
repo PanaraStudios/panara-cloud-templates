@@ -1,8 +1,8 @@
 {
   "id": "opensourcepos",
-  "name": "OpenSourcePOS",
-  "version": "master",
-  "description": "OpenSourcePOS is a web-based point of sale system for managing sales, inventory, customers, and reports.",
+  "name": "Open Source Point of Sale",
+  "version": "3.4.3",
+  "description": "Open Source Point of Sale is a web-based point of sale system for sales, inventory, customers and reports.",
   "logo": "opensourcepos.svg",
   "links": {
     "github": "https://github.com/opensourcepos/opensourcepos",
@@ -10,10 +10,7 @@
     "docs": "https://github.com/opensourcepos/opensourcepos/blob/master/README.md"
   },
   "tags": [
-    "pos",
-    "retail",
-    "inventory",
-    "sales",
-    "business"
+    "business",
+    "e-commerce"
   ]
 }

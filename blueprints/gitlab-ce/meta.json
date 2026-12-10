@@ -2,7 +2,7 @@
   "id": "gitlab-ce",
   "name": "GitLab CE",
   "version": "19.1.2",
-  "description": "GitLab CE is a platform for Git repositories, CI/CD, and project management. Self-host it on your own server with Panara Cloud, which deploys GitLab CE as a Docker Compose service in a few clicks.",
+  "description": "GitLab Community Edition is a platform for Git repositories, CI/CD, issues and project planning.",
   "logo": "gitlab-ce.svg",
   "links": {
     "github": "https://gitlab.com/gitlab-org/gitlab-ce",
@@ -10,10 +10,8 @@
     "docs": "https://docs.gitlab.com/ee/"
   },
   "tags": [
-    "git",
-    "ci-cd",
-    "version-control",
-    "project-management"
+    "developer-tools",
+    "git"
   ],
   "seoTitle": "Self-Host GitLab CE in minutes",
   "seoDescription": "Git repos, CI/CD, and project management. Self-host GitLab CE on Panara Cloud in minutes – no manual setup needed."

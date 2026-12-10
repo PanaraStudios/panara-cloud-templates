@@ -1,8 +1,8 @@
 {
   "id": "cypht",
   "name": "Cypht",
-  "version": "2.13.0",
-  "description": "Lightweight open source webmail aggregator. Read and send mail from multiple IMAP, SMTP, JMAP and EWS accounts in one place.",
+  "version": "2.15.0",
+  "description": "Cypht is a webmail client that combines several IMAP, SMTP, JMAP and EWS accounts in one interface.",
   "logo": "cypht.svg",
   "links": {
     "github": "https://github.com/cypht-org/cypht",
@@ -10,8 +10,6 @@
     "docs": "https://cypht.org/install.html"
   },
   "tags": [
-    "self-hosted",
-    "email",
-    "webmail"
+    "email"
   ]
 }

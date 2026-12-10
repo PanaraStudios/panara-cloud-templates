@@ -1,6 +1,6 @@
 services:
   nakama:
-    image: ghcr.io/ahmadrosid/nakama:0.4.71
+    image: ghcr.io/ahmadrosid/nakama:0.4.79
     restart: unless-stopped
     expose:
       - 4310

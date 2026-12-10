@@ -2,7 +2,7 @@
   "id": "wakapi",
   "name": "Wakapi",
   "version": "latest",
-  "description": "Wakapi is a self-hosted WakaTime-compatible backend for tracking coding activity and developer statistics.",
+  "description": "Wakapi is a WakaTime-compatible backend that tracks your coding activity and shows statistics.",
   "logo": "wakapi.svg",
   "links": {
     "github": "https://github.com/muety/wakapi",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/muety/wakapi#-installation"
   },
   "tags": [
-    "developer-tools",
-    "analytics",
-    "wakatime",
-    "self-hosted"
+    "developer-tools"
   ]
 }

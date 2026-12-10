@@ -1,8 +1,8 @@
 {
   "id": "privatebin",
   "name": "PrivateBin",
-  "version": "2.0.4",
-  "description": "PrivateBin is a minimalist, open-source online pastebin where the server has zero knowledge of pasted data.",
+  "version": "2.1.1",
+  "description": "PrivateBin is a pastebin where content is encrypted in the browser, so the server never sees it.",
   "logo": "privatebin.svg",
   "links": {
     "github": "https://github.com/PrivateBin/PrivateBin",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/PrivateBin/docker-nginx-fpm-alpine"
   },
   "tags": [
-    "pastebin",
-    "privacy",
-    "self-hosted"
+    "security"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "ollama-chat-tone",
   "name": "Ollama Chat Tone",
   "version": "latest",
-  "description": "Self-contained Ollama chat client with local auth, streaming responses, and per-user conversations.",
+  "description": "Ollama Chat Tone is a chat client for Ollama with local sign-in, streaming replies and per-user conversations.",
   "logo": "ollama-chat-tone.svg",
   "links": {
     "github": "https://github.com/billnice250/ollama-chat-client",
@@ -10,9 +10,7 @@
     "docs": "https://hub.docker.com/r/billnice250/chattone"
   },
   "tags": [
-    "chatbot",
     "ai",
-    "ollama",
-    "docker"
+    "chatbot"
   ]
 }

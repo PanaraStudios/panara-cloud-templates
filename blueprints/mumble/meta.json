@@ -1,8 +1,8 @@
 {
   "id": "mumble",
   "name": "Mumble",
-  "version": "latest",
-  "description": "Mumble is an open-source, low-latency, high-quality voice chat software primarily intended for use while gaming.",
+  "version": "1.5.915",
+  "description": "Mumble is a low-latency voice chat server, popular for gaming.",
   "logo": "mumble.png",
   "links": {
     "github": "https://github.com/mumble-voip/mumble",
@@ -10,9 +10,7 @@
     "docs": "https://www.mumble.info/documentation/"
   },
   "tags": [
-    "voice-chat",
     "communication",
-    "gaming",
-    "voip"
+    "chat"
   ]
 }

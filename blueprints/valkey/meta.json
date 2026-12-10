@@ -2,7 +2,7 @@
   "id": "valkey",
   "name": "Valkey",
   "version": "8.1.4",
-  "description": "Valkey is an open-source fork of Redis, backed by AWS and the Linux Foundation. It provides a high-performance, in-memory data structure store with Redis compatibility.",
+  "description": "Valkey is an in-memory key-value data store, a fork of Redis maintained by the Linux Foundation.",
   "logo": "valkey.svg",
   "links": {
     "github": "https://github.com/valkey-io/valkey",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/valkey-io/valkey"
   },
   "tags": [
-    "database",
-    "cache",
-    "redis",
-    "in-memory"
+    "database"
   ]
 }

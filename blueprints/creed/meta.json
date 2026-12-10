@@ -2,7 +2,7 @@
   "id": "creed",
   "name": "Creed",
   "version": "e9b096d",
-  "description": "One personal context file every AI agent reads before answering and proposes updates to as it learns about you. Requires an external Supabase project (see instructions).",
+  "description": "Creed keeps one personal context file that AI agents read before answering and propose updates to; it needs an external Supabase project.",
   "logo": "creed.svg",
   "links": {
     "github": "https://github.com/hpbrn/creed",
@@ -11,9 +11,6 @@
   },
   "tags": [
     "ai",
-    "productivity",
-    "mcp",
-    "nextjs",
-    "supabase"
+    "mcp"
   ]
 }

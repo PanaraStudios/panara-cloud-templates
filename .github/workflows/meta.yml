@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python3 scripts/check-tags.py
       - run: python3 scripts/build-meta.py
       - name: meta.json is up to date
         run: git diff --exit-code meta.json

@@ -1,6 +1,6 @@
 services:
   evo-auth:
-    image: evoapicloud/evo-auth-service-community:latest
+    image: evoapicloud/evo-auth-service-community:1.2.0
     command: sh -c "bundle exec rails db:prepare && bundle exec rails s -p 3001 -b 0.0.0.0"
     restart: always
     healthcheck:
@@ -36,7 +36,7 @@ services:
       - MFA_ISSUER=${MFA_ISSUER}
 
   evo-auth-sidekiq:
-    image: evoapicloud/evo-auth-service-community:latest
+    image: evoapicloud/evo-auth-service-community:1.2.0
     command: ["bundle", "exec", "sidekiq", "-C", "config/sidekiq.yml"]
     restart: always
     healthcheck:
@@ -63,7 +63,7 @@ services:
       - SIDEKIQ_CONCURRENCY=10
 
   evo-crm:
-    image: evoapicloud/evo-ai-crm-community:latest
+    image: evoapicloud/evo-ai-crm-community:1.2.0
     command: sh -c "bundle exec rails db:prepare && bundle exec rails s -p 3000 -b 0.0.0.0"
     restart: always
     healthcheck:
@@ -105,7 +105,7 @@ services:
       - evo-crm-data:/app/storage
 
   evo-crm-sidekiq:
-    image: evoapicloud/evo-ai-crm-community:latest
+    image: evoapicloud/evo-ai-crm-community:1.2.0
     command: ["bundle", "exec", "sidekiq", "-C", "config/sidekiq.yml"]
     healthcheck:
       disable: true       
@@ -140,7 +140,7 @@ services:
       - SIDEKIQ_CONCURRENCY=10
 
   evo-core:
-    image: evoapicloud/evo-ai-core-service-community:latest
+    image: evoapicloud/evo-ai-core-service-community:1.2.0
     restart: always
     depends_on:
       postgres:
@@ -167,7 +167,7 @@ services:
       - AI_PROCESSOR_VERSION=v1
 
   evo-processor:
-    image: evoapicloud/evo-ai-processor-community:latest
+    image: evoapicloud/evo-ai-processor-community:1.2.0
     depends_on:
       evo-crm:
         condition: service_healthy       
@@ -198,7 +198,7 @@ services:
       - TOOLS_CACHE_TTL=3600
 
   evo-bot-runtime:
-    image: evoapicloud/evo-bot-runtime:latest
+    image: evoapicloud/evo-bot-runtime:v0.9.8
     environment:
       - LISTEN_ADDR=0.0.0.0:8080
       - REDIS_URL=redis://:${REDIS_PASSWORD}@redis:6379/3
@@ -207,7 +207,7 @@ services:
       - AI_CALL_TIMEOUT_SECONDS=30
 
   evo-crm-frontend:
-    image: evoapicloud/evo-ai-frontend-community:latest
+    image: evoapicloud/evo-ai-frontend-community:1.2.0
     environment:
       - VITE_APP_ENV=production
       - VITE_API_URL=${BACK_URL}
@@ -234,7 +234,7 @@ services:
       start_period: 10s
                 
   redis:
-    image: redis:alpine
+    image: redis:8
     restart: always
     volumes:
       - redis-data:/data

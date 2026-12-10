@@ -2,7 +2,7 @@
   "id": "bentopdf",
   "name": "BentoPDF",
   "version": "latest",
-  "description": "BentoPDF is a lightweight PDF conversion microservice that exposes a simple HTTP API for generating PDFs.",
+  "description": "BentoPDF is a browser-based PDF toolkit for merging, splitting, converting and editing PDFs.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/alam00000/bentopdf/",
@@ -10,9 +10,6 @@
     "docs": "https://www.bentopdf.com/docs/"
   },
   "tags": [
-    "pdf",
-    "converter",
-    "api",
-    "utility"
+    "utilities"
   ]
 }

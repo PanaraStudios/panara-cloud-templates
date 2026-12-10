@@ -1,8 +1,8 @@
 {
   "id": "mazanoke",
   "name": "MAZANOKE",
-  "version": "latest",
-  "description": "MAZANOKE is a modern, self-hosted image hosting and sharing platform. Upload, organize, and share your images with a clean and intuitive interface.",
+  "version": "1.1.7",
+  "description": "MAZANOKE is a browser-based image optimiser that compresses and converts images on your own device.",
   "logo": "mazanoke.svg",
   "links": {
     "github": "https://github.com/civilblur/mazanoke",
@@ -10,10 +10,7 @@
     "docs": "https://github.com/civilblur/mazanoke"
   },
   "tags": [
-    "image-hosting",
-    "file-sharing",
-    "self-hosted",
     "media",
-    "gallery"
+    "photos"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "leantime",
   "name": "Leantime",
-  "version": "latest",
-  "description": "Leantime is an open-source project management system for small teams and startups, built with PHP and MySQL.",
+  "version": "3.17.0",
+  "description": "Leantime is a project management system for small teams, with tasks, timelines, goals and time tracking.",
   "logo": "leantime.png",
   "links": {
     "github": "https://github.com/Leantime/leantime",
@@ -10,9 +10,7 @@
     "docs": "https://docs.leantime.io/"
   },
   "tags": [
-    "project-management",
     "productivity",
-    "self-hosted",
-    "php"
+    "tasks"
   ]
 }

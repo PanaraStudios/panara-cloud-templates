@@ -1,6 +1,6 @@
 services:
   outline:
-    image: outlinewiki/outline:0.82.0
+    image: outlinewiki/outline:1.13.0
     restart: always
     depends_on:
       - postgres
@@ -32,7 +32,7 @@ services:
       - outline_data-test-outline-khufpx:/var/lib/outline/data
 
   dex:
-    image: nginx:1.27-alpine
+    image: nginx:1.31-alpine
     restart: always
     depends_on:
       - dex-server
@@ -41,7 +41,7 @@ services:
     expose:
       - 5556
   dex-server:
-    image: ghcr.io/dexidp/dex:v2.37.0
+    image: ghcr.io/dexidp/dex:v2.46.1
     restart: always
     volumes:
       - ../files/etc/dex/config.yaml:/etc/dex/config.yaml
@@ -61,7 +61,7 @@ services:
       - postgres_data-test-outline-khufpx:/var/lib/postgresql/data
 
   redis:
-    image: redis:latest
+    image: redis:8
     restart: always
     command: redis-server --appendonly yes
     volumes:

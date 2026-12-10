@@ -1,8 +1,8 @@
 {
   "id": "apprise-api",
   "name": "Apprise API",
-  "version": "latest",
-  "description": "Apprise API provides a simple interface for sending notifications to almost all of the most popular notification services available to us today.",
+  "version": "2.4.0",
+  "description": "Apprise API is an HTTP service that sends notifications to many services, such as email, Slack, Telegram and Discord, through one API.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/caronc/apprise-api",
@@ -10,7 +10,7 @@
     "docs": "https://github.com/caronc/apprise-api/wiki"
   },
   "tags": [
-    "notifications",
+    "developer-tools",
     "api"
   ]
 }

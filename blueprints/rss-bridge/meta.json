@@ -2,7 +2,7 @@
   "id": "rss-bridge",
   "name": "RSS-Bridge",
   "version": "latest",
-  "description": "RSS-Bridge is a PHP project capable of generating Atom feeds for websites that don't have one.",
+  "description": "RSS-Bridge generates RSS and Atom feeds for websites that don't offer one.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/RSS-Bridge/rss-bridge",
@@ -10,9 +10,7 @@
     "docs": "https://rss-bridge.github.io/rss-bridge/General/Project_goals.html"
   },
   "tags": [
-    "rss",
-    "feeds",
-    "news",
-    "content"
+    "media",
+    "rss"
   ]
 }

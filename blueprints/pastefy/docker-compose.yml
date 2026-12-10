@@ -10,7 +10,7 @@ services:
       MYSQL_USER: ${DB_USER}
       MYSQL_PASSWORD: ${DB_PASSWORD}
   pastefy:
-    image: interaapps/pastefy:latest
+    image: interaapps/pastefy:7.2.7
     restart: unless-stopped
     depends_on:
       - db

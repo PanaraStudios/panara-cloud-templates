@@ -1,8 +1,8 @@
 {
   "id": "ryot",
   "name": "Ryot",
-  "version": "v7.10",
-  "description": "A self-hosted platform for tracking various media types including movies, TV shows, video games, books, audiobooks, and more.",
+  "version": "v10.6",
+  "description": "Ryot tracks the films, shows, games, books, audiobooks and other media you consume, along with fitness.",
   "logo": "ryot.png",
   "links": {
     "github": "https://github.com/IgnisDa/ryot",
@@ -10,8 +10,6 @@
     "docs": "https://docs.ryot.io/"
   },
   "tags": [
-    "media",
-    "tracking",
-    "self-hosted"
+    "media"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "inkvoice",
   "name": "Inkvoice",
-  "version": "0.3.0",
-  "description": "Open-source invoicing for freelancers and small teams: invoices, online payments (Stripe & PayPal), expenses, multi-currency and reports.",
+  "version": "0.6.0",
+  "description": "Inkvoice is invoicing software for freelancers and small teams, with online payments through Stripe and PayPal, expenses and reports.",
   "logo": "inkvoice.svg",
   "links": {
     "github": "https://github.com/pigontech/inkvoice",
@@ -10,9 +10,7 @@
     "docs": "https://docs.inkvoice.app"
   },
   "tags": [
-    "invoicing",
-    "billing",
     "finance",
-    "self-hosted"
+    "accounting"
   ]
 }

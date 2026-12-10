@@ -1,6 +1,6 @@
 services:
   server:
-    image: docker.io/awinterstein/habitica-server:latest
+    image: docker.io/awinterstein/habitica-server:5.53.3
     restart: unless-stopped
     depends_on:
       mongo:
@@ -15,7 +15,7 @@ services:
       ADMIN_EMAIL: "${ADMIN_EMAIL}"
 
   client:
-    image: docker.io/awinterstein/habitica-client:latest
+    image: docker.io/awinterstein/habitica-client:5.53.3
     restart: unless-stopped
     depends_on:
       - server

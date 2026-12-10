@@ -1,6 +1,6 @@
 services:
   backend:
-    image: infisical/infisical:v0.162.6
+    image: infisical/infisical:v0.167.23
     restart: unless-stopped
     depends_on:
       db:
@@ -22,7 +22,7 @@ services:
       - SMTP_PASSWORD=${SMTP_PASSWORD}
 
   redis:
-    image: redis:7.4.1
+    image: redis:7.4.12
     restart: always
     volumes:
       - redis_infisical_data:/data

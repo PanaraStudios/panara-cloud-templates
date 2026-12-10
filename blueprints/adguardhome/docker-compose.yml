@@ -1,7 +1,7 @@
 # panara-cloud: allow-host-ports — DNS (53/tcp+udp), DHCP (67/68) and DNS-over-TLS/QUIC (853) are not HTTP protocols; clients must reach them directly on the host, Traefik cannot route them.
 services:
   adguardhome:
-    image: adguard/adguardhome:latest
+    image: adguard/adguardhome:v1.0.2
     restart: unless-stopped
     ports:
       - "53:53/tcp" # DNS

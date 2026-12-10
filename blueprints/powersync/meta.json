@@ -1,8 +1,8 @@
 {
   "id": "powersync",
   "name": "PowerSync",
-  "version": "1.21.0",
-  "description": "PowerSync is a sync engine for local-first apps. Syncs PostgreSQL data to mobile devices and browsers with real-time replication.",
+  "version": "1.29.1",
+  "description": "PowerSync is a sync engine that replicates PostgreSQL data to local databases in mobile and web apps.",
   "logo": "powersync.png",
   "links": {
     "github": "https://github.com/powersync-ja/powersync-service",
@@ -10,10 +10,6 @@
     "docs": "https://docs.powersync.com/"
   },
   "tags": [
-    "sync",
-    "database",
-    "local-first",
-    "postgresql",
-    "realtime"
+    "developer-tools"
   ]
 }

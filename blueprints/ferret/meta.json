@@ -1,8 +1,8 @@
 {
   "id": "ferret",
   "name": "Ferret",
-  "version": "2026.11.4",
-  "description": "Self-hosted home inventory: find anything you own. Photos, barcodes, QR labels, warranties, maintenance and an insurance report, with a REST API, an MCP server and optional AI on your own models.",
+  "version": "2026.12.1",
+  "description": "Ferret is a home inventory for the things you own, with photos, barcodes, QR labels, warranties, maintenance, a REST API and an MCP server.",
   "logo": "ferret.svg",
   "links": {
     "github": "https://github.com/ferret-project/ferret",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/ferret-project/ferret/tree/main/apps/docs/hosting"
   },
   "tags": [
-    "inventory",
-    "home",
-    "self-hosted",
-    "mcp"
+    "productivity"
   ]
 }

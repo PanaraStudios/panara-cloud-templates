@@ -1,13 +1,16 @@
 {
   "id": "kanbn",
-  "name": "Kanbn",
+  "name": "Kan",
   "version": "0.6.0",
-  "description": "The open-source project management alternative to Trello.",
+  "description": "Kan is a kanban board app for managing projects and tasks.",
   "logo": "logo.svg",
   "links": {
     "website": "https://kan.bn/",
     "github": "https://github.com/kanbn/kan",
     "docs": "https://docs.kan.bn/"
   },
-  "tags": ["collaboration", "project-management", "kanban-board", "task-management"]
+  "tags": [
+    "productivity",
+    "tasks"
+  ]
 }

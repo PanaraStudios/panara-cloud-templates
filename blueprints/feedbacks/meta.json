@@ -2,7 +2,7 @@
   "id": "feedbacks",
   "name": "Feedbacks",
   "version": "0.2.1",
-  "description": "Self-hosted website feedback, browser evidence and MCP handoff for coding assistants. Ships with private SeaweedFS S3 storage; external S3 is optional.",
+  "description": "Feedbacks collects website feedback with browser evidence and hands it to coding assistants over MCP; it ships with private SeaweedFS storage.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/Softinator-TechLabs/feedbacks-oss",
@@ -10,7 +10,7 @@
     "docs": "https://feedbacks.softinator.ai/docs/guide/self-host"
   },
   "tags": [
-    "collaboration",
-    "developer-tools"
+    "developer-tools",
+    "mcp"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "etherpad",
   "name": "Etherpad",
-  "version": "latest",
-  "description": "Etherpad is a real-time collaborative text editor that allows multiple users to edit documents simultaneously.",
+  "version": "3.3.24",
+  "description": "Etherpad is a real-time collaborative text editor.",
   "logo": "image.png",
   "links": {
     "github": "https://github.com/ether/etherpad-lite",
@@ -10,8 +10,6 @@
     "docs": "https://github.com/ether/etherpad-lite/wiki"
   },
   "tags": [
-    "collaboration",
-    "text-editor",
-    "real-time"
+    "productivity"
   ]
 }

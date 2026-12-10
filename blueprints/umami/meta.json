@@ -2,7 +2,7 @@
   "id": "umami",
   "name": "Umami",
   "version": "v3.4.1",
-  "description": "Umami is a simple website analytics tool and an alternative to Google Analytics. Self-host it on your own server with Panara Cloud, which deploys Umami as a Docker Compose service in a few clicks.",
+  "description": "Umami is a simple, privacy-friendly website analytics tool.",
   "logo": "umami.png",
   "links": {
     "github": "https://github.com/umami-software/umami",

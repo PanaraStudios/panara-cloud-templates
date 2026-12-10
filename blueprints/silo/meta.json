@@ -1,8 +1,8 @@
 {
   "id": "silo",
   "name": "Silo",
-  "version": "RELEASE.2026-08-06T00-00-00Z",
-  "description": "S3-Compatible Object Storage. A MinIO fork maintained by PGSTY",
+  "version": "RELEASE.2026-12-07T07-00-00Z",
+  "description": "Silo is an S3-compatible object storage server, a fork of MinIO maintained by Pigsty.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/pgsty/silo",
@@ -10,8 +10,7 @@
     "docs": "https://silo.pgsty.com/docs/"
   },
   "tags": [
-    "s3",
-    "file",
-    "storage"
+    "file-storage",
+    "object-storage"
   ]
 }

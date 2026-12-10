@@ -1,6 +1,6 @@
 services:
   langflow:
-    image: langflowai/langflow:latest
+    image: langflowai/langflow:v1.1.1
     user: root
     restart: always
     pull_policy: always

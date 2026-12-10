@@ -1,8 +1,8 @@
 {
   "id": "agent-zero",
   "name": "Agent Zero",
-  "version": "v1.9",
-  "description": "Agent Zero is an open-source autonomous AI agent framework with memory and tool use capabilities.",
+  "version": "v2.16",
+  "description": "Agent Zero is an autonomous AI agent framework with memory and tool use.",
   "logo": "agent-zero.svg",
   "links": {
     "github": "https://github.com/agent0ai/agent-zero",
@@ -11,7 +11,6 @@
   },
   "tags": [
     "ai",
-    "agent",
-    "automation"
+    "agents"
   ]
 }

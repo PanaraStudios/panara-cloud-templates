@@ -1,8 +1,8 @@
 {
   "id": "lowcoder",
   "name": "Lowcoder",
-  "version": "2.6.4",
-  "description": "Rapid business App Builder for Everyone",
+  "version": "3.0.0",
+  "description": "Lowcoder is a low-code builder for internal apps, dashboards and forms.",
   "logo": "lowcoder.png",
   "links": {
     "github": "https://github.com/lowcoder-org/lowcoder",
@@ -10,8 +10,7 @@
     "docs": "https://docs.lowcoder.cloud/lowcoder-documentation"
   },
   "tags": [
-    "low-code",
-    "no-code",
-    "development"
+    "developer-tools",
+    "low-code"
   ]
 }

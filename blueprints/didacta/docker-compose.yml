@@ -1,8 +1,8 @@
 # ============================================================================
 # Didacta Community — blueprint de Panara Cloud
 # ----------------------------------------------------------------------------
-# Formato de `blueprints/<id>/docker-compose.yml` del repositorio
-# Panara Cloud/templates. Reglas de esa casa que este fichero cumple:
+# Formato de `blueprints/<id>/docker-compose.yml` de este catálogo.
+# Reglas del catálogo que este fichero cumple:
 #   - Sin `ports:` (el proxy de Panara Cloud entra por la red interna).
 #   - Sin `container_name:` ni `networks:` (los gestiona Panara Cloud).
 #   - `restart: unless-stopped` en todos los servicios.

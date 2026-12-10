@@ -2,7 +2,7 @@
   "id": "systemprompt",
   "name": "systemprompt",
   "version": "0.21.0",
-  "description": "Self-owned AI control plane: governance gateway for Claude, OpenAI, and Gemini with policy checks, audit trails, rate limits, and MCP orchestration. Requires at least one AI provider API key.",
+  "description": "systemprompt is an AI gateway for Claude, OpenAI and Gemini with policy checks, audit trails, rate limits and MCP orchestration; it needs at least one provider API key.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/systempromptio/systemprompt-template",
@@ -11,6 +11,7 @@
   },
   "tags": [
     "ai",
-    "self-hosted"
+    "llm",
+    "mcp"
   ]
 }

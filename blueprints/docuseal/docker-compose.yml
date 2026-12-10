@@ -1,6 +1,6 @@
 services:
   app:
-    image: docuseal/docuseal:latest
+    image: docuseal/docuseal:3.4.2
     volumes:
       - docuseal:/data/docuseal
     depends_on:
@@ -27,7 +27,7 @@ services:
       start_period: 30s
       
   docu-redis:
-    image: redis:alpine
+    image: redis:8
     restart: always
     volumes:
       - docuseal-redis-data:/data

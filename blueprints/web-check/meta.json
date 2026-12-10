@@ -2,7 +2,7 @@
   "id": "web-check",
   "name": "Web-Check",
   "version": "latest",
-  "description": "Web-Check is a powerful all-in-one website analyzer that provides detailed insights into any website's security, performance, and functionality.",
+  "description": "Web-Check analyses a website and shows its DNS, SSL, headers, security settings, performance and more.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/lissy93/web-check",
@@ -10,9 +10,6 @@
     "docs": "https://github.com/lissy93/web-check"
   },
   "tags": [
-    "website-analyzer",
-    "security",
-    "performance",
-    "seo"
+    "utilities"
   ]
 }

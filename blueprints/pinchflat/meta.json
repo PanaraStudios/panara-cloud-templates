@@ -1,8 +1,8 @@
 {
   "id": "pinchflat",
   "name": "Pinchflat",
-  "version": "latest",
-  "description": "Pinchflat is a self-hosted YouTube downloader that allows you to download videos and playlists with a simple web interface.",
+  "version": "2025.6.6",
+  "description": "Pinchflat downloads YouTube channels and playlists automatically with yt-dlp, for use in your media server.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/kieraneglin/pinchflat",
@@ -10,8 +10,8 @@
     "docs": "https://github.com/kieraneglin/pinchflat"
   },
   "tags": [
-    "youtube",
-    "downloader",
-    "media"
+    "media",
+    "downloaders",
+    "video"
   ]
 }

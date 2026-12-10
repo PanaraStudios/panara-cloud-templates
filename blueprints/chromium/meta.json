@@ -2,7 +2,7 @@
   "id": "chromium",
   "name": "Chromium",
   "version": "5f5dd27e-ls102",
-  "description": "Chromium is an open-source browser project that is designed to provide a safer, faster, and more stable way for all users to experience the web in a containerized environment.",
+  "description": "Chromium is the open-source web browser; this image runs it in a desktop you open in the browser.",
   "logo": "logo.png",
   "links": {
     "github": "https://github.com/linuxserver/docker-chromium",
@@ -10,8 +10,6 @@
     "website": "https://docs.linuxserver.io/images/docker-chromium"
   },
   "tags": [
-    "browser",
-    "development",
-    "web"
+    "utilities"
   ]
 }

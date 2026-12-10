@@ -804,7 +804,7 @@ CTL=/opt/ejabberd/bin/ejabberdctl
 
 [ -r "$CONF_SRC/ejabberd.yml" ] || { echo "[xmpp] $CONF_SRC/ejabberd.yml missing; the config service did not run" >&2; exit 1; }
 # XMPP_DOMAIN normally arrives from compose (${XMPP_DOMAIN:-xmpp.${ROOT_DOMAIN}}).
-# A platform that resolves compose defaults itself (Coolify) hands an empty
+# A platform that resolves compose defaults itself can hand an empty
 # override through as an empty value, so fall back to the host the config
 # service rendered into ejabberd.yml.
 if [ -z "${XMPP_DOMAIN:-}" ]; then

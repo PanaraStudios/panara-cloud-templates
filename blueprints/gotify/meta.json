@@ -1,8 +1,8 @@
 {
   "id": "gotify",
   "name": "Gotify",
-  "version": "2.9.1",
-  "description": "Gotify is a simple server for sending and receiving self-hosted push notifications.",
+  "version": "3.2.0",
+  "description": "Gotify is a server for sending and receiving push notifications through a REST API and WebSocket.",
   "logo": "gotify.svg",
   "links": {
     "github": "https://github.com/gotify/server",
@@ -10,8 +10,6 @@
     "docs": "https://gotify.net/docs/"
   },
   "tags": [
-    "notifications",
-    "self-hosted",
-    "push"
+    "communication"
   ]
 }

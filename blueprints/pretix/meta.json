@@ -1,8 +1,8 @@
 {
   "id": "pretix",
   "name": "Pretix",
-  "version": "2026.8.0",
-  "description": "Ticket shop application for conferences, festivals, concerts, tech events, shows, workshops, etc.",
+  "version": "2026.10.0",
+  "description": "pretix is a ticket shop for conferences, festivals, concerts and other events.",
   "logo": "pretix.svg",
   "links": {
     "github": "https://github.com/pretix/pretix/",
@@ -10,8 +10,6 @@
     "docs": "https://docs.pretix.eu/"
   },
   "tags": [
-    "ticketing",
-    "events",
-    "e-commerce"
+    "business"
   ]
 }

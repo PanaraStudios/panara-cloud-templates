@@ -2,7 +2,7 @@
   "id": "ojs",
   "name": "Open Journal Systems",
   "version": "3.3.0-21",
-  "description": "Open Journal Systems (OJS) is a journal management and publishing system that has been developed by the Public Knowledge Project through its federally funded efforts to expand and improve access to research.",
+  "description": "Open Journal Systems (OJS) is a journal management and publishing system from the Public Knowledge Project.",
   "logo": "ojs.svg",
   "links": {
     "github": "https://github.com/pkp/docker-ojs",
@@ -10,9 +10,6 @@
     "docs": "https://pkp.sfu.ca/ojs/docs/"
   },
   "tags": [
-    "publishing",
-    "journal",
-    "research",
-    "academic"
+    "education"
   ]
 }

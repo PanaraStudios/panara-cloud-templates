@@ -2,7 +2,7 @@
   "id": "it-tools",
   "name": "IT Tools",
   "version": "latest",
-  "description": "A collection of handy online it-tools for developers.",
+  "description": "IT Tools is a collection of handy web utilities for developers, such as converters, generators and formatters.",
   "logo": "it-tools.svg",
   "links": {
     "github": "https://github.com/CorentinTh/it-tools",
@@ -10,7 +10,6 @@
     "docs": "https://it-tools.tech/docs"
   },
   "tags": [
-    "developer",
-    "tools"
+    "utilities"
   ]
 }

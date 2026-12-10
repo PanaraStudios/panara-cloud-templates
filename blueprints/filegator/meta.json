@@ -1,8 +1,8 @@
 {
   "id": "filegator",
   "name": "FileGator",
-  "version": "7.14.3",
-  "description": "FileGator is a simple self-hosted web file manager with multi-user support.",
+  "version": "7.16.9",
+  "description": "FileGator is a web file manager with multi-user support.",
   "logo": "filegator.svg",
   "links": {
     "github": "https://github.com/filegator/filegator",
@@ -10,8 +10,6 @@
     "docs": "https://docs.filegator.io/"
   },
   "tags": [
-    "files",
-    "file-manager",
-    "self-hosted"
+    "file-storage"
   ]
 }

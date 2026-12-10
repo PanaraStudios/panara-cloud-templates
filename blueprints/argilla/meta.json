@@ -1,8 +1,8 @@
 {
   "id": "argilla",
   "name": "Argilla",
-  "version": "latest",
-  "description": "Argilla is a robust platform designed to help engineers and data scientists streamline the management of machine learning data workflows. It simplifies tasks like data labeling, annotation, and quality control.",
+  "version": "2.8.0",
+  "description": "Argilla is a collaboration tool for building and labelling datasets for AI and machine learning.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/argilla-io/argilla",
@@ -10,8 +10,6 @@
     "docs": "https://docs.argilla.io/"
   },
   "tags": [
-    "machine-learning",
-    "data-labeling",
     "ai"
   ]
 }

@@ -1,6 +1,6 @@
 services:
     mixpost:
-        image: inovector/mixpost:latest
+        image: inovector/mixpost:v2.6.0
         environment:
             APP_NAME: ${APP_NAME}
             APP_KEY: ${APP_KEY}
@@ -31,7 +31,7 @@ services:
             timeout: 5s
         restart: unless-stopped
     redis:
-        image: 'redis:latest'
+        image: 'redis:8'
         command: redis-server --appendonly yes --replica-read-only no
         volumes:
             - 'redis:/data'

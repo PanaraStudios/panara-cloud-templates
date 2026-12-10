@@ -2,7 +2,7 @@
   "id": "kestra",
   "name": "Kestra",
   "version": "latest",
-  "description": "Unified Orchestration Platform to Simplify Business-Critical Workflows and Govern them as Code and from the UI.",
+  "description": "Kestra is a workflow orchestration platform where workflows are written as code or built in the UI.",
   "logo": "kestra.svg",
   "links": {
     "github": "https://github.com/kestra-io/kestra",

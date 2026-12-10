@@ -1,6 +1,6 @@
 services:
   otterwiki:
-    image: redimp/otterwiki:2
+    image: redimp/otterwiki:2.28.0
     restart: unless-stopped
     volumes:
       - otterwiki-data:/app-data

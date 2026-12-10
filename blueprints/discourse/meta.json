@@ -1,8 +1,8 @@
 {
   "id": "discourse",
   "name": "Discourse",
-  "version": "2026.1.4",
-  "description": "Discourse is forum software for running online communities. Self-host it on your own server with Panara Cloud, which deploys Discourse as a Docker Compose service in a few clicks.",
+  "version": "2026.7.7",
+  "description": "Discourse is forum software for community discussions.",
   "logo": "discourse.svg",
   "links": {
     "github": "https://github.com/discourse/discourse",
@@ -10,9 +10,7 @@
     "docs": "https://meta.discourse.org/"
   },
   "tags": [
-    "forum",
-    "community",
-    "discussion"
+    "social"
   ],
   "seoTitle": "Self-Host Discourse in minutes",
   "seoDescription": "Modern forum software for online communities. Self-host Discourse on Panara Cloud in minutes – no manual setup needed."

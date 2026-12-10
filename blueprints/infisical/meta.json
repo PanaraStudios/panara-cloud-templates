@@ -1,8 +1,8 @@
 {
   "id": "infisical",
   "name": "Infisical",
-  "version": "0.162.6",
-  "description": "All-in-one platform to securely manage application configuration and secrets across your team and infrastructure.",
+  "version": "0.167.23",
+  "description": "Infisical is a platform for managing application secrets, configuration and certificates across teams and infrastructure.",
   "logo": "infisical.jpg",
   "links": {
     "github": "https://github.com/Infisical/infisical",
@@ -10,7 +10,6 @@
     "docs": "https://infisical.com/docs/documentation/getting-started/introduction"
   },
   "tags": [
-    "self-hosted",
-    "open-source"
+    "security"
   ]
 }

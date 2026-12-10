@@ -1,8 +1,8 @@
 {
   "id": "mage-ai",
-  "name": "Mage AI",
-  "version": "0.9.78",
-  "description": "Build, run, and manage data pipelines for integrating and transforming data.",
+  "name": "Mage",
+  "version": "0.9.81",
+  "description": "Mage is a tool for building, running and managing data pipelines that integrate and transform data.",
   "logo": "mage-ai.svg",
   "links": {
     "github": "https://github.com/mage-ai/mage-ai",
@@ -10,9 +10,6 @@
     "docs": "https://docs.mage.ai"
   },
   "tags": [
-    "data",
-    "dbt",
-    "etl",
-    "pipelines"
+    "database"
   ]
 }

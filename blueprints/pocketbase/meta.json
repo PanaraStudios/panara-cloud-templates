@@ -1,8 +1,8 @@
 {
   "id": "pocketbase",
   "name": "PocketBase",
-  "description": "Open Source backend in 1 file",
-  "version": "latest",
+  "description": "PocketBase is a backend in one file, with an SQLite database, authentication, file storage, real-time updates and an admin UI.",
+  "version": "0.43.0",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/pocketbase/pocketbase",
@@ -10,8 +10,7 @@
     "docs": "https://pocketbase.io/docs/"
   },
   "tags": [
-    "backend",
-    "database",
-    "api"
+    "developer-tools",
+    "backend"
   ]
 }

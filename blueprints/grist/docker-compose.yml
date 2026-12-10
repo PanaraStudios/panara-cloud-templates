@@ -1,6 +1,6 @@
 services:
   grist:
-    image: gristlabs/grist:latest
+    image: gristlabs/grist:v0.7.7
     restart: unless-stopped
     expose:
       - 8484

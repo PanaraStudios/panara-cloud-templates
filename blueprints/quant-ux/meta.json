@@ -2,7 +2,7 @@
   "id": "quant-ux",
   "name": "Quant-UX",
   "version": "latest",
-  "description": "Quant-UX is an open-source UX design and prototyping tool that allows you to create interactive prototypes, conduct user research, and analyze user behavior.",
+  "description": "Quant-UX is a prototyping and usability testing tool for designing interactive prototypes and analysing how users use them.",
   "logo": "logo.svg",
   "links": {
     "github": "https://github.com/KlausSchaefers/quant-ux",
@@ -10,10 +10,6 @@
     "docs": "https://www.quant-ux.com/"
   },
   "tags": [
-    "design",
-    "ux",
-    "prototyping",
-    "user-research",
-    "analytics"
+    "productivity"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "superset",
-  "name": "Superset (Unofficial)",
+  "name": "Apache Superset",
   "version": "6.0.0",
-  "description": "Data visualization and data exploration platform.",
+  "description": "Apache Superset is a data exploration and visualisation platform for dashboards and SQL queries.",
   "logo": "superset.svg",
   "links": {
     "github": "https://github.com/amancevice/docker-superset",
@@ -10,10 +10,6 @@
     "docs": "https://superset.apache.org/docs/intro"
   },
   "tags": [
-    "analytics",
-    "bi",
-    "dashboard",
-    "database",
-    "sql"
+    "analytics"
   ]
 }

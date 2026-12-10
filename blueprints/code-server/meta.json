@@ -1,8 +1,8 @@
 {
   "id": "code-server",
   "name": "code-server",
-  "version": "4.121.0",
-  "description": "code-server is a version of VS Code that runs in your browser. Self-host it on your own server with Panara Cloud, which deploys code-server as a Docker Compose service in a few clicks.",
+  "version": "4.149.0",
+  "description": "code-server runs VS Code on a server so you can use it in the browser.",
   "logo": "code-server.png",
   "links": {
     "github": "https://github.com/coder/code-server",
@@ -10,10 +10,7 @@
     "docs": "https://coder.com/docs/code-server"
   },
   "tags": [
-    "ide",
-    "development",
-    "vscode",
-    "self-hosted"
+    "developer-tools"
   ],
   "seoTitle": "code-server Docker Compose Setup",
   "seoDescription": "Run VS Code in your browser. Deploy code-server with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",

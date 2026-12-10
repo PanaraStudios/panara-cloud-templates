@@ -2,7 +2,7 @@
   "id": "adventurelog",
   "name": "AdventureLog",
   "version": "latest",
-  "description": "AdventureLog is an open-source activity tracker with maps, journaling, and Strava integration.",
+  "description": "AdventureLog is a travel tracker for logging trips, places and activities on a map, with a journal and Strava integration.",
   "logo": "adventurelog.svg",
   "links": {
     "github": "https://github.com/seanmorley15/adventurelog",
@@ -10,10 +10,6 @@
     "docs": "https://adventurelog.app/docs/intro/adventurelog_overview.html"
   },
   "tags": [
-    "activity",
-    "maps",
-    "django",
-    "react",
-    "postgres"
+    "productivity"
   ]
 }

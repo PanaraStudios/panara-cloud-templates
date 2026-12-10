@@ -1,8 +1,8 @@
 {
   "id": "cloudreve",
   "name": "Cloudreve",
-  "version": "4.10.1",
-  "description": "Self-hosted file management and sharing system with multi-cloud storage support. Compatible with local, OneDrive, S3, and various cloud providers.",
+  "version": "4.19.1",
+  "description": "Cloudreve is a file management and sharing system that stores files locally or on S3, OneDrive and other providers.",
   "logo": "cloudreve.png",
   "links": {
     "github": "https://github.com/cloudreve/Cloudreve",
@@ -10,9 +10,7 @@
     "docs": "https://docs.cloudreve.org"
   },
   "tags": [
-    "storage",
-    "file-sharing",
-    "cloud",
-    "self-hosted"
+    "file-storage",
+    "file-sharing"
   ]
 }

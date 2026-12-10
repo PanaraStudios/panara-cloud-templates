@@ -1,8 +1,8 @@
 {
   "id": "keycloak",
   "name": "Keycloak",
-  "version": "26.0",
-  "description": "Keycloak is an open-source identity and access management tool with single sign-on (SSO). Self-host it on your own server with Panara Cloud, which deploys Keycloak as a Docker Compose service in a few clicks.",
+  "version": "26.8.2",
+  "description": "Keycloak is an identity and access management server with single sign-on over OpenID Connect, OAuth 2.0 and SAML.",
   "logo": "keycloak.svg",
   "links": {
     "github": "https://github.com/keycloak/keycloak",
@@ -10,11 +10,8 @@
     "docs": "https://www.keycloak.org/documentation"
   },
   "tags": [
-    "authentication",
-    "identity",
-    "sso",
-    "oauth2",
-    "openid-connect"
+    "security",
+    "authentication"
   ],
   "seoTitle": "Keycloak Docker Compose Setup",
   "seoDescription": "Identity and access management with SSO. Deploy Keycloak with Docker Compose on Panara Cloud in minutes – free, open source, self-hosted.",
