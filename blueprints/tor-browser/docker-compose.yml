@@ -1,6 +1,6 @@
 services:
   tor:
-    image: domistyle/tor-browser
+    image: domistyle/tor-browser:v10.5.2
     restart: always
     expose:
       - 5800

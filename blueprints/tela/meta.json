@@ -1,7 +1,7 @@
 {
   "id": "tela",
   "name": "tela",
-  "version": "0.7.0",
+  "version": "0.12.2",
   "description": "tela is a Markdown team wiki with live collaboration, full-text and semantic search, WebDAV sync, public spaces, slide decks, PDF export and a built-in MCP server.",
   "logo": "logo.png",
   "links": {

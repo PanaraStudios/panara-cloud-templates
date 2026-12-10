@@ -1,7 +1,7 @@
 {
   "id": "strapi",
   "name": "Strapi",
-  "version": "v5.33.0",
+  "version": "v5.65.0",
   "description": "Strapi is a headless CMS for building content APIs.",
   "logo": "strapi.svg",
   "links": {

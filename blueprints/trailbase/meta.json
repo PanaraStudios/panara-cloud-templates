@@ -1,7 +1,7 @@
 {
   "id": "trailbase",
   "name": "TrailBase",
-  "version": "latest",
+  "version": "0.32.0",
   "description": "TrailBase is an application server built on Rust, SQLite and Wasmtime, with type-safe APIs, real-time updates, authentication and an admin UI.",
   "logo": "logo.svg",
   "links": {

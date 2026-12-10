@@ -1,7 +1,7 @@
 {
   "id": "speedtest-tracker",
   "name": "Speedtest Tracker",
-  "version": "latest",
+  "version": "1.15.3",
   "description": "Speedtest Tracker runs scheduled internet speed tests and keeps the results in a dashboard.",
   "logo": "speedtest-tracker.svg",
   "links": {

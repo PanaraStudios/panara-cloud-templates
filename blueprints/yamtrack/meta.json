@@ -1,7 +1,7 @@
 {
   "id": "yamtrack",
   "name": "Yamtrack",
-  "version": "latest",
+  "version": "0.6.1",
   "description": "Yamtrack is a media tracker for films, shows, anime, manga, games and books.",
   "logo": "image.png",
   "links": {

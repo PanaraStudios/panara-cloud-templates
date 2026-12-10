@@ -1,7 +1,7 @@
 {
   "id": "valkey",
   "name": "Valkey",
-  "version": "8.1.4",
+  "version": "9.2.1",
   "description": "Valkey is an in-memory key-value data store, a fork of Redis maintained by the Linux Foundation.",
   "logo": "valkey.svg",
   "links": {

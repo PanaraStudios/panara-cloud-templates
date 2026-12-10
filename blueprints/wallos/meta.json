@@ -1,7 +1,7 @@
 {
   "id": "wallos",
   "name": "Wallos",
-  "version": "latest",
+  "version": "5.4.1",
   "description": "Wallos tracks your subscriptions and recurring payments and shows what you spend.",
   "logo": "wallos.png",
   "links": {

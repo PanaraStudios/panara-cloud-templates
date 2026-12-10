@@ -1,7 +1,7 @@
 {
   "id": "verdaccio",
   "name": "Verdaccio",
-  "version": "6",
+  "version": "6.11.4",
   "description": "Verdaccio is a lightweight private npm registry and proxy.",
   "logo": "verdaccio.svg",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "typesense",
   "name": "Typesense",
-  "version": "29.0",
+  "version": "30.2",
   "description": "Typesense is a typo-tolerant search engine for building fast search into your apps.",
   "logo": "typesense.png",
   "links": {

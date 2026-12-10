@@ -1,7 +1,7 @@
 {
   "id": "web-check",
   "name": "Web-Check",
-  "version": "latest",
+  "version": "2.4.7",
   "description": "Web-Check analyses a website and shows its DNS, SSL, headers, security settings, performance and more.",
   "logo": "logo.png",
   "links": {

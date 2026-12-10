@@ -1,7 +1,7 @@
 {
   "id": "trek",
   "name": "TREK",
-  "version": "3.3.0",
+  "version": "5.2.2",
   "description": "TREK is a trip planner with task boards, budgets, packing lists, interactive maps, real-time collaboration and OIDC sign-in.",
   "logo": "trek.png",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "syncthing",
   "name": "Syncthing",
-  "version": "latest",
+  "version": "2.2.0",
   "description": "Syncthing keeps files in sync between your devices, peer to peer.",
   "logo": "syncthing.svg",
   "links": {

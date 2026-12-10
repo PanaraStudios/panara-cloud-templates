@@ -1,7 +1,7 @@
 {
   "id": "unleash",
   "name": "Unleash",
-  "version": "7.4.0",
+  "version": "8.3.1",
   "description": "Unleash is a feature flag and feature management platform.",
   "logo": "unleash.png",
   "links": {

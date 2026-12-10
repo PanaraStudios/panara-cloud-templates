@@ -1,7 +1,7 @@
 {
   "id": "trmnl-larapaper",
   "name": "LaraPaper",
-  "version": "0.46.0",
+  "version": "0.51.0",
   "description": "LaraPaper is a bring-your-own-server application for managing TRMNL e-ink displays and their content.",
   "logo": "larapaper.svg",
   "links": {

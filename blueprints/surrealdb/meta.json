@@ -1,7 +1,7 @@
 {
   "id": "surrealdb",
   "name": "SurrealDB",
-  "version": "2.3.10",
+  "version": "4.0.2",
   "description": "SurrealDB is a multi-model database for relational, document, graph, time-series, vector and geospatial data.",
   "logo": "surrealdb.svg",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "supabase",
   "name": "Supabase",
-  "version": "2026.08.03-3 / panara-cloud >= 0.22.5",
+  "version": "1.40.2",
   "description": "Supabase is a backend platform built on PostgreSQL, with authentication, an instant API, real-time subscriptions, storage and edge functions.",
   "links": {
     "github": "https://github.com/supabase/supabase",

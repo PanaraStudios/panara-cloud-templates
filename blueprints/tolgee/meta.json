@@ -1,7 +1,7 @@
 {
   "id": "tolgee",
   "name": "Tolgee",
-  "version": "latest",
+  "version": "3.254.2",
   "description": "Tolgee is a web-based localisation platform for developers and translators, with in-context editing.",
   "logo": "tolgee.svg",
   "links": {

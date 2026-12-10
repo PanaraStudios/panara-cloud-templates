@@ -1,7 +1,7 @@
 {
   "id": "statping-ng",
   "name": "Statping-NG",
-  "version": "latest",
+  "version": "0.90.78",
   "description": "Statping-ng is a status page that monitors websites and applications and keeps their health history.",
   "logo": "statping-ng.png",
   "links": {

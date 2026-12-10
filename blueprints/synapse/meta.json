@@ -1,7 +1,7 @@
 {
   "id": "synapse",
   "name": "Synapse",
-  "version": "v1.156.0",
+  "version": "v1.167.0",
   "description": "Synapse is the reference Matrix homeserver.",
   "logo": "synapse.svg",
   "links": {

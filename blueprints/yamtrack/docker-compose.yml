@@ -1,6 +1,6 @@
 services:
   yamtrack:
-    image: ghcr.io/fuzzygrim/yamtrack
+    image: ghcr.io/fuzzygrim/yamtrack:v0.6.1
     restart: unless-stopped
     depends_on:
       - redis

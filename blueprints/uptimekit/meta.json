@@ -1,7 +1,7 @@
 {
   "id": "uptimekit",
   "name": "UptimeKit",
-  "version": "5.2.1",
+  "version": "5.2.4",
   "description": "UptimeKit is an uptime monitoring tool with status pages and distributed checks.",
   "logo": "uptimekit.svg",
   "links": {

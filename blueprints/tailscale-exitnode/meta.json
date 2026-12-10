@@ -1,7 +1,7 @@
 {
   "id": "tailscale-exitnode",
   "name": "Tailscale Exit Node",
-  "version": "1.0.0",
+  "version": "1.104.7",
   "description": "Runs a Tailscale node that other devices in your tailnet can use as an exit node for their internet traffic.",
   "logo": "tailscale-exitnode.svg",
   "links": {

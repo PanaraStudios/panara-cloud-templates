@@ -1,7 +1,7 @@
 {
   "id": "wallabag",
   "name": "wallabag",
-  "version": "2.6.14",
+  "version": "2.6.19",
   "description": "wallabag is a read-it-later app for saving web articles to read later.",
   "logo": "wallabag.svg",
   "links": {

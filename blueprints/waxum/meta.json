@@ -1,7 +1,7 @@
 {
   "id": "waxum",
   "name": "Waxum",
-  "version": "0.13.5",
+  "version": "0.17.0",
   "description": "Waxum is a WhatsApp REST API gateway written in Rust, with several sessions, SQLite, PostgreSQL or MySQL storage and many endpoints.",
   "logo": "waxum.png",
   "links": {

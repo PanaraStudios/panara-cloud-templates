@@ -3,7 +3,7 @@
   "name": "Trilium Notes",
   "description": "Trilium Notes is a hierarchical note-taking app for building large personal knowledge bases.",
   "logo": "trilium.png",
-  "version": "latest",
+  "version": "0.63.7",
   "links": {
     "github": "https://github.com/zadam/trilium",
     "website": "https://github.com/zadam/trilium",

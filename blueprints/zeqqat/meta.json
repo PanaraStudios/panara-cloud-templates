@@ -1,7 +1,7 @@
 {
   "id": "zeqqat",
   "name": "Zeqqat",
-  "version": "latest",
+  "version": "0.9.35",
   "description": "Zeqqat is an MCP gateway that gives AI agents permission-scoped, logged access to a hosting panel's API. It is built for another panel and does not manage Panara Cloud.",
   "logo": "zeqqat.svg",
   "links": {

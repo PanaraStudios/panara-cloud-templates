@@ -1,7 +1,7 @@
 {
   "id": "tianji",
   "name": "Tianji",
-  "version": "latest",
+  "version": "0.2.0",
   "description": "Tianji combines lightweight web analytics, uptime monitoring and server status in one app.",
   "logo": "logo.svg",
   "links": {

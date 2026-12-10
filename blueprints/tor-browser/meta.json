@@ -1,7 +1,7 @@
 {
   "id": "tor-browser",
   "name": "Tor Browser",
-  "version": "latest",
+  "version": "10.5.2",
   "description": "Tor Browser in a container, used through a web VNC client (noVNC) or a VNC client.",
   "logo": "image.png",
   "links": {

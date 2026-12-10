@@ -1,6 +1,6 @@
 services:
   windshift:
-    image: ghcr.io/windshiftapp/windshift:v0.9.3
+    image: ghcr.io/windshiftapp/windshift:v0.9.6
     restart: unless-stopped
     environment:
       - BASE_URL=https://${DOMAIN}
@@ -23,7 +23,7 @@ services:
         condition: service_healthy
 
   db:
-    image: postgres:17.4
+    image: postgres:17.12
     restart: unless-stopped
     environment:
       - POSTGRES_USER=${POSTGRES_USER}

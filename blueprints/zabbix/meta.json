@@ -1,7 +1,7 @@
 {
   "id": "zabbix",
   "name": "Zabbix",
-  "version": "7.4",
+  "version": "alpine-8.0-latest",
   "description": "Zabbix is a monitoring platform for networks, servers, virtual machines and cloud services; this template includes PostgreSQL, the web front end, SNMP traps and the Java gateway.",
   "logo": "image.png",
   "links": {

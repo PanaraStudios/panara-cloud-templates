@@ -1,7 +1,7 @@
 {
   "id": "vikunja",
   "name": "Vikunja",
-  "version": "0.23.0",
+  "version": "2.8.0",
   "description": "Vikunja is a to-do list and task management app with lists, kanban boards and Gantt charts.",
   "logo": "image.png",
   "links": {

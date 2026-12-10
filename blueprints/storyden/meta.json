@@ -1,7 +1,7 @@
 {
   "id": "storyden",
   "name": "Storyden",
-  "version": "latest",
+  "version": "1.26.17",
   "description": "Storyden is forum software for building communities, with a wiki-style library.",
   "logo": "storyden.png",
   "links": {

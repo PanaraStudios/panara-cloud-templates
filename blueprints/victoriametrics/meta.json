@@ -1,7 +1,7 @@
 {
   "id": "victoriametrics",
   "name": "VictoriaMetrics",
-  "version": "v1.108.1",
+  "version": "v1.158.0",
   "description": "VictoriaMetrics is a time series database and monitoring solution compatible with Prometheus.",
   "logo": "victoriametrics.png",
   "links": {

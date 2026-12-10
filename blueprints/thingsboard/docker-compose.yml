@@ -1,6 +1,6 @@
 services:
   thingsboard:
-    image: thingsboard/tb-node:4.3.1.1
+    image: thingsboard/tb-node:4.4.0.2
     restart: unless-stopped
     depends_on:
       thingsboard-db:
@@ -27,7 +27,7 @@ services:
       start_period: 300s
 
   thingsboard-init:
-    image: thingsboard/tb-node:4.3.1.1
+    image: thingsboard/tb-node:4.4.0.2
     restart: on-failure
     # The image runs as the non-root "thingsboard" user, which cannot write
     # the install marker to the freshly created (root-owned) /data volume.

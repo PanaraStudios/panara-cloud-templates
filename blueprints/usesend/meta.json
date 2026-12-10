@@ -1,7 +1,7 @@
 {
   "id": "usesend",
   "name": "useSend",
-  "version": "latest",
+  "version": "1.10.4",
   "description": "useSend is an email platform for sending transactional and marketing email through Amazon SES.",
   "logo": "usesend.png",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "wakapi",
   "name": "Wakapi",
-  "version": "latest",
+  "version": "2.19.0",
   "description": "Wakapi is a WakaTime-compatible backend that tracks your coding activity and shows statistics.",
   "logo": "wakapi.svg",
   "links": {

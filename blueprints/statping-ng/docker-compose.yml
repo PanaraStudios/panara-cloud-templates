@@ -1,6 +1,6 @@
 services:
   statping-ng:
-    image: adamboutcher/statping-ng:latest
+    image: adamboutcher/statping-ng:v0.90.78
     restart: unless-stopped
     environment:
       - TZ=${TZ}

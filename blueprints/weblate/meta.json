@@ -1,7 +1,7 @@
 {
   "id": "weblate",
   "name": "Weblate",
-  "version": "2026.7.1.1",
+  "version": "2026.12.1.0",
   "description": "Weblate is a web-based continuous localisation platform with version control integration and quality checks.",
   "logo": "weblate.svg",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "windshift",
   "name": "Windshift",
-  "version": "v0.9.3",
+  "version": "v0.9.6",
   "description": "Windshift is a work management platform with projects, tasks, sprints and team collaboration.",
   "logo": "windshift.png",
   "links": {

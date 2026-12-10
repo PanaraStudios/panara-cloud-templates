@@ -3,7 +3,7 @@
 
 services:
   trailbase:
-    image: trailbase/trailbase:latest
+    image: trailbase/trailbase:v0.32.0
     restart: unless-stopped
     volumes:
       - trailbase-data:/app/traildepot

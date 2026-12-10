@@ -1,6 +1,6 @@
 services:
   wallos:
-    image: bellamy/wallos:latest
+    image: bellamy/wallos:v5.4.1
     expose:
       - '80'
     environment:

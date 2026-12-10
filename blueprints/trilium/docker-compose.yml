@@ -1,6 +1,6 @@
 services:
   trilium:
-    image: zadam/trilium:latest
+    image: zadam/trilium:0.63.7
     expose:
       - 8080
     restart: always

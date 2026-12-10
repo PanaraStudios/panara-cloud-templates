@@ -1,7 +1,7 @@
 {
   "id": "terarouter",
   "name": "Tera Router",
-  "version": "v1.23.0",
+  "version": "v1.28.0",
   "description": "Tera Router is an AI gateway with one OpenAI- and Anthropic-compatible endpoint in front of your providers, with routing, model catalogues and cost analytics.",
   "logo": "tera.png",
   "links": {

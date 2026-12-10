@@ -25,7 +25,7 @@ services:
       - wupnext-db:/app/db
 
   wupnext-worker:
-    image: docker.io/javierlnmn/wupnext:latest
+    image: docker.io/javierlnmn/wupnext:0.2.0
     restart: unless-stopped
     command: python manage.py qcluster
     environment:

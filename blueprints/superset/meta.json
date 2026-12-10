@@ -1,7 +1,7 @@
 {
   "id": "superset",
   "name": "Apache Superset",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "description": "Apache Superset is a data exploration and visualisation platform for dashboards and SQL queries.",
   "logo": "superset.svg",
   "links": {

@@ -30,7 +30,7 @@ services:
     command: ["redis-server", "--maxmemory-policy", "noeviction"]
 
   usesend-storage-prod:
-    image: pgsty/minio:RELEASE.2026-06-18T00-00-00Z
+    image: pgsty/minio:RELEASE.2026-08-04T00-00-00Z
 
     expose:
       - 9002
@@ -44,7 +44,7 @@ services:
     command: -c 'mkdir -p /data/usesend && minio server /data --console-address ":9001" --address ":9002"'
 
   usesend:
-    image: usesend/usesend:latest
+    image: usesend/usesend:v1.10.4
     restart: always
     expose:
       - ${PORT:-3000}

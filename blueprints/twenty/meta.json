@@ -1,7 +1,7 @@
 {
   "id": "twenty",
   "name": "Twenty",
-  "version": "latest",
+  "version": "2.71.0",
   "description": "Twenty is a CRM for managing companies, people and opportunities, with a customisable data model and API.",
   "logo": "twenty.svg",
   "links": {

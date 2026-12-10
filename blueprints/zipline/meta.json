@@ -1,7 +1,7 @@
 {
   "id": "zipline",
   "name": "Zipline",
-  "version": "v3.7.9",
+  "version": "4.8.4",
   "description": "Zipline is a file and screenshot upload server that works with ShareX and similar tools, with a URL shortener.",
   "logo": "zipline.png",
   "links": {

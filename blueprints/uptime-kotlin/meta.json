@@ -1,7 +1,7 @@
 {
   "id": "uptime-kotlin",
   "name": "Uptime Kotlin",
-  "version": "1.5.0",
+  "version": "1.6.5",
   "description": "Uptime Kotlin is a monitoring tool that checks the uptime of your websites and services, with status pages.",
   "logo": "uptime-kotlin.png",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "wordpress",
   "name": "WordPress",
-  "version": "latest",
+  "version": "7.1.5",
   "description": "WordPress is a content management system for publishing websites and blogs.",
   "logo": "wordpress.png",
   "links": {

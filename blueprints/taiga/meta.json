@@ -1,7 +1,7 @@
 {
   "id": "taiga",
   "name": "Taiga",
-  "version": "latest",
+  "version": "1.31",
   "description": "Taiga is a project management platform for agile teams, with scrum and kanban boards.",
   "logo": "logo.png",
   "links": {

@@ -1,7 +1,7 @@
 
 services:
   app:
-    image: tolgee/tolgee:latest
+    image: tolgee/tolgee:v3.254.2
     volumes:
       - ../files/data:/data
     expose:
