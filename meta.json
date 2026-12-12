@@ -1883,22 +1883,6 @@
     ]
   },
   {
-    "id": "creed",
-    "name": "Creed",
-    "version": "e9b096d",
-    "description": "Creed keeps one personal context file that AI agents read before answering and propose updates to; it needs an external Supabase project.",
-    "logo": "creed.svg",
-    "links": {
-      "github": "https://github.com/hpbrn/creed",
-      "website": "https://creed.md",
-      "docs": "https://docs.creed.md/"
-    },
-    "tags": [
-      "ai",
-      "mcp"
-    ]
-  },
-  {
     "id": "crowdsec",
     "name": "CrowdSec",
     "version": "latest",
@@ -2547,22 +2531,6 @@
     ]
   },
   {
-    "id": "emaki-video-starter",
-    "name": "Seedance Video Generator",
-    "version": "1.0.0",
-    "description": "A one-page text-to-video and image-to-video app that uses the Seedance API from emaki; it needs an emaki API key.",
-    "logo": "emaki-video-starter.png",
-    "links": {
-      "github": "https://github.com/hanshs474/emaki-video-starter",
-      "website": "https://emaki.ai/seedance-2-5",
-      "docs": "https://emaki.readthedocs.io/"
-    },
-    "tags": [
-      "ai",
-      "video"
-    ]
-  },
-  {
     "id": "emby",
     "name": "Emby",
     "version": "4.9.1.17",
@@ -2994,22 +2962,6 @@
     "seoTitle": "Firefly III Docker Compose Setup",
     "seoDescription": "Personal finance manager for budgets and expenses. Deploy Firefly III with Docker Compose on Panara Cloud in minutes \u2013 free, open source, self-hosted.",
     "newConfig": true
-  },
-  {
-    "id": "fitv-video-starter",
-    "name": "Image to Video Generator",
-    "version": "1.0.0",
-    "description": "A one-page image-to-video app that uses the Free Image to Video API; it needs an API key from that service.",
-    "logo": "fitv-video-starter.png",
-    "links": {
-      "github": "https://github.com/hanshs474/fitv-video-starter",
-      "website": "https://freeimagetovideo.ai/",
-      "docs": "https://freeimagetovideo.readthedocs.io/en/latest/"
-    },
-    "tags": [
-      "ai",
-      "video"
-    ]
   },
   {
     "id": "fivem",
@@ -4523,21 +4475,6 @@
     ]
   },
   {
-    "id": "kavel-image-starter",
-    "name": "Kavel Image Starter",
-    "version": "1.1.0",
-    "description": "A one-page text-to-image app that uses the Kavel API; it runs on Kavel's free tier or with your own API key.",
-    "logo": "kavel-image-starter.png",
-    "links": {
-      "github": "https://github.com/hanshs474/kavel-image-starter",
-      "website": "https://www.kavel.ai",
-      "docs": "https://kavel.readthedocs.io/"
-    },
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "kavita",
     "name": "Kavita",
     "version": "0.9.1",
@@ -5334,22 +5271,6 @@
     },
     "tags": [
       "monitoring"
-    ]
-  },
-  {
-    "id": "marketing-dashboard",
-    "name": "Marketing Dashboard",
-    "version": "latest",
-    "description": "A marketing operations dashboard for product-led growth, checkout analytics, paid media, SEO signals and Stripe readiness.",
-    "logo": "logo.svg",
-    "links": {
-      "github": "https://github.com/abel-yelin/marketing-dashboard",
-      "website": "https://github.com/abel-yelin/marketing-dashboard",
-      "docs": "https://github.com/abel-yelin/marketing-dashboard/blob/main/docs/production-deployment.md"
-    },
-    "tags": [
-      "analytics",
-      "marketing"
     ]
   },
   {
@@ -9977,22 +9898,6 @@
     "tags": [
       "monitoring",
       "metrics"
-    ]
-  },
-  {
-    "id": "zeqqat",
-    "name": "Zeqqat",
-    "version": "0.9.35",
-    "description": "Zeqqat is an MCP gateway that gives AI agents permission-scoped, logged access to a hosting panel's API. It is built for another panel and does not manage Panara Cloud.",
-    "logo": "zeqqat.svg",
-    "links": {
-      "github": "https://github.com/zeqqat/zeqqat",
-      "website": "https://zeqqat.com",
-      "docs": "https://zeqqat.com/docs/self-host"
-    },
-    "tags": [
-      "ai",
-      "mcp"
     ]
   },
   {
