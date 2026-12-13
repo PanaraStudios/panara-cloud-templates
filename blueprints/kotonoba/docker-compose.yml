@@ -1,12 +1,14 @@
 services:
   kotonoba:
-    image: ghcr.io/trixtylab/kotonoba:1.0.19
+    image: ghcr.io/trixtylab/kotonoba:1.2.3
     restart: unless-stopped
     environment:
       NODE_ENV: production
       DB_PATH: ${DB_PATH}
       UPLOAD_DIR: ${UPLOAD_DIR}
       JWT_SECRET: ${JWT_SECRET}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+      BACKUP_ENCRYPTION_KEY: ${BACKUP_ENCRYPTION_KEY}
       SITE_URL: ${SITE_URL}
       ADMIN_DOMAIN: ${ADMIN_DOMAIN}
     volumes:

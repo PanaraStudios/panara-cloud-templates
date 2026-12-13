@@ -1,6 +1,6 @@
 services:
   frameleaf:
-    image: ghcr.io/frameleaf/frameleaf-server:frameleaf-v1.2.3
+    image: ghcr.io/frameleaf/frameleaf-server:frameleaf-v1.3.11
     restart: unless-stopped
     expose:
       - 2283
@@ -26,7 +26,7 @@ services:
       disable: false
 
   frameleaf-machine-learning:
-    image: ghcr.io/frameleaf/frameleaf-machine-learning:frameleaf-v1.2.3
+    image: ghcr.io/frameleaf/frameleaf-machine-learning:frameleaf-v1.3.11
     restart: unless-stopped
     volumes:
       - frameleaf-model-cache:/cache
@@ -39,17 +39,18 @@ services:
       disable: false
 
   frameleaf-database:
-    image: ghcr.io/frameleaf/frameleaf-postgres:19beta4-pgvector0.8.7@sha256:7b155ed85302ab66c1022309f1f70f0b79f98f70bd52af8d7d3611a0cbf08cf0
+    image: ghcr.io/frameleaf/frameleaf-postgres:19.0-pgvector0.8.7@sha256:2f2403e2215ffbdec795220b63fd0c8bbbf52f5dc6114e2e2f7ecf651c95fde7
     restart: unless-stopped
     environment:
       POSTGRES_PASSWORD: ${DB_PASSWORD}
       POSTGRES_USER: ${DB_USERNAME}
       POSTGRES_DB: ${DB_DATABASE_NAME}
       POSTGRES_INITDB_ARGS: "--data-checksums"
+    command: ['postgres', '-c', 'wal_compression=zstd', '-c', 'checkpoint_timeout=15min', '-c', 'checkpoint_completion_target=0.9', '-c', 'max_wal_size=4GB', '-c', 'wal_buffers=32MB', '-c', 'random_page_cost=1.1', '-c', 'effective_io_concurrency=200', '-c', 'autovacuum_naptime=15s', '-c', 'autovacuum_vacuum_cost_limit=1000', '-c', 'autovacuum_vacuum_cost_delay=2ms', '-c', 'log_lock_waits=on', '-c', 'max_connections=200']
     volumes:
       # PostgreSQL 18+ layout: mount /var/lib/postgresql, not /var/lib/postgresql/data
       - frameleaf-postgres:/var/lib/postgresql
-    shm_size: 128mb
+    shm_size: 512mb
     healthcheck:
       test: ["CMD-SHELL", "pg_isready --host=127.0.0.1 --dbname=\"$${POSTGRES_DB}\" --username=\"$${POSTGRES_USER}\" && /usr/local/bin/healthcheck.sh"]
       interval: 30s

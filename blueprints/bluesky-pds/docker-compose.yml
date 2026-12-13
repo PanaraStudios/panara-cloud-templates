@@ -1,6 +1,6 @@
 services:
   pds:
-    image: 'ghcr.io/bluesky-social/pds:0.4.182'
+    image: 'ghcr.io/bluesky-social/pds:0.4.5069'
     volumes:
       - pds-data:/pds
     environment:
@@ -33,7 +33,7 @@ services:
         echo "Creating an empty pds.env file so pdsadmin works..."
         touch /pds/pds.env
         echo "Launching PDS, enjoy!..."
-        exec node --enable-source-maps index.js
+        exec node --enable-source-maps index.ts
       '
     healthcheck:
       test:

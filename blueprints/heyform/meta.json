@@ -1,7 +1,7 @@
 {
   "id": "heyform",
   "name": "HeyForm",
-  "version": "v0.1.0",
+  "version": "v3.0.8",
   "description": "HeyForm is a builder for conversational forms, surveys, quizzes and polls.",
   "logo": "heyform.svg",
   "links": {

@@ -1,8 +1,13 @@
 services:
   baserow:
-    image: baserow/baserow:1.25.2
+    image: baserow/baserow:3.0.1
     environment:
       BASEROW_PUBLIC_URL: "http://${BASEROW_HOST}"
+      # 3.x adds a separate export worker that pushes the all-in-one image past 2 GB;
+      # run export jobs on the single celery worker and two API workers instead of three.
+      BASEROW_AMOUNT_OF_WORKERS: "1"
+      BASEROW_RUN_MINIMAL: "yes"
+      BASEROW_AMOUNT_OF_GUNICORN_WORKERS: "2"
     volumes:
       - baserow_data:/baserow/data
 volumes:

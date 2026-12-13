@@ -1,7 +1,7 @@
 {
   "id": "baserow",
   "name": "Baserow",
-  "version": "1.25.2",
+  "version": "3.0.1",
   "description": "Baserow is a no-code database tool for building databases and apps in a spreadsheet-like interface.",
   "logo": "baserow.webp",
   "links": {

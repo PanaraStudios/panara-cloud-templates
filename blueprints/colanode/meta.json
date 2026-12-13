@@ -1,7 +1,7 @@
 {
   "id": "colanode",
   "name": "Colanode",
-  "version": "v0.1.6",
+  "version": "0.4.7",
   "description": "Colanode is a local-first collaboration workspace with chat, documents and databases; this template runs its server.",
   "logo": "logo.svg",
   "links": {

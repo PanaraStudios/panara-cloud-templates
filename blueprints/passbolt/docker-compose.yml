@@ -19,7 +19,7 @@
 
 services:
   passbolt:
-    image: passbolt/passbolt:latest-ce
+    image: passbolt/passbolt:5.19.0-1-ce
     environment:
       APP_FULL_BASE_URL: ${PASSBOLT_APP_FULL_BASE_URL}
       DATASOURCES_DEFAULT_HOST: ${PASSBOLT_DB_HOST}

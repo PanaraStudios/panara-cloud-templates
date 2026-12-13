@@ -1,7 +1,7 @@
 {
   "id": "calibre-web",
   "name": "Calibre-Web",
-  "version": "latest",
+  "version": "0.6.27",
   "description": "Calibre-Web is a web interface for browsing, reading and downloading e-books from a Calibre library.",
   "logo": "image.png",
   "links": {

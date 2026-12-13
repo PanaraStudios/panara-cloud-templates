@@ -1,7 +1,7 @@
 {
   "id": "yourls",
   "name": "YOURLS",
-  "version": "1.9.2",
+  "version": "1.10.6",
   "description": "YOURLS (Your Own URL Shortener) is a PHP URL shortener with statistics and plugins.",
   "logo": "yourls.svg",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "inngest",
   "name": "Inngest",
-  "version": "v1.12.1",
+  "version": "v1.53.0",
   "description": "Inngest runs event-driven background functions and workflows with retries, scheduling and observability.",
   "logo": "inngest.svg",
   "links": {

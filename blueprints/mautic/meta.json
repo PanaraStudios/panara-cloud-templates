@@ -1,7 +1,7 @@
 {
   "id": "mautic",
   "name": "Mautic",
-  "version": "5.1.1",
+  "version": "7.2.3",
   "description": "Mautic is a marketing automation platform for landing pages, forms, email campaigns and contact nurturing.",
   "logo": "mautic.svg",
   "links": {

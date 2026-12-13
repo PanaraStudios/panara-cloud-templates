@@ -1,6 +1,8 @@
 [variables]
 main_domain = "${domain}"
 jwt_secret = "${password:32}"
+encryption_key = "${password:48}"
+backup_encryption_key = "${hash:64}"
 
 [config]
 env = [
@@ -8,6 +10,8 @@ env = [
   "DB_PATH=/app/data/kotonoba.db",
   "UPLOAD_DIR=/app/data/uploads",
   "JWT_SECRET=${jwt_secret}",
+  "ENCRYPTION_KEY=${encryption_key}",
+  "BACKUP_ENCRYPTION_KEY=${backup_encryption_key}",
   "SITE_URL=https://${main_domain}",
   "ADMIN_DOMAIN=${main_domain}"
 ]

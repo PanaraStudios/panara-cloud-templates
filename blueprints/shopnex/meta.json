@@ -1,7 +1,7 @@
 {
   "id": "shopnex",
   "name": "ShopNex",
-  "version": "v0.13.1",
+  "version": "v0.18.0",
   "description": "ShopNex is an e-commerce platform with an admin, storefront, hosted checkout and Stripe payments.",
   "logo": "shopnex.svg",
   "links": {

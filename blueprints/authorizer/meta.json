@@ -1,7 +1,7 @@
 {
   "id": "authorizer",
   "name": "Authorizer",
-  "version": "1.4.4",
+  "version": "2.5.2",
   "description": "Authorizer is an authentication and authorization server for adding sign-up, login and roles to your applications.",
   "logo": "logo.png",
   "links": {

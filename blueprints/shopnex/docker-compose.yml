@@ -17,7 +17,7 @@ services:
       retries: 10
 
   shopnex:
-    image: ghcr.io/shopnex-ai/shopnex:${SHOPNEX_VERSION:-v0.13.1}
+    image: ghcr.io/shopnex-ai/shopnex:${SHOPNEX_VERSION:-v0.18.0}
     pull_policy: always
     restart: unless-stopped
     depends_on:
@@ -36,7 +36,7 @@ services:
       SHOPNEX_BUNDLED_APPS: docker
 
   stripe:
-    image: ghcr.io/shopnex-ai/shopnex-stripe:${SHOPNEX_VERSION:-v0.13.1}
+    image: ghcr.io/shopnex-ai/shopnex-stripe:${SHOPNEX_VERSION:-v0.18.0}
     pull_policy: always
     restart: unless-stopped
     volumes:
@@ -45,6 +45,7 @@ services:
       STRIPE_APP_URL: ${STRIPE_APP_URL:-http://localhost:4600}
       SHOPNEX_INTERNAL_URL: http://shopnex:3000
       DATA_DIR: /data
+      STRIPE_APP_KEY: ${STRIPE_APP_KEY}
 
 volumes:
   db:

@@ -1,24 +1,27 @@
 services:
   obscura-cdp:
-    image: h4ckf0r0day/obscura:0.2.1
+    image: h4ckf0r0day/obscura:0.2.9
     restart: unless-stopped
     command: ["serve", "--host", "0.0.0.0", "--port", "9222", "--stealth", "--storage-dir", "/data"]
+    environment:
+      OBSCURA_CDP_TOKEN: ${OBSCURA_API_TOKEN}
     expose:
       - "9222"
     volumes:
       - obscura-data:/data
 
   obscura-mcp:
-    image: h4ckf0r0day/obscura:0.2.1
+    image: h4ckf0r0day/obscura:0.2.9
     restart: unless-stopped
     command: ["mcp", "--http", "--host", "0.0.0.0", "--port", "3000", "--stealth"]
     environment:
+      OBSCURA_MCP_TOKEN: ${OBSCURA_API_TOKEN}
       OBSCURA_MCP_ALLOWED_ORIGINS: https://${OBSCURA_HOST}
     expose:
       - "3000"
 
   caddy:
-    image: caddy:2.10.2-alpine
+    image: caddy:2.11.9-alpine
     restart: unless-stopped
     environment:
       OBSCURA_HOST: ${OBSCURA_HOST}

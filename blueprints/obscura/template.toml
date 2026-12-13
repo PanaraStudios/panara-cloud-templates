@@ -49,11 +49,17 @@ content = """
         }
 
         handle @authorizedByHeader {
-            reverse_proxy obscura-cdp:9222
+            reverse_proxy obscura-cdp:9222 {
+                header_up Host {upstream_hostport}
+                header_up Authorization "Bearer {$OBSCURA_API_TOKEN}"
+            }
         }
 
         handle @authorizedByQuery {
-            reverse_proxy obscura-cdp:9222
+            reverse_proxy obscura-cdp:9222 {
+                header_up Host {upstream_hostport}
+                header_up Authorization "Bearer {$OBSCURA_API_TOKEN}"
+            }
         }
 
         respond "Unauthorized" 401

@@ -1,6 +1,6 @@
 services:
   surrealdb:
-    image: surrealdb/surrealdb:v2
+    image: surrealdb/surrealdb:v2.7.0
     expose:
       - 8000
     volumes:
@@ -10,7 +10,7 @@ services:
     user: root
 
   open_notebook:
-    image: lfnovo/open_notebook:latest
+    image: lfnovo/open_notebook:1.16.0
     expose:
       - 8502
     environment:

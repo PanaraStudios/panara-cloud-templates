@@ -1,7 +1,7 @@
 {
   "id": "collabora-office",
   "name": "Collabora Online",
-  "version": "latest",
+  "version": "26.04.6.2.1",
   "description": "Collabora Online is an online office suite for editing documents, spreadsheets and presentations, based on LibreOffice.",
   "logo": "logo.svg",
   "links": {

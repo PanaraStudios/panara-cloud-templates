@@ -1,15 +1,15 @@
 services:
   heyform:
-    image: heyform/community-edition:v0.1.0
+    image: heyform/community-edition:v3.0.8
     restart: always
     volumes:
       # Persist uploaded images
-      - heyform-data:/app/static/upload
+      - heyform-data:/app/packages/server/static/upload
     depends_on:
       - mongo
       - keydb
     expose:
-      - 8000
+      - 9157
     env_file:
       - .env
     environment:

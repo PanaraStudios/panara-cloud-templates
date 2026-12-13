@@ -1,5 +1,6 @@
 [variables]
 main_domain = "${domain}"
+secret_key = "${password:64}"
 
 [config]
 mounts = []
@@ -11,3 +12,4 @@ host = "${main_domain}"
 
 [config.env]
 DOMAIN_NAME = "${main_domain}"
+PENPOT_SECRET_KEY = "${secret_key}"

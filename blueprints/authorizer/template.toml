@@ -3,6 +3,9 @@ main_domain = "${domain}"
 db_password = "${password:16}"
 admin_secret = "${password:32}"
 jwt_secret = "${password:32}"
+encryption_key = "${password:32}"
+client_id = "${uuid}"
+client_secret = "${password:32}"
 
 [config]
 [[config.domains]]
@@ -11,6 +14,10 @@ port = 8080
 host = "${main_domain}"
 
 [config.env]
+AUTHORIZER_URL = "https://${main_domain}"
 DB_PASSWORD = "${db_password}"
 ADMIN_SECRET = "${admin_secret}"
-JWT_SECRET = "${jwt_secret}" 
+JWT_SECRET = "${jwt_secret}"
+ENCRYPTION_KEY = "${encryption_key}"
+CLIENT_ID = "${client_id}"
+CLIENT_SECRET = "${client_secret}"

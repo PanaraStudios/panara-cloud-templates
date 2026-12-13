@@ -1,7 +1,7 @@
 {
   "id": "obscura",
   "name": "Obscura Browser",
-  "version": "0.2.1",
+  "version": "0.2.9",
   "description": "Obscura is a headless browser for AI agents with authenticated remote MCP and Chrome DevTools Protocol endpoints.",
   "logo": "obscura.png",
   "links": {

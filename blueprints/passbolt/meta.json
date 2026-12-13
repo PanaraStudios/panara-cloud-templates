@@ -1,7 +1,7 @@
 {
   "id": "passbolt",
   "name": "Passbolt",
-  "version": "latest-ce",
+  "version": "5.19.0",
   "description": "Passbolt is a password manager built for teams, with end-to-end encryption and sharing.",
   "logo": "passbolt.svg",
   "links": {

@@ -1,7 +1,7 @@
 {
   "id": "bluesky-pds",
   "name": "Bluesky PDS",
-  "version": "0.4.182",
+  "version": "0.4.5069",
   "description": "A Bluesky Personal Data Server (PDS) hosts your own accounts and data on the AT Protocol network.",
   "logo": "bluesky-pds.svg",
   "links": {

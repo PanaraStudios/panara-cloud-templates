@@ -1,6 +1,6 @@
 services:
   master:
-    image: chrislusf/seaweedfs:4.02
+    image: chrislusf/seaweedfs:4.57
     command: >
       -v=0
       master
@@ -8,12 +8,13 @@ services:
       -ip=master
       -ip.bind=0.0.0.0
       -port=9333
-      -mdir=/data/master
+      -mdir=/data
+    # The image drops to the seaweed user and only fixes ownership of /data itself, not of volumes mounted below it.
     volumes:
-      - seaweedfs-master:/data/master
+      - seaweedfs-master:/data
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "wget", "-q", "--spider", "http://localhost:9333"]
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:9333/cluster/status"]
       interval: 30s
       timeout: 10s
       retries: 3
@@ -27,16 +28,16 @@ services:
           memory: 256M
 
   volume:
-    image: chrislusf/seaweedfs:4.02
+    image: chrislusf/seaweedfs:4.57
     command: >
       -v=0
       volume
       -mserver="master:9333"
       -port=8080
-      -dir=/data/volume
+      -dir=/data
       -max=100
     volumes:
-      - seaweedfs-volume:/data/volume
+      - seaweedfs-volume:/data
     depends_on:
       master:
         condition: service_healthy
@@ -51,7 +52,7 @@ services:
           memory: 512M
 
   filer:
-    image: chrislusf/seaweedfs:4.02
+    image: chrislusf/seaweedfs:4.57
     command: >
       -v=0
       filer
@@ -74,7 +75,7 @@ services:
     #   - "traefik.http.middlewares.basic-auth.basicauth.users=admin:$$apr1$$aLLYxhdC$$ZAW26eJfBRC8qWjCkcZns."
     #   - "traefik.http.routers.service-name.middlewares=basic-auth"
     healthcheck:
-      test: ["CMD", "wget", "-q", "--spider", "http://localhost:8888"]
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8888/"]
       interval: 30s
       timeout: 10s
       retries: 3
@@ -88,7 +89,7 @@ services:
       - 8888
 
   s3:
-    image: chrislusf/seaweedfs:4.02
+    image: chrislusf/seaweedfs:4.57
     command: >
       -v=0
       s3

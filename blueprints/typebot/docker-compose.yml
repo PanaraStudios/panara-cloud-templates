@@ -14,7 +14,7 @@ services:
 
 
   typebot-builder:
-    image: baptistearno/typebot-builder:2.27
+    image: baptistearno/typebot-builder:3.19.1
     restart: always
     depends_on:
       - typebot-db
@@ -30,9 +30,11 @@ services:
       SMTP_USERNAME: '${SMTP_USERNAME}'
       SMTP_PASSWORD: '${SMTP_PASSWORD}'
       DEFAULT_WORKSPACE_PLAN: '${DEFAULT_WORKSPACE_PLAN}'
+      # The server binds to HOSTNAME, which Docker sets to the container id.
+      HOSTNAME: 0.0.0.0
 
   typebot-viewer:
-    image: baptistearno/typebot-viewer:2.27.0
+    image: baptistearno/typebot-viewer:3.19.1
     restart: always
     environment:
       ENCRYPTION_SECRET: '${ENCRYPTION_SECRET}'
@@ -46,3 +48,5 @@ services:
       SMTP_USERNAME: '${SMTP_USERNAME}'
       SMTP_PASSWORD: '${SMTP_PASSWORD}'
       DEFAULT_WORKSPACE_PLAN: '${DEFAULT_WORKSPACE_PLAN}'
+      # The server binds to HOSTNAME, which Docker sets to the container id.
+      HOSTNAME: 0.0.0.0

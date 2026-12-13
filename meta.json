@@ -392,7 +392,7 @@
   {
     "id": "appflowy",
     "name": "AppFlowy",
-    "version": "0.9.3",
+    "version": "0.22.10",
     "description": "AppFlowy is a workspace for notes, documents, wikis and project boards.",
     "links": {
       "github": "https://github.com/AppFlowy-IO/AppFlowy",
@@ -552,7 +552,7 @@
   {
     "id": "authelia",
     "name": "Authelia",
-    "version": "latest",
+    "version": "4.39.28",
     "description": "Authelia is an authentication portal that adds single sign-on and two-factor authentication in front of your apps.",
     "logo": "authelia.png",
     "links": {
@@ -590,7 +590,7 @@
   {
     "id": "authorizer",
     "name": "Authorizer",
-    "version": "1.4.4",
+    "version": "2.5.2",
     "description": "Authorizer is an authentication and authorization server for adding sign-up, login and roles to your applications.",
     "logo": "logo.png",
     "links": {
@@ -730,7 +730,7 @@
   {
     "id": "baserow",
     "name": "Baserow",
-    "version": "1.25.2",
+    "version": "3.0.1",
     "description": "Baserow is a no-code database tool for building databases and apps in a spreadsheet-like interface.",
     "logo": "baserow.webp",
     "links": {
@@ -871,7 +871,7 @@
   {
     "id": "bluesky-pds",
     "name": "Bluesky PDS",
-    "version": "0.4.182",
+    "version": "0.4.5069",
     "description": "A Bluesky Personal Data Server (PDS) hosts your own accounts and data on the AT Protocol network.",
     "logo": "bluesky-pds.svg",
     "links": {
@@ -1173,7 +1173,7 @@
   {
     "id": "calibre-web",
     "name": "Calibre-Web",
-    "version": "latest",
+    "version": "0.6.27",
     "description": "Calibre-Web is a web interface for browsing, reading and downloading e-books from a Calibre library.",
     "logo": "image.png",
     "links": {
@@ -1387,7 +1387,7 @@
   {
     "id": "chiefonboarding",
     "name": "ChiefOnboarding",
-    "version": "v2.2.5",
+    "version": "v2.5.3",
     "description": "ChiefOnboarding is an employee onboarding platform that sends new hires tasks, resources and introductions.",
     "logo": "logo.png",
     "links": {
@@ -1620,7 +1620,7 @@
   {
     "id": "colanode",
     "name": "Colanode",
-    "version": "v0.1.6",
+    "version": "0.4.7",
     "description": "Colanode is a local-first collaboration workspace with chat, documents and databases; this template runs its server.",
     "logo": "logo.svg",
     "links": {
@@ -1637,7 +1637,7 @@
   {
     "id": "collabora-office",
     "name": "Collabora Online",
-    "version": "latest",
+    "version": "26.04.6.2.1",
     "description": "Collabora Online is an online office suite for editing documents, spreadsheets and presentations, based on LibreOffice.",
     "logo": "logo.svg",
     "links": {
@@ -2235,7 +2235,7 @@
   {
     "id": "docmost",
     "name": "Docmost",
-    "version": "0.4.1",
+    "version": "0.98.1",
     "description": "Docmost is a collaborative wiki and documentation tool.",
     "logo": "docmost.png",
     "links": {
@@ -2728,7 +2728,7 @@
   {
     "id": "evolutiongo",
     "name": "Evolution GO",
-    "version": "latest",
+    "version": "0.7.3",
     "description": "Evolution GO is a WhatsApp API written in Go.",
     "logo": "evolutionapi.png",
     "links": {
@@ -3154,7 +3154,7 @@
   {
     "id": "formbricks",
     "name": "Formbricks",
-    "version": "v3.1.3",
+    "version": "3.17.2",
     "description": "Formbricks is a survey platform for collecting user and customer feedback.",
     "logo": "formbricks.png",
     "links": {
@@ -3171,7 +3171,7 @@
   {
     "id": "frameleaf",
     "name": "Frameleaf",
-    "version": "1.2.3",
+    "version": "1.3.11",
     "description": "Frameleaf is a photo and video library with apps, face and smart search and editing; it is a fork of Immich and still in beta.",
     "logo": "frameleaf.png",
     "links": {
@@ -3808,7 +3808,7 @@
   {
     "id": "heyform",
     "name": "HeyForm",
-    "version": "v0.1.0",
+    "version": "v3.0.8",
     "description": "HeyForm is a builder for conversational forms, surveys, quizzes and polls.",
     "logo": "heyform.svg",
     "links": {
@@ -4182,7 +4182,7 @@
   {
     "id": "inngest",
     "name": "Inngest",
-    "version": "v1.12.1",
+    "version": "v1.53.0",
     "description": "Inngest runs event-driven background functions and workflows with retries, scheduling and observability.",
     "logo": "inngest.svg",
     "links": {
@@ -4689,7 +4689,7 @@
   {
     "id": "kotonoba",
     "name": "Kotonoba",
-    "version": "1.0.19",
+    "version": "1.2.3",
     "description": "Kotonoba is a multi-tenant blog CMS built with Next.js and SQLite.",
     "logo": "icon.svg",
     "links": {
@@ -5328,7 +5328,7 @@
   {
     "id": "mautic",
     "name": "Mautic",
-    "version": "5.1.1",
+    "version": "7.2.3",
     "description": "Mautic is a marketing automation platform for landing pages, forms, email campaigns and contact nurturing.",
     "logo": "mautic.svg",
     "links": {
@@ -5841,7 +5841,7 @@
   {
     "id": "n8n-runner-postgres-ollama",
     "name": "n8n with workers, runners and Ollama",
-    "version": "latest",
+    "version": "3.5.6",
     "description": "n8n with a worker, a task runner, Redis, PostgreSQL and Ollama for local AI models.",
     "logo": "n8n.png",
     "links": {
@@ -6136,7 +6136,7 @@
   {
     "id": "obscura",
     "name": "Obscura Browser",
-    "version": "0.2.1",
+    "version": "0.2.9",
     "description": "Obscura is a headless browser for AI agents with authenticated remote MCP and Chrome DevTools Protocol endpoints.",
     "logo": "obscura.png",
     "links": {
@@ -6396,7 +6396,7 @@
   {
     "id": "open_notebook",
     "name": "Open Notebook",
-    "version": "latest",
+    "version": "1.16.0",
     "description": "Open Notebook is an AI research notebook for your documents, with SurrealDB for storage.",
     "logo": "open_notebook.svg",
     "links": {
@@ -6847,7 +6847,7 @@
   {
     "id": "oryx",
     "name": "Oryx",
-    "version": "5.15.20",
+    "version": "7.15.26",
     "description": "Oryx (formerly SRS Stack) is a video streaming server with a web console that takes RTMP, WebRTC and SRT streams and plays them over HLS, HTTP-FLV and WebRTC.",
     "logo": "logo.svg",
     "links": {
@@ -7010,7 +7010,7 @@
   {
     "id": "passbolt",
     "name": "Passbolt",
-    "version": "latest-ce",
+    "version": "5.19.0",
     "description": "Passbolt is a password manager built for teams, with end-to-end encryption and sharing.",
     "logo": "passbolt.svg",
     "links": {
@@ -7075,7 +7075,7 @@
   {
     "id": "penpot",
     "name": "Penpot",
-    "version": "2.3.2",
+    "version": "2.20.0",
     "description": "Penpot is a web-based design and prototyping tool for designers and developers.",
     "logo": "penpot.svg",
     "links": {
@@ -7608,7 +7608,7 @@
   {
     "id": "pterodactyl",
     "name": "Pterodactyl",
-    "version": "latest",
+    "version": "v2.0.0",
     "description": "Pterodactyl is a game server management panel.",
     "logo": "pterodactyl.png",
     "links": {
@@ -7907,7 +7907,7 @@
   {
     "id": "rocketchat",
     "name": "Rocket.Chat",
-    "version": "6.9.2",
+    "version": "9.1.0",
     "description": "Rocket.Chat is a team communication platform with channels, direct messages, video calls and omnichannel support.",
     "logo": "rocketchat.png",
     "links": {
@@ -8306,7 +8306,7 @@
   {
     "id": "shlink",
     "name": "Shlink",
-    "version": "stable",
+    "version": "5.2.0",
     "description": "Shlink is a URL shortener for serving short links under your own domain; this template includes its web client.",
     "logo": "shlink.svg",
     "links": {
@@ -8321,7 +8321,7 @@
   {
     "id": "shopnex",
     "name": "ShopNex",
-    "version": "v0.13.1",
+    "version": "v0.18.0",
     "description": "ShopNex is an e-commerce platform with an admin, storefront, hosted checkout and Stripe payments.",
     "logo": "shopnex.svg",
     "links": {
@@ -8976,7 +8976,7 @@
   {
     "id": "timescaledb",
     "name": "TimescaleDB",
-    "version": "2.26.4-pg17",
+    "version": "2.32.3-pg17",
     "description": "TimescaleDB is a PostgreSQL extension for time series data, with fast ingest and real-time analytics in SQL.",
     "logo": "timescaledb.svg",
     "links": {
@@ -9180,7 +9180,7 @@
   {
     "id": "typebot",
     "name": "Typebot",
-    "version": "2.27.0",
+    "version": "3.19.1",
     "description": "Typebot is a builder for chatbots and conversational forms that you embed on websites and in messaging apps.",
     "logo": "typebot.svg",
     "links": {
@@ -9275,7 +9275,7 @@
   {
     "id": "upsnap",
     "name": "UpSnap",
-    "version": "5",
+    "version": "5.7.5",
     "description": "UpSnap is a dashboard for waking devices with Wake-on-LAN and checking which are online.",
     "logo": "upsnap.svg",
     "links": {
@@ -9666,7 +9666,7 @@
   {
     "id": "wikijs",
     "name": "Wiki.js",
-    "version": "2.5",
+    "version": "3.9.0",
     "description": "Wiki.js is a wiki with a Markdown and visual editor, search and Git sync.",
     "logo": "wikijs.svg",
     "links": {
@@ -9839,7 +9839,7 @@
   {
     "id": "yourls",
     "name": "YOURLS",
-    "version": "1.9.2",
+    "version": "1.10.6",
     "description": "YOURLS (Your Own URL Shortener) is a PHP URL shortener with statistics and plugins.",
     "logo": "yourls.svg",
     "links": {
@@ -9935,7 +9935,7 @@
   {
     "id": "zulip",
     "name": "Zulip",
-    "version": "12.1-0",
+    "version": "13.5-0",
     "description": "Zulip is a team chat app that organises conversations into topic-based threads.",
     "logo": "zulip.svg",
     "links": {

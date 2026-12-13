@@ -1,7 +1,7 @@
 {
   "id": "zulip",
   "name": "Zulip",
-  "version": "12.1-0",
+  "version": "13.5-0",
   "description": "Zulip is a team chat app that organises conversations into topic-based threads.",
   "logo": "zulip.svg",
   "links": {

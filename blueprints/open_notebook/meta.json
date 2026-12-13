@@ -1,7 +1,7 @@
 {
   "id": "open_notebook",
   "name": "Open Notebook",
-  "version": "latest",
+  "version": "1.16.0",
   "description": "Open Notebook is an AI research notebook for your documents, with SurrealDB for storage.",
   "logo": "open_notebook.svg",
   "links": {

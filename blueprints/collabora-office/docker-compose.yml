@@ -1,6 +1,6 @@
 services:
   collabora:
-    image: collabora/code:latest
+    image: collabora/code:26.04.6.2.1
     expose:
       - "9980"
     environment:

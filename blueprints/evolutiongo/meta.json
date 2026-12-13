@@ -1,7 +1,7 @@
 {
   "id": "evolutiongo",
   "name": "Evolution GO",
-  "version": "latest",
+  "version": "0.7.3",
   "description": "Evolution GO is a WhatsApp API written in Go.",
   "logo": "evolutionapi.png",
   "links": {

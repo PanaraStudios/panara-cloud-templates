@@ -33,7 +33,7 @@ volumes:
 services:
 
   penpot-frontend:
-    image: "penpotapp/frontend:2.6.1"
+    image: "penpotapp/frontend:2.20.0"
     restart: always
     expose:
       - 8080
@@ -43,15 +43,17 @@ services:
 
     depends_on:
       - penpot-backend
+      - penpot-admin-console
       - penpot-exporter
 
 
 
     environment:
       PENPOT_FLAGS: disable-email-verification enable-smtp enable-prepl-server disable-secure-session-cookies
+      PENPOT_ADMIN_CONSOLE_URI: http://penpot-admin-console:3000
 
   penpot-backend:
-    image: "penpotapp/backend:2.6.1"
+    image: "penpotapp/backend:2.20.0"
     restart: always
 
     volumes:
@@ -68,7 +70,9 @@ services:
 
     environment:
       PENPOT_PUBLIC_URI: http://${DOMAIN_NAME}
+      PENPOT_SECRET_KEY: ${PENPOT_SECRET_KEY}
       PENPOT_FLAGS: disable-email-verification enable-smtp enable-prepl-server disable-secure-session-cookies
+      PENPOT_ADMIN_CONSOLE_URI: http://penpot-admin-console:3000
 
       ## Penpot SECRET KEY. It serves as a master key from which other keys for subsystems
       ## (eg http sessions, or invitations) are derived.
@@ -137,15 +141,31 @@ services:
       PENPOT_SMTP_TLS: false
       PENPOT_SMTP_SSL: false
 
+  penpot-admin-console:
+    image: "penpotapp/admin-console:2.20.0"
+    restart: always
+    depends_on:
+      - penpot-postgres
+    environment:
+      PENPOT_PUBLIC_URI: http://${DOMAIN_NAME}
+      PENPOT_SECRET_KEY: ${PENPOT_SECRET_KEY}
+      PENPOT_DATABASE_URI: postgresql://penpot-postgres/penpot
+      PENPOT_DATABASE_USERNAME: penpot
+      PENPOT_DATABASE_PASSWORD: penpot
+      PENPOT_INTERNAL_URI: http://penpot-frontend:8080
+
   penpot-exporter:
-    image: "penpotapp/exporter:2.6.1"
+    image: "penpotapp/exporter:2.20.0"
     restart: always
 
 
     environment:
+      PENPOT_PUBLIC_URI: http://${DOMAIN_NAME}
       # Don't touch it; this uses an internal docker network to
       # communicate with the frontend.
-      PENPOT_PUBLIC_URI: http://penpot-frontend
+      PENPOT_INTERNAL_URI: http://penpot-frontend:8080
+      # Must match the backend's key.
+      PENPOT_SECRET_KEY: ${PENPOT_SECRET_KEY}
 
       ## Redis is used for the websockets notifications.
       PENPOT_REDIS_URI: redis://penpot-redis/0
@@ -167,7 +187,7 @@ services:
       - POSTGRES_PASSWORD=penpot
 
   penpot-redis:
-    image: redis:7.2
+    image: redis:7.4
     restart: always
 
 
@@ -176,7 +196,7 @@ services:
   ## temporal solution while no real SMTP provider is configured.
 
   penpot-mailcatch:
-    image: sj26/mailcatcher:latest
+    image: sj26/mailcatcher:v0.11.0
     restart: always
     expose:
       - '1025'

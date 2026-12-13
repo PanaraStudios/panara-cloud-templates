@@ -1,7 +1,7 @@
 {
   "id": "frameleaf",
   "name": "Frameleaf",
-  "version": "1.2.3",
+  "version": "1.3.11",
   "description": "Frameleaf is a photo and video library with apps, face and smart search and editing; it is a fork of Immich and still in beta.",
   "logo": "frameleaf.png",
   "links": {

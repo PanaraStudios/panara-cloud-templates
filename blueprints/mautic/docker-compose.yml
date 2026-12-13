@@ -3,8 +3,7 @@ services:
   # Service 1: Database
   # -------------------------------------------------------------------------
   mysql:
-    image: mysql:8.0
-    command: --default-authentication-plugin=mysql_native_password
+    image: mysql:8.4
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
@@ -23,7 +22,7 @@ services:
   # Service 2: Mautic Web (The Leader)
   # -------------------------------------------------------------------------
   mautic:
-    image: mautic/mautic:5.1.1-apache
+    image: mautic/mautic:7.2.3-apache
     restart: unless-stopped
     depends_on:
       mysql:
@@ -61,7 +60,7 @@ services:
   # Service 3: Mautic Cron (Waits for Install)
   # -------------------------------------------------------------------------
   mautic-cron:
-    image: mautic/mautic:5.1.1-apache
+    image: mautic/mautic:7.2.3-apache
     restart: unless-stopped
     depends_on:
       mautic:
@@ -82,7 +81,7 @@ services:
   # Service 4: Mautic Worker (Waits for Install)
   # -------------------------------------------------------------------------
   mautic-worker:
-    image: mautic/mautic:5.1.1-apache
+    image: mautic/mautic:7.2.3-apache
     restart: unless-stopped
     depends_on:
       mautic:
@@ -112,7 +111,7 @@ services:
   # Service 5: phpMyAdmin
   # -------------------------------------------------------------------------
   phpmyadmin:
-    image: phpmyadmin/phpmyadmin
+    image: phpmyadmin/phpmyadmin:5
     restart: unless-stopped
     depends_on:
       mysql:

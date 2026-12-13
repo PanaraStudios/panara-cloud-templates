@@ -1,19 +1,24 @@
 services:
   authorizer:
-    image: lakhansamani/authorizer:1.4.4
+    image: lakhansamani/authorizer:2.5.2
     restart: unless-stopped
     expose:
       - 8080
-    environment:
-      - DATABASE_TYPE=postgres
-      - DATABASE_URL=postgres://postgres:${DB_PASSWORD}@authorizer-db:5432/authorizer?sslmode=disable
-      - REDIS_URL=redis://authorizer-redis:6379
-      - ADMIN_SECRET=${ADMIN_SECRET}
-      - JWT_SECRET=${JWT_SECRET}
-      - COOKIE_NAME=authorizer
-      - ACCESS_TOKEN_EXPIRY_TIME=86400
-      - REFRESH_TOKEN_EXPIRY_TIME=86400
-      - DISABLE_PLAYGROUND=true
+    # Since 2.0 Authorizer reads no environment variables: everything is a command-line flag.
+    command:
+      - --env=production
+      - --url=${AUTHORIZER_URL}
+      - --database-type=postgres
+      - --database-url=postgres://postgres:${DB_PASSWORD}@authorizer-db:5432/authorizer?sslmode=disable
+      - --redis-url=redis://authorizer-redis:6379
+      - --client-id=${CLIENT_ID}
+      - --client-secret=${CLIENT_SECRET}
+      - --admin-secret=${ADMIN_SECRET}
+      - --jwt-type=HS256
+      - --jwt-secret=${JWT_SECRET}
+      - --encryption-key=${ENCRYPTION_KEY}
+      - --refresh-token-expires-in=86400
+      - --enable-playground=false
     depends_on:
       - authorizer-db
       - authorizer-redis
@@ -36,4 +41,4 @@ services:
 
 volumes:
   db_data: {}
-  redis_data: {} 
+  redis_data: {}

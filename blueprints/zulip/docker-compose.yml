@@ -12,7 +12,7 @@ services:
       - zulipPostgresData:/var/lib/postgresql/data
 
   memcached:
-    image: memcached:alpine
+    image: memcached:1.6.46-alpine
     restart: unless-stopped
     command:
       - sh
@@ -49,7 +49,7 @@ services:
       - zulipRabbitmqData:/var/lib/rabbitmq
 
   redis:
-    image: redis:alpine
+    image: redis:8.6.10-alpine
     restart: unless-stopped
     command:
       - sh
@@ -63,7 +63,7 @@ services:
       - zulipRedisData:/data
 
   zulip:
-    image: ghcr.io/zulip/zulip-server:12.1-0
+    image: ghcr.io/zulip/zulip-server:13.5-0
     restart: unless-stopped
     depends_on:
       - database

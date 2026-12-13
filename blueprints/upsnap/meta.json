@@ -1,7 +1,7 @@
 {
   "id": "upsnap",
   "name": "UpSnap",
-  "version": "5",
+  "version": "5.7.5",
   "description": "UpSnap is a dashboard for waking devices with Wake-on-LAN and checking which are online.",
   "logo": "upsnap.svg",
   "links": {

@@ -1,6 +1,6 @@
 services:
   n8n:
-    image: n8nio/n8n:latest
+    image: n8nio/n8n:3.5.6
     restart: unless-stopped
     environment:
       - NODE_ENV=production
@@ -56,7 +56,7 @@ services:
         condition: service_healthy
 
   n8n-worker:
-    image: docker.n8n.io/n8nio/n8n:latest
+    image: docker.n8n.io/n8nio/n8n:3.5.6
     restart: always
     command: worker
     environment:
@@ -83,7 +83,7 @@ services:
       - redis
 
   n8n-runner:
-    image: n8nio/runners:nightly
+    image: n8nio/runners:3.5.6
     restart: always
     environment:
       - N8N_RUNNERS_TASK_BROKER_URI=http://n8n:5679
@@ -95,13 +95,13 @@ services:
       - n8n
 
   ollama:
-    image: ollama/ollama:latest
+    image: ollama/ollama:0.40.22
     restart: unless-stopped
     volumes:
       - ollama_storage:/home/node/.ollama
       
   init-ollama:
-    image: ollama/ollama:latest
+    image: ollama/ollama:0.40.22
     volumes:
       - ollama_storage:/home/node/.ollama
     entrypoint: /bin/sh

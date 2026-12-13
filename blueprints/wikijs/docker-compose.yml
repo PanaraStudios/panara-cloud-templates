@@ -1,6 +1,6 @@
 services:
   wiki:
-    image: ghcr.io/requarks/wiki:2.5
+    image: ghcr.io/requarks/wiki:3.9.0
     restart: unless-stopped
     environment:
       - DB_TYPE
@@ -15,7 +15,7 @@ services:
       - traefik.enable=true
       - traefik.constraint-label-stack=wikijs
   db:
-    image: postgres:14
+    image: postgres:17
     restart: unless-stopped
     environment:
       - POSTGRES_USER

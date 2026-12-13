@@ -1,7 +1,7 @@
 {
   "id": "timescaledb",
   "name": "TimescaleDB",
-  "version": "2.26.4-pg17",
+  "version": "2.32.3-pg17",
   "description": "TimescaleDB is a PostgreSQL extension for time series data, with fast ingest and real-time analytics in SQL.",
   "logo": "timescaledb.svg",
   "links": {
